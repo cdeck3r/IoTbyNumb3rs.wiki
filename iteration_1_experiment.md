@@ -25,7 +25,7 @@ In dem Abschlussmeeting der Iteration wird gemeinsam das Datenschema (Datenketgo
 Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Datenbasis zu erstellen.
 
 
-### Teilnehmereigenen Wiki-Seiten
+### Teilnehmereigene Wiki-Seiten
 
 * ...
 * ...
