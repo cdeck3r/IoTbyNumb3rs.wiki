@@ -4,7 +4,7 @@ Projekt im Bachelor Wirtschaftsinformatik (WIB) an der Hochschule Reutlingen.
 
 ## Inhalt
 
-Prognosen und Zahlenmaterial über das Potential und Entwicklung des Internet of Things (IoT) gibt es reichlich. Die Darstellungen sind jedoch oftmals extrem verkürzt. Quellenangaben fehlen oftmals. Nachvollziehbarkeit oder Plausibilität ist schwierig herzustellen. 
+Prognosen und Zahlenmaterial über das Potential und Entwicklung des Internet of Things (IoT) gibt es reichlich. Die Darstellungen sind jedoch oftmals extrem verkürzt. Quellenangaben fehlen häufig. Nachvollziehbarkeit oder Plausibilität sind schwierig herzustellen. 
 
 Das Projekt untersucht das Zahlenmaterial mit quantitative Methoden. Spannende Fragen sind
 
