@@ -70,7 +70,7 @@ Intermediärer Schritt:
 * Neue Fragen aufstellen 
 * statistische Verfahren auswählen, die zu deren Beantwortung führen
 
-**... n. Iteration **
+**... n. Iteration**
 
 * Daten sammeln
 * Alte Fragen und neue Fragen quantitativ beantworten 
