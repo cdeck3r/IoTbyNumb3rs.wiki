@@ -17,6 +17,12 @@ Ziel: Zahlenmaterial besser zu verstehen und qualitativ einschätzen zu können.
 
 **Betreuer:** Christian Decker ([@cdeck3r](https://twitter.com/cdeck3r), [@RTWIB_Decker](https://twitter.com/rtwib_decker))
 
+**Projektteam:"" 
+
+* ...
+* ...
+* ...
+
 ## Ansatz und Vorgehen 
 
 ### Ansatz 
@@ -32,28 +38,42 @@ Unbekannte Merkmalsausprägungen, die konkret belegt werden sollen, sind u.a.
  
 ### Konkretes Vorgehen
 
-Iteratives Vorgehen mit jeweils 2 Phasen 
+Iteratives Vorgehen mit jeweils 2 Phasen
 
 * Phase 1: Datensammlung 
 * Phase 2: Auswertung von Fragestellungen 
 
+Jede Iteration vervollständigt die Ergebnisse der vorherigen Iteration und ergänzt sie um neue Ergebnisse. Alle erzielten Ergebnisse werden in der iterationseigenen Wikiseite hinterlegt.
+
 **1. Iteration (Experiment)**
 
-* Links zu Infographiken sammeln -> Wiki
-* Manuelles Sichten, wiederkehrende Daten erkennen, erste Fragen stellen
+Diese Iteration führt jeder Teilnehmer für sich aus. Es entstehen jeweils eigene Datensammlungen.
+
+* Links zu Infographiken sammeln -> jeweils eigene Wiki
+* Manuelles Sichten und Datenextraktion, wiederkehrende Daten erkennen, erste Fragen stellen
 * Datenschema erarbeiten, Inhalte + Meta
+
+Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Datenbasis zu erstellen.
 
 **2. Iteration (MVP)**
 
+Dies ist die erste Iteration, in der das Gesamtsystem für alle weiteren Iterationen entsteht
+
 * Datenbank anlegen, z.B. Google Docs
 * Daten aus Infographiken der Iteration 1 eintragen
-* Fragen der Iteration 1 quantitativ beantworten 
+* Fragen der Iteration 1 quantitativ / automatisiert beantworten 
+* Ergebnisse berichten
 
-Intermediärer Schritt: Neue Fragen aufstellen 
+Ergebnisse sind Kennzahlen und Charts, die die Fragen aus der vergangenen Iteration beantworten helfen. Der Bericht besteht aus der Wiki-Seite mit den Ergebnissen
+
+Intermediärer Schritt: 
+* Neue Fragen aufstellen 
+* statistische Verfahren auswählen, die zu deren Beantwortung führen
 
 **... n. Iteration **
 
 * Daten sammeln
 * Alte Fragen und neue Fragen quantitativ beantworten 
+* Ergebnisse berichten
 
 
