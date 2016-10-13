@@ -17,7 +17,7 @@ Ziel: Zahlenmaterial besser zu verstehen und qualitativ einschätzen zu können.
 
 **Betreuer:** Christian Decker ([@cdeck3r](https://twitter.com/cdeck3r), [@RTWIB_Decker](https://twitter.com/rtwib_decker))
 
-**Projektteam:"" 
+**Projektteam:**
 
 * ...
 * ...
@@ -45,7 +45,7 @@ Iteratives Vorgehen mit jeweils 2 Phasen
 
 Jede Iteration vervollständigt die Ergebnisse der vorherigen Iteration und ergänzt sie um neue Ergebnisse. Alle erzielten Ergebnisse werden in der iterationseigenen Wikiseite hinterlegt.
 
-**1. Iteration (Experiment)**
+**[1. Iteration (Experiment)](iteration_1_experiment)**
 
 Diese Iteration führt jeder Teilnehmer für sich aus. Es entstehen jeweils eigene Datensammlungen.
 
