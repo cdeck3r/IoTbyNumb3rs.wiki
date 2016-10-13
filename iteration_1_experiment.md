@@ -2,7 +2,9 @@
 
 Diese Iteration führt jeder Teilnehmer für sich aus. Es entstehen jeweils eigene Datensammlungen.
 
-Ziel: Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Datenbasis (DB) zu erstellen. Die Projektteilnehmer wissen wie die DB für die Beantwortung von Fragen benutzt wird.
+### Ziel
+
+Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Datenbasis (DB) zu erstellen. Die Projektteilnehmer wissen wie die DB für die Beantwortung von Fragen benutzt wird.
 
 ### Aufgaben
 
