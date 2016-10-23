@@ -1,7 +1,9 @@
 # Datenquellen
--> Link Sammlungen: URLs zu IoT Infografiken
+Link Sammlungen: URLs zu IoT Infografiken
+***
 
-### Ranking basierend auf 
+
+### Ranking basierend auf Webanalyse
 http://infographicsme.com/IoT.php
 
 ### Installierte Internet Geräte (Globale Basisprognose)
