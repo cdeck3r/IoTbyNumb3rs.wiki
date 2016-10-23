@@ -1,5 +1,7 @@
 # Datenquellen
-Link Sammlungen: URLs zu IoT Infografiken
+_Link Sammlungen: URLs zu IoT Infografiken_
+***
+
 ***
 
 
@@ -21,9 +23,20 @@ http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infograph
 ### Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland 
 https://de.statista.com/statistik/daten/studie/538008/umfrage/prognose-zum-umsatz-mit-dem-internet-der-dinge-in-deutschland/
 
-### Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
+###Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
 https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
 
-### Einige Eckdaten zu IoT
+###Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 
+***
+# Extrahierte Daten
+_Merkmale und Merkmalausprägung aus den Infografiken_
+***
+
+#Datenquelle 
+_Metadaten über Datenquelle _
+_bspw. Autor, Zeit_
+***
+#Erste Fragen
+_bspw. Wieviele Geräte?_
