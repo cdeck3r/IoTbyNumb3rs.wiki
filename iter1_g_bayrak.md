@@ -2,6 +2,13 @@
 
 _Link Sammlung; URLs zu IoT Infografiken_
 
+***
+
+
+
+
+***
+
 # Extrahierte Daten
 
 _Merkmale und Merkmalsausprägungen aus den Infografiken_
