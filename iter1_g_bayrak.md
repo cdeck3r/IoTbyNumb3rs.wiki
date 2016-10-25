@@ -13,6 +13,11 @@ http://www.computerwoche.de/k/internet-of-things-iot,3528
 
 _Merkmale und Merkmalsausprägungen aus den Infografiken_
 
+***
+75 Millionen
+
+***
+
 # Datenschema 
 
 ## Metadaten über Datenquellen
