@@ -6,14 +6,14 @@ Projekt im Bachelor Wirtschaftsinformatik (WIB) an der Hochschule Reutlingen.
 
 Prognosen und Zahlenmaterial über das Potential und Entwicklung des Internet of Things (IoT) gibt es reichlich. Die Darstellungen sind jedoch oftmals extrem verkürzt. Quellenangaben fehlen häufig. Nachvollziehbarkeit oder Plausibilität sind schwierig herzustellen. 
 
-Das Projekt untersucht das Zahlenmaterial mit quantitative Methoden. Spannende Fragen sind
+Das Projekt untersucht das Zahlenmaterial mit quantitativen Methoden. Spannende Fragen sind u.a.
 
 * Wer hat‘s zuerst gesagt? 
 * Gibt‘s eine gemeinsame, ursprüngliche Quelle?
 * Wie haben sich Vorhersagen über die Zeit entwickelt?
 * Gibt es Abweichungen zwischen den Prognosen?
 
-Ziel: Zahlenmaterial besser zu verstehen und qualitativ einschätzen zu können.
+Ziel: Zahlenmaterial besser verstehen und qualitativ einschätzen zu können.
 
 **Betreuer:** Christian Decker ([@cdeck3r](https://twitter.com/cdeck3r), [@RTWIB_Decker](https://twitter.com/rtwib_decker))
 
