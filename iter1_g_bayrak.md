@@ -3,7 +3,7 @@
 _Link Sammlung; URLs zu IoT Infografiken_
 
 ***
-
+http://www.computerwoche.de/k/internet-of-things-iot,3528
 
 
 
