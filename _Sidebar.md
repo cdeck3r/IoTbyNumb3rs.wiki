@@ -1,1 +1,1 @@
-[[#inhalt]]
+[[Inhalt]]
