@@ -76,4 +76,7 @@ Intermediärer Schritt:
 * Alte Fragen und neue Fragen quantitativ beantworten 
 * Ergebnisse berichten
 
+## Meeting Notes
 
+* 2016-10-13, [Kickoff Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161013_MeetingNotes.pdf)
+* ...
