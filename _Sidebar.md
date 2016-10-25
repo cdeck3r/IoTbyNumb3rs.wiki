@@ -1,7 +1,6 @@
 [Inhalt](#inhalt)
 
 [Vorgehen](#konkretes-vorgehen)
+* [Iteration 1, Experiment](iteration_1_experiment)
 
-[Iteration 1, Experiment](iteration_1_experiment)
-
-[Meeting Notes]
+[Meeting Notes](#meeting-notes)
