@@ -96,14 +96,14 @@ ___________________________________________________________________
 
 Farbriken Wertanstieg durch IoT 
 
-*Büros: 110€ Mrd.
-*Bauwesen: 545€ Mrd.
-*Gesundheit: 885€ Mrd.
-*Zuhause: 275€ Mrd.
-*Einzelhandel: 805€ Mrd.
-*Infrastruktur: 705€ Mrd.
-*Städte: 1,3€ Bio.
-Fabriken: 2,5€ Bio.
+* Büros: 110€ Mrd.
+* Bauwesen: 545€ Mrd.
+* Gesundheit: 885€ Mrd.
+* Zuhause: 275€ Mrd.
+* Einzelhandel: 805€ Mrd.
+* Infrastruktur: 705€ Mrd.
+* Städte: 1,3€ Bio.
+* Fabriken: 2,5€ Bio.
 
 
 ___________________________________________________________________
