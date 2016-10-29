@@ -55,7 +55,19 @@ _bspw. Autor, Zeit_
 
 Autor: infographicsme.com
 
-Quelle von Autor: www.forbes.com,    www.seeklogo.com, www.businesswire.com 
+Quelle von Autor: www.forbes.com, www.seeklogo.com,
+
+www.businesswire.com, www.emarsys.com, www.time.com  
+
+www.blog.hootsuite.com, www.mckinsey.com, wwww.cisco.com 
+
+www.pwc.com, www.njit.edu, www.edweek.com, wwww.mktcdn.uberflic.com
+
+www.pewnet.org, www.statista.org, www.cmo.org, www.idc.com
+
+www.postscapes.com, www.forbes.com, www.cyber-gear.com, 
+
+www.iotonlinestore.com
 
 Zeit der Erstellung: Keine Angaben
 
