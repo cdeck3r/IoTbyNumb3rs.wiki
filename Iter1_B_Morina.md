@@ -36,6 +36,10 @@ ___________________________________________________________________
 **Merkmale zu 1. Ranking basierend auf Webanalyse**
 * 300 Milliarden US $ bis 2020 
 * Ab 2020 sind 4 Trillionen $ Umsatzgewinne möglich (Weltweit).
+* 4 Milliarden verbundenen Menschen
+* +25 Millionen zusätzliche Apps 
+* 25 Milliarden Embedded und Intelligente System 
+* 50 Trillionen zusätzliche Datenmengen
 
 ___________________________________________________________________
 
@@ -202,13 +206,7 @@ _Anzahl Geräte_
 
 **Merkmale zu 1. Ranking basierend auf Webanalyse**
 ___________________________________________________________________
-4 Milliarden verbundenen Menschen
 
-+25 Millionen zusätzliche Apps 
-
-25 Milliarden Embedded und Intelligente System 
-
-50 Trillionen zusätzliche Datenmengen
 
 ___________________________________________________________________
 
