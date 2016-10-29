@@ -259,7 +259,8 @@ Zeit der Erstellung: 13. Oktober 2011  10:40
 
 ***
 ***
-###Merkmale für gemeinsame Datenbasis
+
+#Merkmale für gemeinsame Datenbasis
 
 ___________________________________________________________________
 
