@@ -125,11 +125,11 @@ Zeit der Erstellung: Keine Angaben
 ___________________________________________________________________
 
 
-**MetaDaten zu 3. Installierte Internet Geräte (Globale Basisprognose)**
+**MetaDaten zu 2. Installierte Internet Geräte (Globale Basisprognose)**
 ________________________________________________________________
 Autor: Nic Brisbourne
 
-Internetseite vom Autor: http://www.theequitykicker.com/
+Internetseite vom Autor (Nic Brisbourne): http://www.theequitykicker.com/
 
 Quelle vom Autor: https://www4.strategyanalytics.com/default.aspx?mod=pressreleaseviewer&a0=5610
 
@@ -140,7 +140,7 @@ Zeit der Erstellung (Upload): 22 November 2014
 
 ___________________________________________________________________
 
-**MetaDaten zu 2. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
+**MetaDaten zu 3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
 ________________________________________________________________
 Autor:
 
