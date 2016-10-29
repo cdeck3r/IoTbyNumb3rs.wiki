@@ -47,11 +47,14 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 ***
 
 #Datenschema
-_Metadaten über Datenquelle_
 
-_bspw. Autor, Zeit_
+
 
 **MetaDaten zu 1. Ranking basierend auf Webanalyse**
+
+_Metadaten über Datenquelle
+
+_bspw. Autor, Zeit_
 ___________________________________________________________________
 Autor: infographicsme.com
 
