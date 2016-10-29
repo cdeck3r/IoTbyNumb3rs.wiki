@@ -147,7 +147,7 @@ Zeit der Erstellung (Upload): 22 November 2014
 
 ___________________________________________________________________
 
-**MetaDaten zu 3. Geschätzte Anzahl der installierten IoT Geräte **
+**MetaDaten zu 3. Geschätzte Anzahl der installierten IoT Geräte**
 ________________________________________________________________
 Autor:Tony Danova 
 
