@@ -11,22 +11,22 @@ http://infographicsme.com/IoT.php
 ###2. Installierte Internet Geräte (Globale Basisprognose)
 http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png
 
-### Geschätzte Anzahl der installierten IoT Geräte nach Sektoren
+###3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren
 http://static6.businessinsider.com/image/5436933e6da811802f8483bd-1190-625/how-the-internet-of-things-will-impact-consumers-businesses-and-governments-in-2016-and-beyond.jpg
 
-### Die Verbindung von physischen Objekten, die über das Internet zugänglich sind.
+###4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind.
 http://pswordpress-production.s3.amazonaws.com/2016/09/IoT-infographic.jpg
 
-### Fakten zu IoT
+###5. Fakten zu IoT
 http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infographic_forWeb.jpg
 
-### Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland 
+###6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland 
 https://de.statista.com/statistik/daten/studie/538008/umfrage/prognose-zum-umsatz-mit-dem-internet-der-dinge-in-deutschland/
 
-###Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
+###7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
 https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
 
-###Einige Eckdaten zu IoT
+###8. Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 
 ***
@@ -37,7 +37,12 @@ ___________________________________________________________________
 * 300 Milliarden US $ bis 2020 
 * Ab 2020 sind 4 Trillionen $ Umsatzgewinne möglich (Weltweit).
 ___________________________________________________________________
+
 **Merkmale zu 2. Installierte Internet Geräte (Globale Basisprognose)**
+
+
+
+___________________________________________________________________
 
 
 
@@ -69,6 +74,83 @@ www.iotonlinestore.com
 Zeit der Erstellung: Keine Angaben
 
 ___________________________________________________________________
+
+
+**MetaDaten zu 3. Installierte Internet Geräte (Globale Basisprognose)**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+**MetaDaten zu 2. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+
+**MetaDaten zu 3. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+
+**MetaDaten zu 4. Fakten zu IoT**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+
+**MetaDaten zu 5. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+
+**MetaDaten zu 6. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
+
+**MetaDaten zu 7. Einige Eckdaten zu IoTt**
+________________________________________________________________
+Autor:
+
+Quelle von Autor:
+
+Zeit der Erstellung: Keine Angaben
+
+___________________________________________________________________
+
 
 
 ###Merkmale für gemeinsame Datenbasis
