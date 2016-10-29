@@ -48,10 +48,13 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 
 #Datenschema
 _Metadaten über Datenquelle _
+
 _bspw. Autor, Zeit_
+
 **MetaDaten -> 1. Ranking basierend auf Webanalyse**
 
 Autor: infographicsme.com
+Quelle von Autor: www.forbes.com,    www.seeklogo.com, www.businesswire.com 
 
 Zeit der Erstellung: Keine Angaben
 
