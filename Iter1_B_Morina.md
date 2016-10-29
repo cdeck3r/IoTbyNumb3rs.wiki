@@ -20,8 +20,8 @@ http://pswordpress-production.s3.amazonaws.com/2016/09/IoT-infographic.jpg
 ###5. Fakten zu IoT
 http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infographic_forWeb.jpg
 
-###6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland 
-https://de.statista.com/statistik/daten/studie/538008/umfrage/prognose-zum-umsatz-mit-dem-internet-der-dinge-in-deutschland/
+###6. Prognose zur Anzahl vernetzter Geräte weltweit in den Jahren 2003 bis 2020
+http://www.zukunftsstark.org/internet-der-dinge/
 
 ###7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
 https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
@@ -81,9 +81,9 @@ ___________________________________________________________________
 
 
 
-**Merkmale zu 6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
-
-
+**Merkmale zu 6. Prognose zur Anzahl vernetzter Geräte weltweit in den Jahren 2003 bis 2020**
+*  Geräte Insgesamt:  2010 12,5 Milliarden | 2020 -> 50 Milliarden 
+*  Geräte pro Person: 2010 1.52 Milliarden | 2020 -> 6,68 Milliarden
 
 ___________________________________________________________________
 
@@ -182,11 +182,15 @@ ___________________________________________________________________
 
 **MetaDaten zu 6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
 ________________________________________________________________
-Autor:
+Autor:Jens Hansen 
 
-Quelle von Autor:
+Quelle von Autor: http://www.zukunftsstark.org/internet-der-dinge/
 
-Zeit der Erstellung: Keine Angaben
+
+Autor von der Quelle: Cicso System:ID 479023
+
+
+Zeit der Erstellung: 2 Februar 2016
 
 ___________________________________________________________________
 
