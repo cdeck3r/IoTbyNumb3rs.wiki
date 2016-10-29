@@ -107,13 +107,11 @@ Farbriken Wertanstieg durch IoT
 * Fabriken: 2,5€ Bio.
 
 
-___________________________________________________________________
-
-
-
 
 ***
 ***
+
+
 #Datenschema
 ### Metadaten über Datenquelle
 
