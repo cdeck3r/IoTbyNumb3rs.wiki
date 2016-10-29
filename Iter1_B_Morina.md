@@ -90,7 +90,7 @@ ___________________________________________________________________
 
 ___________________________________________________________________
 
-**Merkmale zu 7. IoT - Internet der Dinge 
+**Merkmale zu 7. IoT - Internet der Dinge**
 
 Wachstum von IoT im vergleich zur der Weltbevölkerung 
                                                        Geräte pro Person
@@ -104,7 +104,7 @@ ___________________________________________________________________
 * Umsatz durch IoT im Jahr 2020: 50,1€ Milliarden
 
 
-Farbriken Wertanstieg durch IoT 
+Wertanstieg durch IoT 
 
 * Büros: 110€ Mrd.
 * Bauwesen: 545€ Mrd.
@@ -117,7 +117,7 @@ Farbriken Wertanstieg durch IoT
 
 ___________________________________________________________________
 
-**Merkmale zu 9. Das Internet der Dinge und das vernetzte Heim
+**Merkmale zu 9. Das Internet der Dinge und das vernetzte Heim**
 
 2012 = 9 Milliarden verbundene Geräte 
 
@@ -126,7 +126,7 @@ ___________________________________________________________________
 ___________________________________________________________________
 
 
-**Merkmale zu 10. Das vernetzte Leben bis 2020
+**Merkmale zu 10. Das vernetzte Leben bis 2020**
 
 2011 
 * 6 Milliarden -> Mobile Geräte
@@ -245,7 +245,7 @@ Zeit der Erstellung: Keine 6. Oktober 2016
 ___________________________________________________________________
 
 
-**MetaDaten zu 8. Einige Eckdaten zu IoTt**
+**MetaDaten zu 8. Einige Eckdaten zu IoT**
 ________________________________________________________________
 Autor:manage it It-stategien und Lösungen 
 
@@ -261,7 +261,7 @@ Zeit der Erstellung: 27. September 2016
 
 ___________________________________________________________________
 
-**MetaDaten zu 8. Einige Eckdaten zu IoTt**
+**MetaDaten zu 9. Das Internet der Dinge und das vernetzte Heim**
 ________________________________________________________________
 Autor:control4.com
 
@@ -270,7 +270,7 @@ Quelle von Autor: keine ANgaben
 Zeit der Erstellung: 17. Dezember 2015 18:50
 
 ___________________________________________________________________
-
+**MetaDaten zu 10. Das vernetzte Leben bis 2020**
 Autor: Om Malik  https://gigaom.com
 
 Quelle von Autor: keine ANgaben
@@ -284,14 +284,13 @@ Zeit der Erstellung: 13. Oktober 2011  10:40
 ***
 ***
 ###Merkmale für gemeinsame Datenbasis
-_Anzahl Geräte_
-
-**Merkmale zu 1. Ranking basierend auf Webanalyse**
-___________________________________________________________________
-
-
 
 ___________________________________________________________________
+Anzahl Geräte
+
+
+
+
 ***
 ***
 #Erste Fragen
