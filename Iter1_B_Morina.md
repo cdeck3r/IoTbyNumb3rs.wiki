@@ -60,7 +60,8 @@ ___________________________________________________________________
 
 
 **Merkmale zu 4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind**
-
+* 31 Milliarden Geräte + 4 Milliarden Menschen werden mit dem Internet miteinander verbunden sein (bis 2020).
+* Die Umsätze bis 2020 betragen 1.7 Trillion US$.
 
 
 ___________________________________________________________________
@@ -68,6 +69,11 @@ ___________________________________________________________________
 
 
 **Merkmale zu 5. Fakten zu IoT**
+* Heutzutage sind ca. 10 Milliarden geräte mit dem Internet verbunden
+* Die Maschine zu Maschine Kommunikation ist in den letzten 5 Jahren 24 mal so hoch 
+* Bis 2020 wird der Datenvolumen doppelt so hoch sein wie im Jahre 2012
+* Der Umsatz (2013) durch verbundene Geräte beträgt 200 Millionen US Dollar und im Jahre 2020 beträgt 
+der Umsatz ca. 1.7 Trillionen US$.
 
 
 
@@ -145,14 +151,36 @@ ___________________________________________________________________
 ________________________________________________________________
 Autor:Tony Danova 
 
-Quelle von Autor: http://static5.businessinsider.com/
+Quelle von Autor: http://www.businessinsider.com/
 
-Zeit der Erstellung: 24.10.2014, 12:17 PM
+Zeit der Erstellung: 24.10.2014, 12:17 
 
 ___________________________________________________________________
 
 
-**MetaDaten zu 3. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind**
+**MetaDaten zu 4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind**
+________________________________________________________________
+Autor: www.PreScouter.com
+
+Quelle von Autor:keine Angaben 
+
+Zeit der Erstellung (upload): September 2016
+
+___________________________________________________________________
+
+
+**MetaDaten zu 5. Fakten zu IoT**
+________________________________________________________________
+Autor: http://mobilefuture.org
+
+Quelle von Autor: Keine Angaben 
+
+Zeit der Erstellung: Freitag, 11. Oktober 2013 22:31:26
+
+___________________________________________________________________
+
+
+**MetaDaten zu 6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
 ________________________________________________________________
 Autor:
 
@@ -163,7 +191,7 @@ Zeit der Erstellung: Keine Angaben
 ___________________________________________________________________
 
 
-**MetaDaten zu 4. Fakten zu IoT**
+**MetaDaten zu 7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
 ________________________________________________________________
 Autor:
 
@@ -174,29 +202,7 @@ Zeit der Erstellung: Keine Angaben
 ___________________________________________________________________
 
 
-**MetaDaten zu 5. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
-________________________________________________________________
-Autor:
-
-Quelle von Autor:
-
-Zeit der Erstellung: Keine Angaben
-
-___________________________________________________________________
-
-
-**MetaDaten zu 6. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
-________________________________________________________________
-Autor:
-
-Quelle von Autor:
-
-Zeit der Erstellung: Keine Angaben
-
-___________________________________________________________________
-
-
-**MetaDaten zu 7. Einige Eckdaten zu IoTt**
+**MetaDaten zu 8. Einige Eckdaten zu IoTt**
 ________________________________________________________________
 Autor:
 
