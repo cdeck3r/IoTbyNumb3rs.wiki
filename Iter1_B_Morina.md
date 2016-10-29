@@ -5,7 +5,7 @@ _Link Sammlungen: URLs zu IoT Infografiken_
 ***
 
 
-### Ranking basierend auf Webanalyse
+###1. Ranking basierend auf Webanalyse
 http://infographicsme.com/IoT.php
 
 ### Installierte Internet Geräte (Globale Basisprognose)
@@ -32,11 +32,33 @@ http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 ***
 # Extrahierte Daten
 _Merkmale und Merkmalausprägung aus den Infografiken_
+
+1-> 300 Milliarden US $ bis 2020 
+               2020 
+4 Milliarden verbundenen Menschen 
+4 Trillionen $ Umsatzgewinne Weltweit 
++25 Millionen Apps 
+25 Milliarden Embedded und Intelligente System 
+50 Trillionen zusätzliche Datenmengen
+
+
+
+
 ***
 
-#Datenquelle 
+#Datenschema
 _Metadaten über Datenquelle _
 _bspw. Autor, Zeit_
+-> 1.
+Autor: infographicsme.com
+Zeit der Erstellung: Keine Angaben
+
+_Metadaten über Datenquelle _
+Anzahl Geräte
+
++25 Millionen Apps 
+25 Milliarden Embedded und Intelligente System 
+25 Milliarden Embedded und Intelligente System 
 ***
 #Erste Fragen
 _bspw. Wieviele Geräte?_
