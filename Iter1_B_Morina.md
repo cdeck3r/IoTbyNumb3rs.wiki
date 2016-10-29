@@ -70,7 +70,6 @@ ___________________________________________________________________
 
 **Merkmale zu 5. Fakten zu IoT**
 * Heutzutage sind ca. 10 Milliarden geräte mit dem Internet verbunden
-* Die Maschine zu Maschine Kommunikation ist in den letzten 5 Jahren 24 mal so hoch 
 * Bis 2020 wird der Datenvolumen doppelt so hoch sein wie im Jahre 2012
 * Der Umsatz (2013) durch verbundene Geräte beträgt 200 Millionen US Dollar und im Jahre 2020 beträgt 
 der Umsatz ca. 1.7 Trillionen US$.
@@ -187,7 +186,7 @@ Autor:Jens Hansen
 Quelle von Autor: http://www.zukunftsstark.org/internet-der-dinge/
 
 
-Autor von der Quelle: Cicso System:ID 479023
+Autor von der Quelle: Cicso System:ID 479023, https://de.statista.com/
 
 
 Zeit der Erstellung: 2 Februar 2016
