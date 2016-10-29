@@ -44,7 +44,7 @@ ___________________________________________________________________
 ___________________________________________________________________
 
 **Merkmale zu 2. Installierte Internet Geräte (Globale Basisprognose)**
-
+* 33 Milliarden Internet Geräta bis 2020
 
 
 ___________________________________________________________________
@@ -130,7 +130,7 @@ Autor:
 
 Quelle von Autor:
 
-Zeit der Erstellung: Keine Angaben
+Zeit der Erstellung (Upload): 22 November 2014
 
 ___________________________________________________________________
 
