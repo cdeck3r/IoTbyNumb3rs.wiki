@@ -95,6 +95,7 @@ ___________________________________________________________________
 
 
 Farbriken Wertanstieg durch IoT 
+
 *Büros: 110€ Mrd.
 *Bauwesen: 545€ Mrd.
 *Gesundheit: 885€ Mrd.
