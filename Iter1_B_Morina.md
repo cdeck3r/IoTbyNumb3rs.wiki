@@ -11,8 +11,8 @@ http://infographicsme.com/IoT.php
 ###2. Installierte Internet Geräte (Globale Basisprognose)
 http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png
 
-###3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren
-http://static6.businessinsider.com/image/5436933e6da811802f8483bd-1190-625/how-the-internet-of-things-will-impact-consumers-businesses-and-governments-in-2016-and-beyond.jpg
+###3. Geschätzte Anzahl der installierten IoT Geräte - von BI 
+http://static5.businessinsider.com/image/530f8d306bb3f7f35b4a1bd6-1200/ioe.png
 
 ###4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind.
 http://pswordpress-production.s3.amazonaws.com/2016/09/IoT-infographic.jpg
@@ -52,6 +52,7 @@ ___________________________________________________________________
 
 
 **Merkmale zu 3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
+* Im Jahre 2018 sind knapp über 16 Milliarden Geräte die mit dem Internet verbunden (stand:2014)
 
 
 
@@ -140,13 +141,13 @@ Zeit der Erstellung (Upload): 22 November 2014
 
 ___________________________________________________________________
 
-**MetaDaten zu 3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
+**MetaDaten zu 3. Geschätzte Anzahl der installierten IoT Geräte **
 ________________________________________________________________
-Autor:
+Autor:Tony Danova 
 
-Quelle von Autor:
+Quelle von Autor: http://static5.businessinsider.com/
 
-Zeit der Erstellung: Keine Angaben
+Zeit der Erstellung: 24.10.2014, 12:17 PM
 
 ___________________________________________________________________
 
