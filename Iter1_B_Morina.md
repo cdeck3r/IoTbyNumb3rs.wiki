@@ -35,11 +35,16 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 
 1-> 300 Milliarden US $ bis 2020 
                2020 
-4 Milliarden verbundenen Menschen_> 
-4 Trillionen $ Umsatzgewinne Weltweit_> 
-+25 Millionen Apps _> 
-25 Milliarden Embedded und Intelligente System _> 
-50 Trillionen zusätzliche Datenmengen_> 
+4 Milliarden verbundenen Menschen
+
+4 Trillionen $ Umsatzgewinne Weltweit
+
++25 Millionen Apps 
+
+25 Milliarden Embedded und Intelligente System 
+
+50 Trillionen zusätzliche Datenmengen
+
 
 
 
