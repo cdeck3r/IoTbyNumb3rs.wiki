@@ -23,16 +23,13 @@ http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infograph
 ###6. Prognose zur Anzahl vernetzter Geräte weltweit in den Jahren 2003 bis 2020
 http://www.zukunftsstark.org/internet-der-dinge/
 
-###7. IoT - Internet der Dinge 
-http://www.meccanismocomplesso.org/en/iot-internet-of-things/
-
-###8. Einige Eckdaten zu IoT
+###7. Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 
-###9. Das Internet der Dinge und das vernetzte Heim
+###8. Das Internet der Dinge und das vernetzte Heim
 https://de.control4.com/files/large/165a3886705c7e8
 
-###10. Das vernetzte Leben bis 2020
+###9. Das vernetzte Leben bis 2020
 https://gigaom.com/2011/10/13/internet-of-things-will-have-24-billion-devices-by-2020/
 
 ***
@@ -90,16 +87,8 @@ ___________________________________________________________________
 
 ___________________________________________________________________
 
-**Merkmale zu 7. IoT - Internet der Dinge**
 
-Wachstum von IoT im vergleich zur der Weltbevölkerung 
-                                                       Geräte pro Person
-* 6,2 Milliarden Menschen auf 12,5 Milliarden Geräte -> 2x
-* 7,2 Milliarden Menschen auf 25 Milliarden Geräte   -> 3,5x
-* 7,6 Milliarden Menschen auf 50 Milliarden Geräte   -> 6,5x 
-___________________________________________________________________
-
-**Merkmale zu 8. Einige Eckdaten zu IoT**
+**Merkmale zu 7. Einige Eckdaten zu IoT**
 * 1990 = 300.000 DesktopComupert---> 2000 = 300.000 Millionen ---> 2016 = 2 Milliarden Smartphones ---> 2020 = 13 Milliarden 
 * Umsatz durch IoT im Jahr 2020: 50,1€ Milliarden
 
@@ -117,7 +106,7 @@ Wertanstieg durch IoT
 
 ___________________________________________________________________
 
-**Merkmale zu 9. Das Internet der Dinge und das vernetzte Heim**
+**Merkmale zu 8. Das Internet der Dinge und das vernetzte Heim**
 
 2012 = 9 Milliarden verbundene Geräte 
 
@@ -126,7 +115,7 @@ ___________________________________________________________________
 ___________________________________________________________________
 
 
-**Merkmale zu 10. Das vernetzte Leben bis 2020**
+**Merkmale zu 9. Das vernetzte Leben bis 2020**
 
 2011 
 * 6 Milliarden -> Mobile Geräte
@@ -265,12 +254,13 @@ ___________________________________________________________________
 ________________________________________________________________
 Autor:control4.com
 
-Quelle von Autor: keine ANgaben
+Quelle von Autor: keine Angaben
 
 Zeit der Erstellung: 17. Dezember 2015 18:50
 
 ___________________________________________________________________
 **MetaDaten zu 10. Das vernetzte Leben bis 2020**
+
 Autor: Om Malik  https://gigaom.com
 
 Quelle von Autor: keine ANgaben
@@ -287,8 +277,8 @@ Zeit der Erstellung: 13. Oktober 2011  10:40
 
 ___________________________________________________________________
 Anzahl Geräte
-
-
+2 Gemeinsame Link
+Internet 
 
 
 ***
