@@ -30,6 +30,7 @@ https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetz
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 
 ***
+***
 # Extrahierte Daten
 _Merkmale und Merkmalausprägung aus den Infografiken_
 ___________________________________________________________________
@@ -112,7 +113,7 @@ ___________________________________________________________________
 
 
 ***
-
+***
 #Datenschema
 ### Metadaten über Datenquelle
 
@@ -231,8 +232,8 @@ Zeit der Erstellung: 27. September 2016
 
 ___________________________________________________________________
 
-
-
+***
+***
 ###Merkmale für gemeinsame Datenbasis
 _Anzahl Geräte_
 
@@ -241,7 +242,7 @@ ___________________________________________________________________
 
 
 ___________________________________________________________________
-
+***
 ***
 #Erste Fragen
 _bspw. Wieviele Geräte?
