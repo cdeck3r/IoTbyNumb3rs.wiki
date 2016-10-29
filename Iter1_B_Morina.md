@@ -252,7 +252,7 @@ ___________________________________________________________________
 
 Autor: Om Malik  https://gigaom.com
 
-Quelle von Autor: keine ANgaben
+Quelle von Autor: keine Angaben
 
 Zeit der Erstellung: 13. Oktober 2011  10:40
 
@@ -270,5 +270,6 @@ Internet
 ***
 ***
 #Erste Fragen
-_bspw. Wieviele Geräte?
+Wo her stammen die Informationen genau?
+
 
