@@ -36,6 +36,7 @@ ___________________________________________________________________
 **Merkmale zu 1. Ranking basierend auf Webanalyse**
 * 300 Milliarden US $ bis 2020 
 * Ab 2020 sind 4 Trillionen $ Umsatzgewinne möglich (Weltweit).
+
 ___________________________________________________________________
 
 **Merkmale zu 2. Installierte Internet Geräte (Globale Basisprognose)**
@@ -43,6 +44,49 @@ ___________________________________________________________________
 
 
 ___________________________________________________________________
+
+
+**Merkmale zu 3. Geschätzte Anzahl der installierten IoT Geräte nach Sektoren**
+
+
+
+___________________________________________________________________
+
+
+**Merkmale zu 4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind**
+
+
+
+___________________________________________________________________
+
+
+
+**Merkmale zu 5. Fakten zu IoT**
+
+
+
+___________________________________________________________________
+
+
+
+**Merkmale zu 6. Prognose zum Umsatz mit dem Internet der Dinge (IoT) in Deutschland**
+
+
+
+___________________________________________________________________
+
+**Merkmale zu 7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
+
+
+
+___________________________________________________________________
+
+**Merkmale zu 8. Einige Eckdaten zu IoT**
+
+
+
+___________________________________________________________________
+
 
 
 
