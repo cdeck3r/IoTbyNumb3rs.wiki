@@ -126,9 +126,10 @@ ___________________________________________________________________
 
 **MetaDaten zu 3. Installierte Internet Geräte (Globale Basisprognose)**
 ________________________________________________________________
-Autor:
+Autor: Nic Brisbourne
 
-Quelle von Autor:
+Quelle von Autor: https://www4.strategyanalytics.com/default.aspx?mod=pressreleaseviewer&a0=5610
+Autor von der Quelle: David Mercer
 
 Zeit der Erstellung (Upload): 22 November 2014
 
