@@ -90,7 +90,7 @@ ___________________________________________________________________
 
 **Merkmale zu 7. Einige Eckdaten zu IoT**
 * 1990 = 300.000 DesktopComupert---> 2000 = 300.000 Millionen ---> 2016 = 2 Milliarden Smartphones ---> 2020 = 13 Milliarden 
-* Umsatz durch IoT im Jahr 2020: 50,1€ Milliarden
+* Zusätzliche Umsatz durch IoT im Jahr 2020: 50,1€ Milliarden
 
 
 Wertanstieg durch IoT 
@@ -270,6 +270,20 @@ Internet
 ***
 ***
 #Erste Fragen
-Wo her stammen die Informationen genau?
+
+> > Wo her stammen die Informationen genau?
+
+Wie hoch sind die Umsätze im Jahr 2020, Weltweit?
+
+Wie hoch ist der Wertanstieg durch IoT für Unternehmen?
+
+Die Anzahl an Geräten? 
+
+
+
+***
+***
+
+
 
 
