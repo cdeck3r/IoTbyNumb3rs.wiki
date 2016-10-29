@@ -23,8 +23,8 @@ http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infograph
 ###6. Prognose zur Anzahl vernetzter Geräte weltweit in den Jahren 2003 bis 2020
 http://www.zukunftsstark.org/internet-der-dinge/
 
-###7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit
-https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
+###7. IoT - Internet der Dinge 
+http://www.meccanismocomplesso.org/en/iot-internet-of-things/
 
 ###8. Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
@@ -39,8 +39,8 @@ ___________________________________________________________________
 * Ab 2020 sind 4 Trillionen $ Umsatzgewinne möglich (Weltweit).
 * 4 Milliarden verbundenen Menschen
 * +25 Millionen zusätzliche Apps 
-* 25 Milliarden Embedded und Intelligente System 
-* 50 Trillionen zusätzliche Datenmengen
+* 25 Milliarden zusätzliche Eingebettete und Intelligente System 
+* 50 Trillionen GB zusätzliche Datenmengen
 
 ___________________________________________________________________
 
@@ -84,10 +84,13 @@ ___________________________________________________________________
 
 ___________________________________________________________________
 
-**Merkmale zu 7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
+**Merkmale zu 7. IoT - Internet der Dinge 
 
-
-
+Wachstum von IoT im vergleich zur der Weltbevölkerung 
+                                                       Geräte pro Person
+* 6,2 Milliarden Menschen auf 12,5 Milliarden Geräte -> 2x
+* 7,2 Milliarden Menschen auf 25 Milliarden Geräte   -> 3,5x
+* 7,6 Milliarden Menschen auf 50 Milliarden Geräte   -> 6,5x 
 ___________________________________________________________________
 
 **Merkmale zu 8. Einige Eckdaten zu IoT**
@@ -205,11 +208,11 @@ ___________________________________________________________________
 
 **MetaDaten zu 7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
 ________________________________________________________________
-Autor:
+Autor: Fabio Nelli 
 
-Quelle von Autor:
+Quelle von Autor: keine Genaue Angaben - Steve Weinwright, General Manager of Freescale Semiconductor EMEA
 
-Zeit der Erstellung: Keine Angaben
+Zeit der Erstellung: Keine 6. Oktober 2016
 
 ___________________________________________________________________
 
@@ -237,6 +240,7 @@ _Anzahl Geräte_
 
 **Merkmale zu 1. Ranking basierend auf Webanalyse**
 ___________________________________________________________________
+
 
 
 ___________________________________________________________________
