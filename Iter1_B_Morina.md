@@ -44,7 +44,7 @@ ___________________________________________________________________
 ***
 
 #Datenschema
-_Metadaten über Datenquelle_
+### _Metadaten über Datenquelle_
 
 _bspw. Autor, Zeit_
 
@@ -67,6 +67,7 @@ www.postscapes.com, www.forbes.com, www.cyber-gear.com,
 www.iotonlinestore.com
 
 Zeit der Erstellung: Keine Angaben
+
 ___________________________________________________________________
 
 
