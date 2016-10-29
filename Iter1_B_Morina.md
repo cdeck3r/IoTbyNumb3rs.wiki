@@ -47,12 +47,12 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 ***
 
 #Datenschema
-_Metadaten über Datenquelle _
+_Metadaten über Datenquelle_
 
 _bspw. Autor, Zeit_
 
 **MetaDaten zu 1. Ranking basierend auf Webanalyse**
-
+___________________________________________________________________
 Autor: infographicsme.com
 
 Quelle von Autor: www.forbes.com, www.seeklogo.com,
@@ -68,7 +68,7 @@ www.pewnet.org, www.statista.org, www.cmo.org, www.idc.com
 www.postscapes.com, www.forbes.com, www.cyber-gear.com, 
 
 www.iotonlinestore.com
-
+___________________________________________________________________
 Zeit der Erstellung: Keine Angaben
 
 _Metadaten über Datenquelle_
