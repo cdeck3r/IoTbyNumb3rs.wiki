@@ -32,13 +32,10 @@ http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 ***
 # Extrahierte Daten
 _Merkmale und Merkmalausprägung aus den Infografiken_
-
-1-> 300 Milliarden US $ bis 2020 
-
-
-
-
-4 Trillionen $ Umsatzgewinne Weltweit
+___________________________________________________________________
+**Merkmale zu 1. Ranking basierend auf Webanalyse**
+*  300 Milliarden US $ bis 2020 
+* 4 Trillionen $ Umsatzgewinne Weltweit
 
 
 
@@ -48,11 +45,9 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 
 #Datenschema
 
-
-
 **MetaDaten zu 1. Ranking basierend auf Webanalyse**
 
-_Metadaten über Datenquelle
+_Metadaten über Datenquelle_
 
 _bspw. Autor, Zeit_
 ___________________________________________________________________
