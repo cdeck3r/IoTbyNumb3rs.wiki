@@ -8,7 +8,7 @@ _Link Sammlungen: URLs zu IoT Infografiken_
 ###1. Ranking basierend auf Webanalyse
 http://infographicsme.com/IoT.php
 
-### Installierte Internet Geräte (Globale Basisprognose)
+###2. Installierte Internet Geräte (Globale Basisprognose)
 http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png
 
 ### Geschätzte Anzahl der installierten IoT Geräte nach Sektoren
@@ -34,23 +34,22 @@ http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 _Merkmale und Merkmalausprägung aus den Infografiken_
 ___________________________________________________________________
 **Merkmale zu 1. Ranking basierend auf Webanalyse**
-*  300 Milliarden US $ bis 2020 
-* 4 Trillionen $ Umsatzgewinne Weltweit
-
-
+* 300 Milliarden US $ bis 2020 
+* Ab 2020 sind 4 Trillionen $ Umsatzgewinne möglich (Weltweit).
+___________________________________________________________________
+**Merkmale zu 2. Installierte Internet Geräte (Globale Basisprognose)**
 
 
 
 ***
 
 #Datenschema
-
-**MetaDaten zu 1. Ranking basierend auf Webanalyse**
-
 _Metadaten über Datenquelle_
 
 _bspw. Autor, Zeit_
-___________________________________________________________________
+
+**MetaDaten zu 1. Ranking basierend auf Webanalyse**
+________________________________________________________________
 Autor: infographicsme.com
 
 Quelle von Autor: www.forbes.com, www.seeklogo.com,
@@ -66,10 +65,12 @@ www.pewnet.org, www.statista.org, www.cmo.org, www.idc.com
 www.postscapes.com, www.forbes.com, www.cyber-gear.com, 
 
 www.iotonlinestore.com
-___________________________________________________________________
-Zeit der Erstellung: Keine Angaben
 
-_Metadaten über Datenquelle_
+Zeit der Erstellung: Keine Angaben
+___________________________________________________________________
+
+
+_M_
 Anzahl Geräte
 
 4 Milliarden verbundenen Menschen
