@@ -129,7 +129,10 @@ ___________________________________________________________________
 ________________________________________________________________
 Autor: Nic Brisbourne
 
+Internetseite vom Autor: http://www.theequitykicker.com/
+
 Quelle vom Autor: https://www4.strategyanalytics.com/default.aspx?mod=pressreleaseviewer&a0=5610
+
 
 Autor von der Quelle: David Mercer
 
