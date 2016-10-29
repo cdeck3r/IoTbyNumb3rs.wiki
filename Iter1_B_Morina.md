@@ -223,18 +223,7 @@ Zeit der Erstellung: 2 Februar 2016
 ___________________________________________________________________
 
 
-**MetaDaten zu 7. Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit**
-________________________________________________________________
-Autor: Fabio Nelli 
-
-Quelle von Autor: keine Genaue Angaben - Steve Weinwright, General Manager of Freescale Semiconductor EMEA
-
-Zeit der Erstellung: Keine 6. Oktober 2016
-
-___________________________________________________________________
-
-
-**MetaDaten zu 8. Einige Eckdaten zu IoT**
+**MetaDaten zu 7. Einige Eckdaten zu IoT**
 ________________________________________________________________
 Autor:manage it It-stategien und Lösungen 
 
@@ -250,7 +239,7 @@ Zeit der Erstellung: 27. September 2016
 
 ___________________________________________________________________
 
-**MetaDaten zu 9. Das Internet der Dinge und das vernetzte Heim**
+**MetaDaten zu 8. Das Internet der Dinge und das vernetzte Heim**
 ________________________________________________________________
 Autor:control4.com
 
@@ -259,16 +248,13 @@ Quelle von Autor: keine Angaben
 Zeit der Erstellung: 17. Dezember 2015 18:50
 
 ___________________________________________________________________
-**MetaDaten zu 10. Das vernetzte Leben bis 2020**
+**MetaDaten zu 9. Das vernetzte Leben bis 2020**
 
 Autor: Om Malik  https://gigaom.com
 
 Quelle von Autor: keine ANgaben
 
 Zeit der Erstellung: 13. Oktober 2011  10:40
-
-
-
 
 
 ***
