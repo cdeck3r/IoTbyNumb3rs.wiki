@@ -51,7 +51,7 @@ _Metadaten über Datenquelle _
 
 _bspw. Autor, Zeit_
 
-**MetaDaten -> 1. Ranking basierend auf Webanalyse**
+**MetaDaten zu 1. Ranking basierend auf Webanalyse**
 
 Autor: infographicsme.com
 
