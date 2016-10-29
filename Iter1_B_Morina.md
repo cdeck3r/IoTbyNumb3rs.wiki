@@ -71,9 +71,6 @@ ___________________________________________________________________
 **Merkmale zu 5. Fakten zu IoT**
 * Heutzutage sind ca. 10 Milliarden geräte mit dem Internet verbunden
 * Bis 2020 wird der Datenvolumen doppelt so hoch sein wie im Jahre 2012
-* Der Umsatz (2013) durch verbundene Geräte beträgt 200 Millionen US Dollar und im Jahre 2020 beträgt 
-der Umsatz ca. 1.7 Trillionen US$.
-
 
 
 ___________________________________________________________________
@@ -94,7 +91,18 @@ ___________________________________________________________________
 
 **Merkmale zu 8. Einige Eckdaten zu IoT**
 * 1990 = 300.000 DesktopComupert---> 2000 = 300.000 Millionen ---> 2016 = 2 Milliarden Smartphones ---> 2020 = 13 Milliarden 
+* Umsatz durch IoT im Jahr 2020: 50,1€ Milliarden
 
+
+Farbriken Wertanstieg durch IoT 
+*Büros: 110€ Mrd.
+*Bauwesen: 545€ Mrd.
+*Gesundheit: 885€ Mrd.
+*Zuhause: 275€ Mrd.
+*Einzelhandel: 805€ Mrd.
+*Infrastruktur: 705€ Mrd.
+*Städte: 1,3€ Bio.
+Fabriken: 2,5€ Bio.
 
 
 ___________________________________________________________________
@@ -208,11 +216,17 @@ ___________________________________________________________________
 
 **MetaDaten zu 8. Einige Eckdaten zu IoTt**
 ________________________________________________________________
-Autor:
+Autor:manage it It-stategien und Lösungen 
 
-Quelle von Autor:
+Internetseite von Autor: http://ap-verlag.de
 
-Zeit der Erstellung: Keine Angaben
+Quelle von Autor: www.uk.rs-online.com/iot-internet-of-things
+
+www.de.statista.com/statistik/daten/studie/538008/umfrage/prognose-zum-umsatz-mit-dem-Internet-der-dinge-in-deutschland/mckinsey.com/business-technology/our-insights/the-internet-of-things-the-value-of-digitizing-the-physical-world
+
+www.computerwoche.de/a/wie-unternehmen-vom-internet-der-dinge-profitieren.3315002,2
+
+Zeit der Erstellung: 27. September 2016
 
 ___________________________________________________________________
 
