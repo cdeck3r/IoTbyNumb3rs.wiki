@@ -44,7 +44,7 @@ ___________________________________________________________________
 ***
 
 #Datenschema
-### _Metadaten über Datenquelle_
+### Metadaten über Datenquelle
 
 _bspw. Autor, Zeit_
 
@@ -56,9 +56,9 @@ Quelle von Autor: www.forbes.com, www.seeklogo.com,
 
 www.businesswire.com, www.emarsys.com, www.time.com  
 
-www.blog.hootsuite.com, www.mckinsey.com, wwww.cisco.com 
+www.blog.hootsuite.com, www.mckinsey.com, www.cisco.com 
 
-www.pwc.com, www.njit.edu, www.edweek.com, wwww.mktcdn.uberflic.com
+www.pwc.com, www.njit.edu, www.edweek.com, www.mktcdn.uberflic.com
 
 www.pewnet.org, www.statista.org, www.cmo.org, www.idc.com
 
@@ -71,9 +71,11 @@ Zeit der Erstellung: Keine Angaben
 ___________________________________________________________________
 
 
-_M_
-Anzahl Geräte
+###Merkmale für gemeinsame Datenbasis
+_Anzahl Geräte_
 
+**Merkmale zu 1. Ranking basierend auf Webanalyse**
+___________________________________________________________________
 4 Milliarden verbundenen Menschen
 
 +25 Millionen zusätzliche Apps 
@@ -81,6 +83,8 @@ Anzahl Geräte
 25 Milliarden Embedded und Intelligente System 
 
 50 Trillionen zusätzliche Datenmengen
+
+___________________________________________________________________
 
 ***
 #Erste Fragen
