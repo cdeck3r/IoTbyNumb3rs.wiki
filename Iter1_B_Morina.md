@@ -128,11 +128,11 @@ ___________________________________________________________________
 
 **Merkmale zu 10. Das vernetzte Leben bis 2020
 
-              2011 
+2011 
 * 6 Milliarden -> Mobile Geräte
 * 9 Milliarden -> Gesamt Geräte 
 
-              2020
+2020
 * 12 Milliarden -> Mobile Geräte
 * 24 Milliarden -> Gesamt Geräte 
 
