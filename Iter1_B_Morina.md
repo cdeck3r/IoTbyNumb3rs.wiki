@@ -262,16 +262,22 @@ Zeit der Erstellung: 13. Oktober 2011  10:40
 ###Merkmale für gemeinsame Datenbasis
 
 ___________________________________________________________________
+
 Anzahl Geräte
-2 Gemeinsame Link
-Internet 
+
+Wertschöpfung im Jahr 2020 durch IoT
+
+Allgemeine Prognose zum Jahr 2020
+
+Vergleiche der heutige Zeit bis zum Jahr 2020 
+
 
 
 ***
 ***
 #Erste Fragen
-
-> > Wo her stammen die Informationen genau?
+___________________________________________________________________
+Wo her stammen die Informationen genau?
 
 Wie hoch sind die Umsätze im Jahr 2020, Weltweit?
 
