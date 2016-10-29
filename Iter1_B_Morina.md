@@ -29,6 +29,12 @@ http://www.meccanismocomplesso.org/en/iot-internet-of-things/
 ###8. Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
 
+###9. Das Internet der Dinge und das vernetzte Heim
+https://de.control4.com/files/large/165a3886705c7e8
+
+###10. Das vernetzte Leben bis 2020
+https://gigaom.com/2011/10/13/internet-of-things-will-have-24-billion-devices-by-2020/
+
 ***
 ***
 # Extrahierte Daten
@@ -109,6 +115,28 @@ Farbriken Wertanstieg durch IoT
 * Städte: 1,3€ Bio.
 * Fabriken: 2,5€ Bio.
 
+___________________________________________________________________
+
+**Merkmale zu 9. Das Internet der Dinge und das vernetzte Heim
+
+2012 = 9 Milliarden verbundene Geräte 
+
+2020 = 40 Milliarden verbundene Geräte 
+
+___________________________________________________________________
+
+
+**Merkmale zu 10. Das vernetzte Leben bis 2020
+
+              2011 
+* 6 Milliarden -> Mobile Geräte
+* 9 Milliarden -> Gesamt Geräte 
+
+              2020
+* 12 Milliarden -> Mobile Geräte
+* 24 Milliarden -> Gesamt Geräte 
+
+In Jahre 2020 geht man davon aus, das die Umsätze bei 1.2 $ Trillionen liegen 
 
 
 ***
@@ -233,6 +261,26 @@ Zeit der Erstellung: 27. September 2016
 
 ___________________________________________________________________
 
+**MetaDaten zu 8. Einige Eckdaten zu IoTt**
+________________________________________________________________
+Autor:control4.com
+
+Quelle von Autor: keine ANgaben
+
+Zeit der Erstellung: 17. Dezember 2015 18:50
+
+___________________________________________________________________
+
+Autor: Om Malik  https://gigaom.com
+
+Quelle von Autor: keine ANgaben
+
+Zeit der Erstellung: 13. Oktober 2011  10:40
+
+
+
+
+
 ***
 ***
 ###Merkmale für gemeinsame Datenbasis
@@ -248,3 +296,4 @@ ___________________________________________________________________
 ***
 #Erste Fragen
 _bspw. Wieviele Geräte?
+
