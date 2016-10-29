@@ -44,7 +44,8 @@ ___________________________________________________________________
 ___________________________________________________________________
 
 **Merkmale zu 2. Installierte Internet Geräte (Globale Basisprognose)**
-* 33 Milliarden Internet Geräta bis 2020
+* 33 Milliarden Internet Geräte bis 2020
+* Fast 12 Milliarden Geräte die mit dem Internet Verbunden sind -> Weltweit (stand:2014)
 
 
 ___________________________________________________________________
@@ -128,7 +129,8 @@ ___________________________________________________________________
 ________________________________________________________________
 Autor: Nic Brisbourne
 
-Quelle von Autor: https://www4.strategyanalytics.com/default.aspx?mod=pressreleaseviewer&a0=5610
+Quelle vom Autor: https://www4.strategyanalytics.com/default.aspx?mod=pressreleaseviewer&a0=5610
+
 Autor von der Quelle: David Mercer
 
 Zeit der Erstellung (Upload): 22 November 2014
