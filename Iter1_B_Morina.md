@@ -49,18 +49,18 @@ _Merkmale und Merkmalausprägung aus den Infografiken_
 #Datenschema
 _Metadaten über Datenquelle _
 _bspw. Autor, Zeit_
--> 1.
+**MetaDaten -> 1. Ranking basierend auf Webanalyse**
+
 Autor: infographicsme.com
+
 Zeit der Erstellung: Keine Angaben
 
-_Metadaten über Datenquelle _
+_Metadaten über Datenquelle_
 Anzahl Geräte
 
 4 Milliarden verbundenen Menschen
 
 +25 Millionen zusätzliche Apps 
-
-25 Milliarden Embedded und Intelligente System 
 
 25 Milliarden Embedded und Intelligente System 
 
