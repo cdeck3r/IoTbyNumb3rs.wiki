@@ -19,9 +19,12 @@ Ziel: Zahlenmaterial besser verstehen und qualitativ einschätzen zu können.
 
 **Projektteam:**
 
-* ...
-* ...
-* ...
+* Guelnur Bayrak
+* Giuliano Sauter
+* Alessio dal Cero
+* Blerta Duraku
+* Bekim Morina
+* Joel Angelo Ferreira Pereira
 
 ## Ansatz und Vorgehen 
 
