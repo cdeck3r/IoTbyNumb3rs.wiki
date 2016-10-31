@@ -29,4 +29,6 @@ Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Date
 
 * [Guelnur Bayrak](iter1_g_bayrak)
 * [Giuliano Sauter](iter1_g_sauter)
-* ...
+* [Alessio dal Cero](Iter1_A_DalCero)
+* [Blerta Duraku](Iter1_B_Duraku)
+* [Bekim Morina](Iter1_B_Morina)
