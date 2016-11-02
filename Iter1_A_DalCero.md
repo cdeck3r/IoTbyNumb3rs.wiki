@@ -498,6 +498,66 @@ Ursprungsquelle: IoT Analytics, Umfrage 640+
 ### gemeinsames Datenschema
 
 
+# Graphik 6
+
+![Graphik 6](https://www.semiwiki.com/forum/attachments/content/attachments/16586d1455595484-iot-networks-5g-jpg?s=33b4bfbe6913c8116b79ffaaf34205e1)
+
+###Linksammlung (Datenquelle)
+1. [IoT Link 6](https://www.semiwiki.com/forum/attachments/content/attachments/16586d1455595484-iot-networks-5g-jpg?s=33b4bfbe6913c8116b79ffaaf34205e1)
+
+Datenquelle: http://www.semiwiki.com/forum/content/5492-iot-implementation-challenges.html
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr: 2014
+
+**Jahr:            1984**
+
+1G = 2kbps
+
+
+**Jahr:            1999**
+
+2G = 14-64kbps
+
+
+**Jahr:            2002**
+
+3G = 2Mbps
+
+
+**Jahr:            1984**
+
+4G = 200Mbps to 1Gbps
+
+
+**Jahr:            2020**
+
+5G = 1Gbps and higher
+
+
+
+
+### Liste mit Fragen
+
+Welche Datenmengen benötigen online Geräte?
+Welche neuen Technologien entstehen daraus ?
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über Datenübertragung der Geräte
+
+Ursprungsquelle: Roopali Sood and Atul Garg
+
+### gemeinsames Datenschema
+
+
+
+
+
+
 
 
 
