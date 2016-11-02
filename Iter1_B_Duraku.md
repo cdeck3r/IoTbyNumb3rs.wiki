@@ -21,6 +21,7 @@ https://home.kpmg.com/au/en/home/insights/2016/04/internet-of-things-threat-oppo
 * 1,9 Mrd verkaufte smart-home Geräte (Wert: $490 Mrd)
 * 2/3 der Konsumenten planen vernetze Technologien einzusetzen
 
+
 ********
 
 ![]( https://www.digitalcatapultcentre.org.uk/wp-content/uploads/2015/04/IOT-Infographic-v4-black.png)
