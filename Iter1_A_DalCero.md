@@ -54,7 +54,7 @@ Geräte/Person  : 6,58
 
 ### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
 
-Kategorie: Prognose
+Kategorie: Prognose über online Geräte pro Person, Weltweit
 
 Ursprungsquelle: Cisco IBSG, April 2011
 
@@ -88,21 +88,27 @@ Thermostate online       : 59%
 **Benutzung der online Geräteart**
 
 smartphone:   2011 = 20%
+
               2015 = 43%
 
 tablet:       2011 = 8%
+
               2015 = 44%
 
 mediaplayer:  2011 = 18%
+
               2015 = 49%
 
 laptop:       2013 = 40%
+
               2015 = 30%
 
 desktop:      2013 = 37%
+
               2015 = 25%
 
 Internet TV:  2011 = 18%
+
               2015 = 44%
 
 
