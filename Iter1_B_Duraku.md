@@ -64,12 +64,13 @@ https://www.micrium.com/iot/cloud/
 # Extrahierte Daten
 
 _Merkmale und Merkmalsausprägungen aus den Infografiken_
+* Große Unterschiede in den Prognosen für 2020
 
 # Datenschema 
 
 ## Metadaten über Datenquellen
 
-_bspw. Autor, Zeit, ..._
+* Die Infografiken können größtenteils auf Gartner, IBM, Cisco zurückverfolgt werden
 
 
 
