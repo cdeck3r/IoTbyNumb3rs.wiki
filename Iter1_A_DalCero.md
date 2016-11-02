@@ -251,4 +251,109 @@ Ursprungsquelle: ABI Research
 
 
 
+# Graphik 4
+
+![Graphik 4](https://www.semiwiki.com/forum/attachments/content/attachments/16587d1455595553-iot-market-numbers-jpg?s=33b4bfbe6913c8116b79ffaaf34205e1)
+
+###Linksammlung (Datenquelle)
+1. [IoT Link 4](https://www.semiwiki.com/forum/attachments/content/attachments/16587d1455595553-iot-market-numbers-jpg?s=33b4bfbe6913c8116b79ffaaf34205e1)
+
+Datenquelle: http://www.semiwiki.com/forum/content/5492-iot-implementation-challenges.html
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr: 2015
+
+**Jahr:            1993**
+
+
+Geräte online  : 0.001 Milliarden
+
+
+**Jahr:            2003**
+
+
+Geräte online  : 0,5 Milliarden
+
+
+**Jahr:            2012**
+
+
+Geräte online  : 8,7   Milliarden
+
+
+
+**Jahr:            2013**
+
+
+Geräte online  : 11,2   Milliarden
+
+
+**Jahr:            2014**
+
+
+Geräte online  : 14,4 Milliarden
+
+
+**Jahr:            2015**
+
+
+Geräte online  : 18,2   Milliarden
+
+
+
+**Jahr:            2016**
+
+
+Geräte online  : 22,7   Milliarden
+
+
+**Jahr:            2017**
+
+
+Geräte online  : 28,4 Milliarden
+
+
+**Jahr:            2018**
+
+
+Geräte online  : 34,8   Milliarden
+
+
+
+**Jahr:            2019**
+
+
+Geräte online  : 42,1   Milliarden
+
+
+
+**Jahr:            2020**
+
+
+Geräte online  : 50,1   Milliarden
+
+
+### Liste mit Fragen
+
+Wie kommen diese Zahlen zustande ?
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über online Geräte, Weltweit
+
+Ursprungsquelle: National Cable & Telecommunications Association, April 2015
+
+### gemeinsames Datenschema
+
+
+
+
+
+
+
+
+
 
