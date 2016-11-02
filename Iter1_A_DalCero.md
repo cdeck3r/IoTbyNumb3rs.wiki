@@ -350,6 +350,153 @@ Ursprungsquelle: National Cable & Telecommunications Association, April 2015
 
 
 
+# Graphik 5
+
+![Graphik 5](http://www.what-the-data.com/wp-content/uploads/2016/08/List-of-640-IoT-projects-min.png)
+
+###Linksammlung (Datenquelle)
+1. [IoT Link ](http://www.what-the-data.com/wp-content/uploads/2016/08/List-of-640-IoT-projects-min.png)
+
+Datenquelle: https://iot-analytics.com/top-10-iot-project-application-areas-q3-2016/
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr: 2016
+
+
+
+
+**1. Connected Indusrty 22%**
+
+
+
+Amerika:          ca.43% Millionen
+
+Europa:           ca.30% Millionen
+
+Apac:             ca.20% Millnionen
+
+
+
+
+**2. Smart City 20%**
+
+
+
+Amerika:          ca.31% Millionen
+
+Europa:           ca.47% Millionen
+
+Apac:             ca.15% Millionen
+
+
+
+**3. Smart Energy 13%**
+
+
+
+Amerika:          ca.49% Millionen
+
+Europa:           ca.24% Millionen
+
+Apac:             ca.25% Millionen
+
+
+**4. Connected Car 13%**
+
+
+
+Amerika:          ca.43% Millionen
+
+Europa:           ca.33% Millionen
+
+Apac:             ca.17% Millionen
+
+
+**5. Other 8%**
+
+
+
+Amerika:          ca.46% Millionen
+
+Europa:           ca.33% Millionen
+
+Apac:             ca.13% Millionen
+
+
+
+**6. Smart Agriculture 6%**
+
+
+
+Amerika:          ca.48% Millionen
+
+Europa:           ca.31% Millionen
+
+Apac:             ca.17% Millionen
+
+
+
+**7. Conntected Building 5%**
+
+
+
+Amerika:          ca.48% Millionen
+
+Europa:           ca.33% Millionen
+
+Apac:             ca.12% Millionen
+
+
+
+**8. Connected Health 5%**
+
+
+
+Amerika:          ca.61% Millionen
+
+Europa:           ca.30% Millionen
+
+Apac:             ca.6% Millionen
+
+
+
+**9. Smart Retail 4%**
+
+
+
+Amerika:          ca.52% Millionen
+
+Europa:           ca.30% Millionen
+
+Apac:             ca.13% Millionen
+
+
+
+**2. Smart Supply Chain 4%**
+
+
+
+Amerika:          ca.57% Millionen
+
+Europa:           ca.35% Millionen
+
+Apac:             ca.4% Millionen
+
+
+### Liste mit Fragen
+
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Statistik über prozentuale Verteilung der IoT Segmente, Weltweit
+
+Ursprungsquelle: IoT Analytics, Umfrage 640+
+
+### gemeinsames Datenschema
+
 
 
 
