@@ -87,27 +87,39 @@ Thermostate online       : 59%
 
 **Benutzung der online Geräteart**
 
-smartphone:   2011 = 20%
+smartphone:   
+
+              2011 = 20%
 
               2015 = 43%
 
-tablet:       2011 = 8%
+tablet:       
+
+              2011 = 8%
 
               2015 = 44%
 
-mediaplayer:  2011 = 18%
+mediaplayer:  
+
+              2011 = 18%
 
               2015 = 49%
 
-laptop:       2013 = 40%
+laptop:       
+
+              2013 = 40%
 
               2015 = 30%
 
-desktop:      2013 = 37%
+desktop:     
+
+              2013 = 37% 
 
               2015 = 25%
 
-Internet TV:  2011 = 18%
+Internet TV:  
+
+              2011 = 18% 
 
               2015 = 44%
 
