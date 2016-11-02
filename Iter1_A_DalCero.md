@@ -142,3 +142,113 @@ Ursprungsquelle: AMS-IX
 Jahr:            Mai 2013
 
 ### gemeinsames Datenschema
+
+
+
+
+# Graphik 3
+
+![Graphik 3](http://blogs-images.forbes.com/gilpress/files/2014/08/iconsWithImages_page-5.jpg?width=960)
+
+###Linksammlung (Datenquelle)
+1. [IoT Link 3](http://blogs-images.forbes.com/gilpress/files/2014/08/iconsWithImages_page-5.jpg?width=960)
+
+Datenquelle: http://www.forbes.com/sites/gilpress/2014/08/22/internet-of-things-by-the-numbers-market-estimates-and-forecasts/#4ee1dd712dc9
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr: 2013
+
+**Jahr:            2014**
+
+Fahrzeuge:        ca.3 Millionen
+
+
+Nordamerika:      ca.1,5 Millionen
+
+Rest der Welt:    ca.1,5 Millionen
+
+
+**Jahr:            2018**
+
+
+Fahrzeuge:        ca.30 Millionen
+
+
+Nordamerika:      ca.10 Millionen
+
+Europa:           ca.5 Millionen
+
+Asien:            ca.4,5 Millnionen
+
+Rest der Welt:    ca.0,5 Millionen
+
+
+
+**Jahr:            2022**
+
+Fahrzeuge:        ca.110 Millionen
+
+
+Nordamerika:      ca.45 Millionen
+
+Europa:           ca.35 Millionen
+
+Asien:            ca.25 Millnionen
+
+Rest der Welt:    ca.5 Millionen
+
+
+**Jahr:            2026**
+
+
+Fahrzeuge:        ca.220 Millionen
+
+
+Nordamerika:      ca.80 Millionen
+
+Europa:           ca.65 Millionen
+
+Asien:            ca.65 Millnionen
+
+Rest der Welt:    ca.10 Millionen
+
+
+
+**Jahr:            2030**
+
+
+Fahrzeuge:        ca.400 Millionen
+
+
+Nordamerika:      ca.155 Millionen
+
+Europa:           ca.120 Millionen
+
+Asien:            ca.120 Millnionen
+
+Rest der Welt:    ca.15 Millionen
+
+
+
+
+
+### Liste mit Fragen
+
+Wird bis 2030 der größte Teil der Fahrezuge online sein ?
+
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über online Fahrzeuge, Weltweit
+
+Ursprungsquelle: ABI Research
+
+### gemeinsames Datenschema
+
+
+
+
+
