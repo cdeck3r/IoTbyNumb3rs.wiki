@@ -1,16 +1,178 @@
 # Datenquellen 
 
-_Link Sammlung; URLs zu IoT Infografiken_
+1.)	Das globale Marktvolumen rund um IoT
+
+http://www.computerwoche.de/a/sap-pumpt-milliarden-in-sein-iot-geschaeft,3324081
+
+
+2.)	Anzahl der B2B IoT Verbindungen
+
+https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png
+
+![](https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png)
+
+
+3.)	B2B-Szenarien für M2M und IoT
+
+http://www.computerwoche.de/a/ueber-machine-to-machine-und-internet-der-dinge-zur-industrie-4-0,3068010
+
+![](http://www.computerwoche.de/i/detail/artikel/3068010/1/1888693/EL_14108717028351231876514/)
+
+
+4.)	Anzahl der IoT Geräte 
+
+https://machinaresearch.com/news/press-release-global-internet-of-things-market-to-grow-to-27-billion-devices-generating-usd3-trillion-revenue-in-2025/
+
+
+5.)	Ranking Top 20 IoT Unternehmen
+
+https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png
+
+![](https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png)
+
+6.)	Anzahl der IoT Geräte
+
+https://www.result.de/internet-of-things-iot-2020-aktuelle-prognose/
+
+
+![](http://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/)
+
+7.)	Anzahl der IoT Geräte
+
+http://www.silicon.de/41618656/gartner-prognostiziert-20-milliarden-iot-geraete-bis-2020/
+
+8.)	The Internet of Things
+
+http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf
+
+ ![](cisco)
 
 # Extrahierte Daten
 
-_Merkmale und Merkmalsausprägungen aus den Infografiken_
+1.	Marktvolumen weltweit bis 2020 etwa 250 Milliarden Euro
+
+2.	Anzahl der B2B Verbindungen bis 2020 ca. 5,4 Milliarden
+
+3.	Anzahl der M2M Verbindungen bis 2020 ca. 26 Milliarden.
+Anzahl der M2M Verbindungen laut einer Studie von Bosch SI bis 2022 ca. 14 Milliarden (Quelle: Machina Research). Wobei hier ein vernetztes Auto als ein Connected Device gezählt wird.
+
+4.	Anzahl der IoT Geräte bis 2025 ca. 27 Milliarden.
+Anzahl der drahtlosen Verbindungen mit kurzer Reichweite (z.B. WLAN) wird von 71 % (Stand 2016) auf gerade einmal 72% (Prognose 2025) wachsen.
+Anzahl der Mobilfunkverbindungen wird von 334 Millionen (Stand Ende 2015) auf 2,2 Milliarden wachsen (Prognose 2025).
+Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3 Billionen Dollar (Prognose 2025).
+
+5.	16 der Top 20 Unternehmen kommen aus Nordamerika.
+3 Unternehmen aus Europa.
+1 Unternehmen aus Asien.
+
+Stand 2. Quartal 2015
+
+6.	Anzahl der IoT Geräte steigt von 4,88 Milliarden (Stand 2015) auf 25 Milliarden (Prognose 2020). 
+Ohne PCs, Tablets und Smartphones
+
+7.	Anzahl der IoT Geräte steigt von 4,9 Milliarden (Stand 2015) auf 20 Milliarden (Prognose 2020). 
+Unternehmen:
+Investition in IoT Hardware 868 Milliarden Dollar (Stand 2016) steigt auf 1,477 Billionen Dollar (Prognose 2020).
+Verbraucher:
+Investition in IoT Hardware 546 Milliarden Dollar (Stand 2016) steigt auf 1,534 Billionen Dollar (Prognose 2020).
+Beruft sich auf die Gartner Corporation.
+
+Cisco geht von einem größeren Wachstum bis 2020 aus.
+ 50 Milliarden IoT Geräte
+Allerdings stammt diese Prognose aus dem Jahr 2013
+
+8.	Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. Und für 2020 50 Milliarden Geräte.
+
 
 # Datenschema 
 
 ## Metadaten über Datenquellen
 
-_bspw. Autor, Zeit, ..._
+Zu 1.) Das globale Marktvolumen rund um IoT
+
+Autor:  Martin Bayer
+
+Xing Seite des Autors: https://www.xing.com/profile/Martin_Bayer25
+
+Erstellungsdatum: 28.09.2016 
+
+
+
+Zu 2.) Anzahl der B2B IoT Verbindungen
+
+Autor:
+
+Erstelldatum: 2015 
+
+Quelle: verizonenterprise
+
+
+Zu 3.) B2B-Szenarien für M2M und IoT
+
+	Autor: Klaus Hauptfeisch (freier Journalist München)
+	
+	Erstelldatum: 11.07.2015
+
+	Quelle: Machina Research
+
+  Zu 4.) Anzahl der IoT Geräte 
+
+	Autor: 
+
+	Erstelldatum: 03.08.2016
+
+	Quelle: Machina Research’s IoT Forecast Database
+
+Zu 5.) Top 20 IoT Unternehmen
+
+	Autor:
+
+	Erstelldatum: 2. Quartal 2015
+
+Quelle: Google, Twitter, LinkedIn, Company Websites, IoT Analytics
+
+Zu 6.) Anzahl der IoT Geräte
+
+	Autor: Alexa Brandt
+
+	Erstelldatum: 12.11.2014
+
+	Quelle: Gartner.com
+
+Zu 7.) Anzahl der IoT Geräte
+
+	Autor: Martin Schindler
+
+	Erstelldatum: 11.11.2015, 11:22 Uhr
+
+	Quelle: Gartner.com (November 2015), Cisco.com
+
+Zu 8.) The Internet of Things
+
+	Autor: Dave Evans
+
+	Erstelldatum: April 2011
+	
+1.		Quelle: Source: Wikipedia, 2011. 
+2.	Source: Cisco IBSG, 2011. 
+3.	Sources: U.S. Census Bureau, 2010; Forrester Research, 2003. 
+4.	Source: Wikipedia, 2010. 
+5.	Sources: Cisco IBSG, 2010; U.S. Census Bureau, 2010. 
+6.	While no one can predict the exact number of devices connected to the Internet at any given time, the methodology of applying a constant (Internet doubling in size every 5.32 years) to a generally agreed-upon number of connected devices at a point in time (500 million in 2003) provides an estimate that is appropriate for the purposes of this paper. Sources: “Internet Growth Follows Moore's Law Too,” Lisa Zyga, PhysOrg.com, January 14, 2009, http://www.physorg.com/news151162452.html; George Colony, Forrester Research founder and chief executive officer, March 10, 2003, http://www.infoworld.com/t/platforms/forrester-ceo-web-services-next-it-storm-873 
+7.	Source: “Planetary Skin: A Global Platform for a New Era of Collaboration,” Juan Carlos Castilla-Rubio and Simon Willis, Cisco IBSG, March 2009, http://www.cisco.com/web/about/ac79/docs/pov/Planetary_Skin_POV_vFINAL_spw _jc_2.pdf 
+8.	Source: World Internet Stats: Usage and Population Statistics, June 30, 2010. 
+9.	Sources: Cisco, 2010; HP, 2010. 
+10.	Source: “The Networked Pill,” Michael Chorost, MIT Technology Review, March 20, 2008, http://www.technologyreview.com/biomedicine/20434/?a=f 
+11.	Source: “Researchers Debut One-Cubic-Millimeter Computer, Want to Stick It in Your Eye,” Christopher Trout, Endadget, February 26, 2011, http://www.engadget.com/2011/02/26/researchers-debut-one-cubic-millimeter- computer-want-to-stick-i/ 
+12.	Cisco’s Internet Routing in Space (IRIS) program uses the Cisco Space Router to extend IP access using satellites. The router eliminates the need to send data to and from an extra ground station, which can be expensive and time-consuming. Further, Cisco Space Routers extend IP access to areas not covered by traditional ground networks or 3G networks, delivering consistent and pervasive IP capabilities regardless of geographic location. 
+13.	Source: “The Discovery of the Molecular Structure of DNA,” NobelPrize.org. 
+14.	Source: “Augmented Business,” The Economist, November 2010. 
+15.	Source: Fortune at the Bottom of the Pyramid: Eradicating Poverty Through Profits, Dr. C.K. Prahalad. 
+16.	Source: “India Has Its Own Kind of Power Struggle,” The Wall Street Journal, Jackie Range, August 7, 2009. 
+17.	Source: United Nations, 2010. 
+18.	Source: “Smart Dust Sensor Network with Piezoelectric Energy Harvesting,” Yee Win Shwe and Yung C. Liang, ICITA, 2009, http://www.icita.org/papers/34-sg-Liang- 217.pdf 
+19.	Source: “First Practical Nanogenerator Produces Electricity with Pinch of the Fingers,” PhysOrg.com, March 29, 2011, http://www.physorg.com/news/2011-03- nanogenerator-electricity-fingers.html 
+
 
 ## Merkmale für gemeinsame Datenbasis
 
