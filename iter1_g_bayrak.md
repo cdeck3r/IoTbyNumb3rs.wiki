@@ -101,10 +101,10 @@ ___________________________________________________________________
 # Infografik 
 
 
-* 6. „Was alles vernetzt wird“
+* (6)„Was alles vernetzt wird“
 
 
-* 7. "Internet of Things"
+* (7)"Internet of Things"
 
 ***
 
