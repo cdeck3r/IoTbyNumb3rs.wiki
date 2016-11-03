@@ -53,22 +53,25 @@ _bspw. Autor, Zeit_
 9. Mark-David Militz. 2016 
 
 ***
-_______________________________________________________________
 #Merkmale für gemeinsame Datenbasis
-________________________________________________________________
-
 Anzahl Geräte
-
 1. —>keine genauen Zahlen; 30 bis 35 Prozent aller weltweit hergestellten IoT-Devices (Sensoren etc.) werden verbaut
+
 2.—> 
+
 3.—> 
+
 4.—>30 Milliarden „Dinge“ werden bis 2020 vernetzt 
+
 5. —>6 Milliarden vernetzte IoT-Geräte bis 2021; vernetzte Geräte solle zwischen 2015 und 2021 jährlich um 23 Prozent steigen
+
 6.—> Attacken auf 152.000 Systemen 
+
 7.—>Weltweit: 6.4 Milliarden Geräte in 2016 
+
 8.—>  24 Milliarden vernetzte Dinge
+
 9.—> 2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
-***
 
 ***
 #Erste Fragen
@@ -83,8 +86,6 @@ ___________________________________________________________________
 7. Wie viel Geräte werden in 2020 vernetzt sein? 
 8. Welche Geräte werden vernetzt? 
 9. Woher stammen diese Zahlen? 
-***
-
 ***
 
 # Infografik 
