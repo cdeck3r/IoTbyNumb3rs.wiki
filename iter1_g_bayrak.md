@@ -70,7 +70,7 @@ Anzahl Geräte
 
 1.—>keine genauen Zahlen;30 bis 35 Prozent aller weltweit hergestellten IoT-Devices (Sensoren etc.) werden verbaut
 
-2.—> 
+2.—> keine Angabe; Lösungen für die Automotive-, Elektronik-, Fertigungs-, Gesundheits- und Versicherungsbranche 
 
 3.—> 
 
@@ -115,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
