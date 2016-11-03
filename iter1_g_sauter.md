@@ -1,87 +1,87 @@
 # Datenquellen 
 
-1.)	Das globale Marktvolumen rund um IoT
+1.)	Das globale Marktvolumen rund um IoT  
 
-http://www.computerwoche.de/a/sap-pumpt-milliarden-in-sein-iot-geschaeft,3324081
-
-
-2.)	Anzahl der B2B IoT Verbindungen
-
-https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png
-
-![](https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png)
+http://www.computerwoche.de/a/sap-pumpt-milliarden-in-sein-iot-geschaeft,3324081  
 
 
-3.)	B2B-Szenarien für M2M und IoT
+2.)	Anzahl der B2B IoT Verbindungen  
 
-http://www.computerwoche.de/a/ueber-machine-to-machine-und-internet-der-dinge-zur-industrie-4-0,3068010
+https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png  
 
-![](http://www.computerwoche.de/i/detail/artikel/3068010/1/1888693/EL_14108717028351231876514/)
-
-
-4.)	Anzahl der IoT Geräte 
-
-https://machinaresearch.com/news/press-release-global-internet-of-things-market-to-grow-to-27-billion-devices-generating-usd3-trillion-revenue-in-2025/
+![](https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-year-in-review-infographic.png)  
 
 
-5.)	Ranking Top 20 IoT Unternehmen
+3.)	B2B-Szenarien für M2M und IoT  
 
-https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png
+http://www.computerwoche.de/a/ueber-machine-to-machine-und-internet-der-dinge-zur-industrie-4-0,3068010  
 
-![](https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png)
-
-6.)	Anzahl der IoT Geräte
-
-https://www.result.de/internet-of-things-iot-2020-aktuelle-prognose/
+![](http://www.computerwoche.de/i/detail/artikel/3068010/1/1888693/EL_14108717028351231876514/)  
 
 
-![](http://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/)
+4.)	Anzahl der IoT Geräte   
 
-7.)	Anzahl der IoT Geräte
+https://machinaresearch.com/news/press-release-global-internet-of-things-market-to-grow-to-27-billion-devices-generating-usd3-trillion-revenue-in-2025/  
 
-http://www.silicon.de/41618656/gartner-prognostiziert-20-milliarden-iot-geraete-bis-2020/
 
-8.)	The Internet of Things
+5.)	Ranking Top 20 IoT Unternehmen    
 
-http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf
+https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png  
 
- ![](cisco)
+![](https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2-2015-v2-min.png)  
 
-# Extrahierte Daten
+6.)	Anzahl der IoT Geräte  
 
-1.	Marktvolumen weltweit bis 2020 etwa 250 Milliarden Euro
+https://www.result.de/internet-of-things-iot-2020-aktuelle-prognose/  
 
-2.	Anzahl der B2B Verbindungen bis 2020 ca. 5,4 Milliarden
 
-3.	Anzahl der M2M Verbindungen bis 2020 ca. 26 Milliarden.
-Anzahl der M2M Verbindungen laut einer Studie von Bosch SI bis 2022 ca. 14 Milliarden (Quelle: Machina Research). Wobei hier ein vernetztes Auto als ein Connected Device gezählt wird.
+![](http://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/)  
 
-4.	Anzahl der IoT Geräte bis 2025 ca. 27 Milliarden.
-Anzahl der drahtlosen Verbindungen mit kurzer Reichweite (z.B. WLAN) wird von 71 % (Stand 2016) auf gerade einmal 72% (Prognose 2025) wachsen.
-Anzahl der Mobilfunkverbindungen wird von 334 Millionen (Stand Ende 2015) auf 2,2 Milliarden wachsen (Prognose 2025).
-Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3 Billionen Dollar (Prognose 2025).
+7.)	Anzahl der IoT Geräte  
 
-5.	16 der Top 20 Unternehmen kommen aus Nordamerika.
-3 Unternehmen aus Europa.
-1 Unternehmen aus Asien.
+http://www.silicon.de/41618656/gartner-prognostiziert-20-milliarden-iot-geraete-bis-2020/  
 
-Stand 2. Quartal 2015
+8.)	The Internet of Things  
 
-6.	Anzahl der IoT Geräte steigt von 4,88 Milliarden (Stand 2015) auf 25 Milliarden (Prognose 2020). 
-Ohne PCs, Tablets und Smartphones
+http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf  
 
-7.	Anzahl der IoT Geräte steigt von 4,9 Milliarden (Stand 2015) auf 20 Milliarden (Prognose 2020). 
-Unternehmen:
+ ![](cisco)  
+
+# Extrahierte Daten  
+
+1.	Marktvolumen weltweit bis 2020 etwa 250 Milliarden Euro  
+
+2.	Anzahl der B2B Verbindungen bis 2020 ca. 5,4 Milliarden  
+
+3.	Anzahl der M2M Verbindungen bis 2020 ca. 26 Milliarden.  
+Anzahl der M2M Verbindungen laut einer Studie von Bosch SI bis 2022 ca. 14 Milliarden (Quelle: Machina Research).   Wobei hier ein vernetztes Auto als ein Connected Device gezählt wird.  
+
+4.	Anzahl der IoT Geräte bis 2025 ca. 27 Milliarden.  
+Anzahl der drahtlosen Verbindungen mit kurzer Reichweite (z.B. WLAN) wird von 71 % (Stand 2016) auf gerade einmal 72% (Prognose 2025) wachsen.  
+Anzahl der Mobilfunkverbindungen wird von 334 Millionen (Stand Ende 2015) auf 2,2 Milliarden wachsen (Prognose 2025).  
+Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3 Billionen Dollar (Prognose 2025).  
+
+5.16 der Top 20 Unternehmen kommen aus Nordamerika.  
+3 Unternehmen aus Europa.  
+1 Unternehmen aus Asien.  
+
+Stand 2. Quartal 2015    
+
+6.Anzahl der IoT Geräte steigt von 4,88 Milliarden (Stand 2015) auf 25 Milliarden (Prognose 2020).   
+Ohne PCs, Tablets und Smartphones  
+
+7.Anzahl der IoT Geräte steigt von 4,9 Milliarden (Stand 2015) auf 20 Milliarden (Prognose 2020).   
+Unternehmen:  
 Investition in IoT Hardware 868 Milliarden Dollar (Stand 2016) steigt auf 1,477 Billionen Dollar (Prognose 2020).
-Verbraucher:
+Verbraucher:  
 Investition in IoT Hardware 546 Milliarden Dollar (Stand 2016) steigt auf 1,534 Billionen Dollar (Prognose 2020).
-Beruft sich auf die Gartner Corporation.
+Beruft sich auf die Gartner Corporation. 
 
-Cisco geht von einem größeren Wachstum bis 2020 aus.
+Cisco geht von einem größeren Wachstum bis 2020 aus.  
  50 Milliarden IoT Geräte
-Allerdings stammt diese Prognose aus dem Jahr 2013
+Allerdings stammt diese Prognose aus dem Jahr 2013  
 
-8.	Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. Und für 2020 50 Milliarden Geräte.
+8.Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. Und für 2020 50 Milliarden Geräte.  
 
 
 # Datenschema 
