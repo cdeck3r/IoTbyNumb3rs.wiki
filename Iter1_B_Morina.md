@@ -7,21 +7,36 @@ _Link Sammlungen: URLs zu IoT Infografiken_
 
 ###1. Ranking basierend auf Webanalyse
 http://infographicsme.com/IoT.php
-![](http://infographicsme.com/IoT.php)
+
+
 ###2. Installierte Internet Geräte (Globale Basisprognose)
+
 http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png
+![](http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png)
 
 ###3. Geschätzte Anzahl der installierten IoT Geräte - von BI 
+
 http://static5.businessinsider.com/image/530f8d306bb3f7f35b4a1bd6-1200/ioe.png
 
+![](http://static5.businessinsider.com/image/530f8d306bb3f7f35b4a1bd6-1200/ioe.png)
+
+
+
 ###4. Die Verbindung von physischen Objekten, die über das Internet zugänglich sind.
+
 http://pswordpress-production.s3.amazonaws.com/2016/09/IoT-infographic.jpg
+
+![](http://pswordpress-production.s3.amazonaws.com/2016/09/IoT-infographic.jpg)
 
 ###5. Fakten zu IoT
 http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infographic_forWeb.jpg
 
+![](http://mobilefuture.org/wp-content/uploads/2013/10/mf_connectedDevices_infographic_forWeb.jpg)
+
 ###6. Prognose zur Anzahl vernetzter Geräte weltweit in den Jahren 2003 bis 2020
 http://www.zukunftsstark.org/internet-der-dinge/
+
+![](http://www.zukunftsstark.org/internet-der-dinge/)
 
 ###7. Einige Eckdaten zu IoT
 http://ap-verlag.de/infografik-das-internet-der-dinge/26104/
@@ -31,6 +46,8 @@ https://de.control4.com/files/large/165a3886705c7e8
 
 ###9. Das vernetzte Leben bis 2020
 https://gigaom.com/2011/10/13/internet-of-things-will-have-24-billion-devices-by-2020/
+
+![](http://www.lgcnsblog.com/wp-content/uploads/2014/05/iot_02.jpg)
 
 ***
 ***
