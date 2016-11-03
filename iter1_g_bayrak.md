@@ -95,8 +95,8 @@ ___________________________________________________________________
 * 7.Wie viel Geräte werden in 2020 vernetzt sein? 
 * 8.Welche Geräte werden vernetzt? 
 * 9.Woher stammen diese Zahlen? 
-***
 
+***
 # Infografik 
 
 
