@@ -62,26 +62,27 @@ Anzahl der Mobilfunkverbindungen wird von 334 Millionen (Stand Ende 2015) auf 2,
 Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3 Billionen Dollar (Prognose 2025).  
 
 5.  16 der Top 20 Unternehmen kommen aus Nordamerika.  
-3 Unternehmen aus Europa.  
-1 Unternehmen aus Asien.  
+    3 Unternehmen aus Europa.  
+    1 Unternehmen aus Asien.  
 
-Stand 2. Quartal 2015    
+    Stand 2. Quartal 2015    
 
-6.Anzahl der IoT Geräte steigt von 4,88 Milliarden (Stand 2015) auf 25 Milliarden (Prognose 2020).   
-Ohne PCs, Tablets und Smartphones  
+6.  Anzahl der IoT Geräte steigt von 4,88 Milliarden (Stand 2015) auf 25 Milliarden (Prognose 2020).   
+    Ohne PCs, Tablets und Smartphones  
 
-7.Anzahl der IoT Geräte steigt von 4,9 Milliarden (Stand 2015) auf 20 Milliarden (Prognose 2020).   
-Unternehmen:  
-Investition in IoT Hardware 868 Milliarden Dollar (Stand 2016) steigt auf 1,477 Billionen Dollar (Prognose 2020).
-Verbraucher:  
-Investition in IoT Hardware 546 Milliarden Dollar (Stand 2016) steigt auf 1,534 Billionen Dollar (Prognose 2020).
-Beruft sich auf die Gartner Corporation. 
+7.  Anzahl der IoT Geräte steigt von 4,9 Milliarden (Stand 2015) auf 20 Milliarden (Prognose 2020).   
+    Unternehmen:  
+    Investition in IoT Hardware 868 Milliarden Dollar (Stand 2016) steigt auf 1,477 Billionen Dollar (Prognose 2020).
+    Verbraucher:  
+    Investition in IoT Hardware 546 Milliarden Dollar (Stand 2016) steigt auf 1,534 Billionen Dollar (Prognose 2020).
+    Beruft sich auf die Gartner Corporation. 
 
-Cisco geht von einem größeren Wachstum bis 2020 aus.  
- 50 Milliarden IoT Geräte
-Allerdings stammt diese Prognose aus dem Jahr 2013  
+    Cisco geht von einem größeren Wachstum bis 2020 aus.  
+    --> 50 Milliarden IoT Geräte
+    Allerdings stammt diese Prognose aus dem Jahr 2013  
 
-8.Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. Und für 2020 50 Milliarden Geräte.  
+8.  Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. 
+    Und fürbass Jahr 2020 50 Milliarden Geräte.  
 
 
 # Datenschema 
