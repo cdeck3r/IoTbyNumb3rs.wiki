@@ -61,8 +61,8 @@ _bspw. Autor, Zeit_
 * 6.Christian Kahle, 28.09.2016
 * 7.Staista; https://de.statista.com/statistik/impressum/ 
 * 8.Michael Kroker, 25.11.2015
-* 9.Mark-David Militz. 2016 
-* 10.
+* 9.Mark-David Militz, 2016 
+* 10.Matihas Jäger, 09.02.2016
 
 ***
 #Merkmale für gemeinsame Datenbasis
@@ -94,12 +94,12 @@ ___________________________________________________________________
 
 * 1.Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken).
 * 2.-
-* 3.Werden es Geräte geben die man nicht vernetzten wird? 
+* 3.Gibt es Geräte die man nicht vernetzten kann? Wenn ja - welche? 
 * 4.Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
 * 5.Woher weiß man um wie viel Prozent die Geräteanzahl jährlich steigen wird? 
 * 6.Welche Geräte sind sicher?
 * 7.Wie viel Geräte werden in 2020 vernetzt sein? 
-* 8.Welche Geräte werden vernetzt? 
+* 8.Welche Geräte werden vernetzt? (Kühlschrank, Auto, Handy usw.) 
 * 9.Woher stammen diese Zahlen? 
 * 10.Werden neue Geräte hinzukommen? 
 
@@ -115,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
