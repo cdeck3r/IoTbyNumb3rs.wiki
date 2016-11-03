@@ -56,7 +56,8 @@ _bspw. Autor, Zeit_
 ***
 #Merkmale für gemeinsame Datenbasis
 Anzahl Geräte
-1. —>keine genauen Zahlen; 30 bis 35 Prozent aller weltweit hergestellten IoT-Devices (Sensoren etc.) werden verbaut
+
+1.—>keine genauen Zahlen;30 bis 35 Prozent aller weltweit hergestellten IoT-Devices (Sensoren etc.) werden verbaut
 
 2.—> 
 
@@ -64,21 +65,21 @@ Anzahl Geräte
 
 4.—>30 Milliarden „Dinge“ werden bis 2020 vernetzt 
 
-5. —>6 Milliarden vernetzte IoT-Geräte bis 2021; vernetzte Geräte solle zwischen 2015 und 2021 jährlich um 23 Prozent steigen
+5.—>6 Milliarden vernetzte IoT-Geräte bis 2021; vernetzte Geräte solle zwischen 2015 und 2021 jährlich um 23 Prozent steigen
 
-6.—> Attacken auf 152.000 Systemen 
+6.—>Attacken auf 152.000 Systemen 
 
 7.—>Weltweit: 6.4 Milliarden Geräte in 2016 
 
-8.—>  24 Milliarden vernetzte Dinge
+8.—>24 Milliarden vernetzte Dinge
 
-9.—> 2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
+9.—>2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
 
 ***
 #Erste Fragen
 ___________________________________________________________________
 
-1. Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken). 
+1.Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken). 
 2. -
 3. Werden es Geräte geben die man nicht vernetzten wird? 
 4. Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
