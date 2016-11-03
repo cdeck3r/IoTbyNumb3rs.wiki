@@ -16,8 +16,7 @@ https://centricdigital.com/wp-content/uploads/2015/12/internet-of-things-2015-ye
 
 http://www.computerwoche.de/a/ueber-machine-to-machine-und-internet-der-dinge-zur-industrie-4-0,3068010  
 
-![](http://www.computerwoche.de/a/ueber-machine-to-machine-und-internet-der-dinge-zur-industrie-4-0,3068010) 
-
+![](http://images.computerwoche.de/images/computerwoche/bdb/1888693/738x415_f5f5f5.jpg)
 
 4.)	Anzahl der IoT Geräte   
 
