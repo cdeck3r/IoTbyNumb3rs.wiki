@@ -44,7 +44,7 @@ http://www.silicon.de/41618656/gartner-prognostiziert-20-milliarden-iot-geraete-
 
 http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf  
 
- ![](cisco)  
+
 
 # Extrahierte Daten  
 
