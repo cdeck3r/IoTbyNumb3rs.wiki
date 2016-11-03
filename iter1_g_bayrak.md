@@ -4,33 +4,114 @@ _Link Sammlung; URLs zu IoT Infografiken_
 
 ***
 1. http://www.computerwoche.de/k/internet-of-things-iot,3528
-2. http://www.computerwoche.de/a/ibm-investiert-200-millionen-dollar-in-muenchner-watson-iot-zentrale,3324315
+
+2. http://www.computerwoche.de/a/ibm-investiert-200-millionen-dollar-in-muenchner-watson-iot-
+zentrale,3324315
+
+3.https://www.mobilegeeks.de/artikel/cybersicherheit-iot-forschung/
+
+4.http://www.ptc-de.com/internet-of-things
+
+5.http://www.crn.de/telekommunikation/artikel-110419.html
+
+6.http://winfuture.de/news,94210.html
+
+7.https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
+
+8. http://blog.wiwo.de/look-at-it/2015/11/25/internet-of-things-24-milliarden-vernetzte-dinge-und-6-billionen-dollar-investitionen-bis-2020/
+
+9. https://www.qualiero.com/community/internet-of-things-iot/allgemeines/17-fakten-zum-internet-of-things.html
 ***
 
+###1.
+
+***
+***
 # Extrahierte Daten
-
-_Merkmale und Merkmalsausprägungen aus den Infografiken_
+_Merkmale und Merkmalausprägung
 
 ***
-1. 75 Millionen
+1. Investition bis 202: 75 Millionen in Europa (Ich gehe davon aus es sind 75 M. €) 
 2. 200 Millionen Dollar
+3.Wert des IoT-Marktes: 2014 über 600 Milliarden US-Dollar; 2022 1,8 Billionen US-Dollar 
+4.bis zum Jahr 2020 schon 30 Milliarden "Dinge" vernetzt sein werden
+5.16 Milliarden vernetzte IoT-Geräte bis 2021
+6. Kauft keine IoT-Geräte! - DDoS-Welle schon bei nächstem Rekordwer
+7.Prognose zur Anzahl der vernetzten Geräte im Internet der Dinge (IoT) weltweit in den Jahren 2014 bis 2020 (in Millionen Einheiten)
+8. 6 Billionen Dollar Investitionen bis 2020
+9. im öffentlichen Sektor 4,6 Billionen Dollar; privaten Sektor 14,4 Billionen Dollar 
 ***
 
-# Datenschema 
 
-## Metadaten über Datenquellen
+#Datenschema
+### Metadaten über Datenquelle
 
-_bspw. Autor, Zeit, ..._
-
+_bspw. Autor, Zeit_
 ***
 1. Jürgen Hill
-2. 04.10.2016, Manfred Bremmer 
+2. Manfred Bremmer, 04.10.2016
+3.Nadia Zaboura, 31. Oktober 2016
+4. -
+5. Elke von Rekowski, 01.06.2016
+6. Christian Kahle, 28.09.2016
+7. Staista; https://de.statista.com/statistik/impressum/ 
+8.Michael Kroker, 25.11.2015
+9. Mark-David Militz. 2016 
 ***
 
-## Merkmale für gemeinsame Datenbasis
+___________________________________________________________________
+#Merkmale für gemeinsame Datenbasis
+________________________________________________________________
 
-_Anzahl Geräte, ..._
+Anzahl Geräte
 
-# Erste Fragen
+1. —>keine genauen Zahlen; 30 bis 35 Prozent aller weltweit hergestellten IoT-Devices (Sensoren etc.) werden verbaut
+2.—> 
+3.—> 
+4.—>30 Milliarden „Dinge“ werden bis 2020 vernetzt 
+5. —>6 Milliarden vernetzte IoT-Geräte bis 2021; vernetzte Geräte solle zwischen 2015 und 2021 jährlich um 23 Prozent steigen
+6.—> Attacken auf 152.000 Systemen 
+7.—>Weltweit: 6.4 Milliarden Geräte in 2016 
+8.—>  24 Milliarden vernetzte Dinge
+9.—> 2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
+***
 
-_bspw. Wieviele Geräte?_
+***
+#Erste Fragen
+___________________________________________________________________
+
+1. Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken). 
+2. -
+3. Werden es Geräte geben die man nicht vernetzten wird? 
+4. Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
+5. Woher weiß man um wie viel Prozent die Geräteanzahl jährlich steigen wird? 
+6. Welche Geräte sind sicher?
+7. Wie viel Geräte werden in 2020 vernetzt sein? 
+8. Welche Geräte werden vernetzt? 
+9. Woher stammen diese Zahlen? 
+***
+
+***
+
+# Infografik 
+
+
+6. „Was alles vernetzt wird“
+
+
+7. "Internet of Things"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
