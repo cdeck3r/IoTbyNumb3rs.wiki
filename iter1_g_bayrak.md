@@ -93,7 +93,7 @@ Anzahl Geräte
 ___________________________________________________________________
 
 * 1.Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken).
-* 2.-
+* 2.Wer sind die führenden IOT Betreiber & Partner? 
 * 3.Gibt es Geräte die man nicht vernetzten kann? Wenn ja - welche? 
 * 4.Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
 * 5.Woher weiß man um wie viel Prozent die Geräteanzahl jährlich steigen wird? 
@@ -115,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
