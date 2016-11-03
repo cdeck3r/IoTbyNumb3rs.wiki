@@ -21,6 +21,7 @@ _Link Sammlung; URLs zu IoT Infografiken_
 
 9.https://www.qualiero.com/community/internet-of-things-iot/allgemeines/17-fakten-zum-internet-of-things.html
 
+10.http://www.founders-owl.de/insights/ein-ueberblick-internet-of-things-das-internet-der-dinge/
 
 ***
 # Extrahierte Daten
@@ -45,6 +46,8 @@ _Merkmale und Merkmalausprägung_
 
 9. im öffentlichen Sektor 4,6 Billionen Dollar; privaten Sektor 14,4 Billionen Dollar 
 
+10.
+
 ***
 #Datenschema
 ### Metadaten über Datenquelle
@@ -59,6 +62,7 @@ _bspw. Autor, Zeit_
 * 7.Staista; https://de.statista.com/statistik/impressum/ 
 * 8.Michael Kroker, 25.11.2015
 * 9.Mark-David Militz. 2016 
+* 10.
 
 ***
 #Merkmale für gemeinsame Datenbasis
@@ -82,6 +86,8 @@ Anzahl Geräte
 
 9.—>2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
 
+10.->
+
 ***
 #Erste Fragen
 ___________________________________________________________________
@@ -95,6 +101,7 @@ ___________________________________________________________________
 * 7.Wie viel Geräte werden in 2020 vernetzt sein? 
 * 8.Welche Geräte werden vernetzt? 
 * 9.Woher stammen diese Zahlen? 
+* 10.
 
 ***
 # Infografik 
@@ -108,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
