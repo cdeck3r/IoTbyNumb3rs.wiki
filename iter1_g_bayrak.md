@@ -25,7 +25,9 @@ zentrale,3324315
 
 ***
 # Extrahierte Daten
-_Merkmale und Merkmalausprägung
+
+_Merkmale und Merkmalausprägung_
+
 1. Investition bis 202: 75 Millionen in Europa (Ich gehe davon aus es sind 75 M. €) 
 2. 200 Millionen Dollar
 3.Wert des IoT-Marktes: 2014 über 600 Milliarden US-Dollar; 2022 1,8 Billionen US-Dollar 
@@ -45,7 +47,6 @@ _bspw. Autor, Zeit_
 1. Jürgen Hill
 2. Manfred Bremmer, 04.10.2016
 3.Nadia Zaboura, 31. Oktober 2016
-4. -
 5. Elke von Rekowski, 01.06.2016
 6. Christian Kahle, 28.09.2016
 7. Staista; https://de.statista.com/statistik/impressum/ 
