@@ -3,10 +3,9 @@
 _Link Sammlung; URLs zu IoT Infografiken_
 
 ***
-1. http://www.computerwoche.de/k/internet-of-things-iot,3528
+1.http://www.computerwoche.de/k/internet-of-things-iot,3528
 
-2. http://www.computerwoche.de/a/ibm-investiert-200-millionen-dollar-in-muenchner-watson-iot-
-zentrale,3324315
+2.http://www.computerwoche.de/a/ibm-investiert-200-millionen-dollar-in-muenchner-watson-iot-zentrale,3324315
 
 3.https://www.mobilegeeks.de/artikel/cybersicherheit-iot-forschung/
 
