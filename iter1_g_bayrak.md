@@ -24,10 +24,6 @@ zentrale,3324315
 
 
 ***
-
-###1.
-
-***
 # Extrahierte Daten
 _Merkmale und Merkmalausprägung
 
