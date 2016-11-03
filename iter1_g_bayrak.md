@@ -29,13 +29,21 @@ zentrale,3324315
 _Merkmale und Merkmalausprägung_
 
 1. Investition bis 202: 75 Millionen in Europa (Ich gehe davon aus es sind 75 M. €) 
+
 2. 200 Millionen Dollar
-3.Wert des IoT-Marktes: 2014 über 600 Milliarden US-Dollar; 2022 1,8 Billionen US-Dollar 
+
+3.Wert des IoT-Marktes:2014 über 600 Milliarden US-Dollar; 2022 1,8 Billionen US-Dollar 
+
 4.bis zum Jahr 2020 schon 30 Milliarden "Dinge" vernetzt sein werden
+
 5.16 Milliarden vernetzte IoT-Geräte bis 2021
+
 6.Keine Zahlen; Kauft keine IoT-Geräte! - DDoS-Welle schon bei nächstem Rekordwer
+
 7.weltweit in den Jahren 2014 bis 2020 (in Millionen Einheiten)
+
 8.6 Billionen Dollar Investitionen bis 2020
+
 9.im öffentlichen Sektor 4,6 Billionen Dollar; privaten Sektor 14,4 Billionen Dollar 
 
 ***
