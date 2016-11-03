@@ -72,7 +72,7 @@ Anzahl Geräte
 
 2.—> keine Angabe; Lösungen für die Automotive-, Elektronik-, Fertigungs-, Gesundheits- und Versicherungsbranche 
 
-3.—> 
+3.—> 21 Milliarden "Dinge" werden in 2020 vernetzt sein 
 
 4.—>30 Milliarden „Dinge“ werden bis 2020 vernetzt 
 
