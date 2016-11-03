@@ -86,7 +86,7 @@ Anzahl Geräte
 
 9.—>2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
 
-10.-->6,4 Milliarden „Dinge“ in 2016; 3 Billionen in 2020 
+10.—>6,4 Milliarden „Dinge“ in 2016; 3 Billionen in 2020 
 
 ***
 #Erste Fragen
@@ -115,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
