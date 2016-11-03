@@ -34,7 +34,7 @@ https://iot-analytics.com/wp/wp-content/uploads/2015/07/IoT-companies-ranking-Q2
 https://www.result.de/internet-of-things-iot-2020-aktuelle-prognose/  
 
 
-![](http://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/)  
+![](https://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg)
 
 7.)	Anzahl der IoT Geräte  
 
