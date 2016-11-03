@@ -7,7 +7,7 @@ _Link Sammlungen: URLs zu IoT Infografiken_
 
 ###1. Ranking basierend auf Webanalyse
 http://infographicsme.com/IoT.php
-
+![](http://infographicsme.com/IoT.php)
 ###2. Installierte Internet Geräte (Globale Basisprognose)
 http://www.theequitykicker.com/wp-content/uploads/2014/10/Screen-Shot-2014-10-22-at-14.26.45.png
 
