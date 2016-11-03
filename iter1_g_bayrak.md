@@ -52,14 +52,14 @@ _Merkmale und Merkmalausprägung_
 
 _bspw. Autor, Zeit_
 ***
-1.Jürgen Hill
-2.Manfred Bremmer, 04.10.2016
-3.Nadia Zaboura, 31. Oktober 2016
-5.Elke von Rekowski, 01.06.2016
-6.Christian Kahle, 28.09.2016
-7.Staista; https://de.statista.com/statistik/impressum/ 
-8.Michael Kroker, 25.11.2015
-9.Mark-David Militz. 2016 
+* 1.Jürgen Hill
+* 2.Manfred Bremmer, 04.10.2016
+* 3.Nadia Zaboura, 31. Oktober 2016
+* 5.Elke von Rekowski, 01.06.2016
+* 6.Christian Kahle, 28.09.2016
+* 7.Staista; https://de.statista.com/statistik/impressum/ 
+* 8.Michael Kroker, 25.11.2015
+* 9.Mark-David Militz. 2016 
 
 ***
 #Merkmale für gemeinsame Datenbasis
