@@ -184,4 +184,9 @@ Investition in IoT Hardware Unternehmen/ Konsumenten
 
 # Erste Fragen
 
-_bspw. Wieviele Geräte?_
+Weshalb die häufige Verwendung der Firmen Cisco und Gartner als Quellen?  
+Zusammenhang Industrie 4.0 und IoT?(drahtlose Netze, intelligente Objekte)  
+Wie werden Connected Devices der einzelnen Quellen gezählt?    
+Die Rolle des IoT in den USA im Vergleich zu Deutschland?    
+
+          
