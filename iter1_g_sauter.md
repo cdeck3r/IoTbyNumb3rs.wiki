@@ -61,7 +61,7 @@ Anzahl der drahtlosen Verbindungen mit kurzer Reichweite (z.B. WLAN) wird von 71
 Anzahl der Mobilfunkverbindungen wird von 334 Millionen (Stand Ende 2015) auf 2,2 Milliarden wachsen (Prognose 2025).  
 Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3 Billionen Dollar (Prognose 2025).  
 
-5.16 der Top 20 Unternehmen kommen aus Nordamerika.  
+5.  16 der Top 20 Unternehmen kommen aus Nordamerika.  
 3 Unternehmen aus Europa.  
 1 Unternehmen aus Asien.  
 
