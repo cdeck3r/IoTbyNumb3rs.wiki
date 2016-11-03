@@ -46,7 +46,7 @@ _Merkmale und Merkmalausprägung_
 
 9. im öffentlichen Sektor 4,6 Billionen Dollar; privaten Sektor 14,4 Billionen Dollar 
 
-10.
+10. 1,4 Billionen US-Dollar ausgaben weltweit
 
 ***
 #Datenschema
@@ -86,7 +86,7 @@ Anzahl Geräte
 
 9.—>2015 waren 4,9 Milliarden "Dinge" online; 50 Milliarden in 2020	
 
-10.->
+10.->6,4 Milliarden „Dinge“ in 2016; 3 Billionen in 2020 
 
 ***
 #Erste Fragen
@@ -101,7 +101,7 @@ ___________________________________________________________________
 * 7.Wie viel Geräte werden in 2020 vernetzt sein? 
 * 8.Welche Geräte werden vernetzt? 
 * 9.Woher stammen diese Zahlen? 
-* 10.
+* 10.Werden neue Geräte hinzukommen? 
 
 ***
 # Infografik 
@@ -115,7 +115,6 @@ http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 https://de.statista.com/infografik/6372/verbreitung-von-iot-geraeten-in-deutschland/
 
 ***
-
 
 
 
