@@ -176,7 +176,11 @@ Zu 8.) The Internet of Things
 
 ## Merkmale für gemeinsame Datenbasis
 
-_Anzahl Geräte, ..._
+Anzahl der Geräte
+Anzahl der B2B Verbindungen
+Marktvolumen weltweit
+Umsatz weltweit
+Investition in IoT Hardware Unternehmen/ Konsumenten
 
 # Erste Fragen
 
