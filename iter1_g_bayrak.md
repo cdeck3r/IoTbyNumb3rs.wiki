@@ -19,6 +19,7 @@ zentrale,3324315
 7.https://de.statista.com/statistik/daten/studie/537093/umfrage/anzahl-der-vernetzten-geraete-im-internet-der-dinge-iot-weltweit/
 
 8.http://blog.wiwo.de/look-at-it/2015/11/25/internet-of-things-24-milliarden-vernetzte-dinge-und-6-billionen-dollar-investitionen-bis-2020/
+
 9.https://www.qualiero.com/community/internet-of-things-iot/allgemeines/17-fakten-zum-internet-of-things.html
 
 
