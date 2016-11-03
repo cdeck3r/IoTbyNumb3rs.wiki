@@ -87,15 +87,15 @@ Anzahl Geräte
 #Erste Fragen
 ___________________________________________________________________
 
-1.Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken).
-2.-
-3.Werden es Geräte geben die man nicht vernetzten wird? 
-4.Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
-5.Woher weiß man um wie viel Prozent die Geräteanzahl jährlich steigen wird? 
-6.Welche Geräte sind sicher?
-7.Wie viel Geräte werden in 2020 vernetzt sein? 
-8.Welche Geräte werden vernetzt? 
-9.Woher stammen diese Zahlen? 
+* 1.Ist IOT bzw, die extreme Vernetzung der Geräte sicher? Gibt es Sicherheitslücken? Man redet von BOTnet of Thing (Attacken).
+* 2.-
+* 3.Werden es Geräte geben die man nicht vernetzten wird? 
+* 4.Wie hoch ist die Geräteanzahl in 2016 Weltweit? 
+* 5.Woher weiß man um wie viel Prozent die Geräteanzahl jährlich steigen wird? 
+* 6.Welche Geräte sind sicher?
+* 7.Wie viel Geräte werden in 2020 vernetzt sein? 
+* 8.Welche Geräte werden vernetzt? 
+* 9.Woher stammen diese Zahlen? 
 ***
 
 # Infografik 
