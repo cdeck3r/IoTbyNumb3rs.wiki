@@ -102,12 +102,12 @@ ___________________________________________________________________
 
 
 * (6)„Was alles vernetzt wird“
+http://winfuture.de/infografik/12940/IoT-fuer-eine-smarte-Welt-1434530634.html
 
 
 * (7)"Internet of Things"
 
 ***
-
 
 
 
