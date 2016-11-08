@@ -32,3 +32,4 @@ Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Date
 * [Alessio dal Cero](Iter1_A_DalCero)
 * [Blerta Duraku](Iter1_B_Duraku)
 * [Bekim Morina](Iter1_B_Morina)
+* [Joel Pereira](iter1_J_Pereira)
