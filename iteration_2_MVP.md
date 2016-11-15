@@ -21,14 +21,22 @@ Die konkreten Teilaufgaben werden von der Leitung an die Teilenhmer vergeben.
 
 ### Vorgehen beim Erstellen des Schemas
 
-Harmonisieren / vereinheitlichen
+Ein Schema ist eine Vereinbarung für die einheitliche Beschreibung einer gemeinsamen Datenbasis. 
+Es ist zu entscheiden, welche Merkmale in ein Schema aufgenommen werden. In diesem Projekt unterscheiden wir zwei Kategorien
 
-Zwei Ansätze wurde im [letzten Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161103_MeetingNotes.pdf) diskutiert.
+* Datenmerkmale: Merkmale über IoT Prognosen
+* Metadaten-Merkamle: Merkmale über Autoren, Herkunft, Jahr der Datenmerkmale
+
+Eine wichtige Aufgabe kommt dabei dem Harmonisieren / Vereinheitlichen zu. Hierbei muss entschieden werden, welche Synonyme ein Merkmal bilden. Beispielsweise sollen die Merkmale "devices", "Geräteanzahlen", "connected devices" alle synonym zu dem Merkmal "Geräte" verwendet werden. Die entstehenden Konventionen bilden eine einheitliche Bezeichnung von gefunden Datenmerkmalen. Mit diesem wissen können die Teilnehmer ihre Teilergebnisse aus der [ersten Iteration](iteration_1_experiment) erfolgreich in eine einheitliche Datenbasis eintragen. 
+
+Für das Zusammentragen von Merkmalen und dem Harmonisieren wurden zwei Ansätze im [letzten Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161103_MeetingNotes.pdf) diskutiert.
 
 #### Bottom up
 
 Projektteilnehmer machen einzelne Vorschläge zu Merkmalen, die in die Datenbasis übernommen werden sollen. 
-Ein designierter Teilnehmer sammelt alle Vorschläge und harmonisiert diese. Im Anschluss 
+Ein designierter Teilnehmer sammelt alle Vorschläge und harmonisiert diese. Dabei können vorgeschlagene Merkmale in anderen synonym aufgehen oder auch sogar für das Schema überhaupt nicht berücksichtigt werden. Im Anschluss wird das entstandene Datenschema an die Teilnehmer verschickt. Bei Unklarheiten und weitere Änderungen melden sie jeweils unabhängig ihr Feedback an den designierten Teilnehmer.
+
+Der Prozess kann wiederholt werden, um notwendige weitere Änderungen durchzuführen. 
 
 #### Top down
 
