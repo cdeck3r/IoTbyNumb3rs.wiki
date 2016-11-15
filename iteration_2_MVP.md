@@ -49,7 +49,7 @@ Der Prozess kann wiederholt werden, um notwendige weitere Änderungen durchzufü
 
 Erwartet wird das MVP, d.h.
 
-* Vereinbartes Datenschema
+* [Vereinbartes Datenschema](Meta-Daten-Sammlungen-mit-Google-Spreadsheet)
 * Vorführbares technisches System mit Verwendung des Datenschemas 
 * Es soll gezeigt werden, wie die Projektteilnehmer die Merkmale und -ausprägungen gemeinschaftlich erfassen.
 * Merkmale und -ausprägungen aus vergangener Iteration sind in das System eingetragen
