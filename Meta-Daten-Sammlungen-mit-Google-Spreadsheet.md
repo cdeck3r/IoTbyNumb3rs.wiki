@@ -3,8 +3,6 @@
 Mit dem Klick auf den Link "[Meta Daten ](https://docs.google.com/spreadsheets/d/1v3py7Zq8odjGU06N8YJsUwCtUO4y3AnuxJry62doyjo/edit#gid=0)" gelangt ihr zu Googlespreadsheet. 
 Um eine Tabelle erstellen bzw. bearbeiten zu können, benötigt man ein Google Konto. 
 
-
-
 Ohne ein Google Konto, erhält man nur Lese Rechte.
 
 
@@ -36,7 +34,7 @@ Im Linkfeld wird der entsprechende Link eingetragen.
 
 ![Link einfügen2](https://s16.postimg.org/5p3t8ilbp/Link2.png)
 
-Eine andere Alternative wäre mit der Google Spreadsheet Formale
+Eine andere Alternative wäre mit der Google Spreadsheet Formel.
 
 **=HYPERLINK("http://infographicsme.com/IoT.php";"Ranking basierend auf Webanalyse")**
 
