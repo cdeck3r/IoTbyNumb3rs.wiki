@@ -19,7 +19,7 @@ Jeder stellt sich eine eigene Tabellen Seite, mit dem Namen "MetaDatenSammlung_A
 
 Das Aussehen bzw. die Gestaltung der Tabellen sollte einheitlich gestaltet sein. 
 
-![Tabelle Anlegen ](https://s22.postimg.org/adjjtqehd/iot1.png)
+![Tabelle Anlegen ](https://s15.postimg.org/mnevs7wcb/Gest.png)
 
 
 
