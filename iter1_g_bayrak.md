@@ -28,7 +28,7 @@ _Link Sammlung; URLs zu IoT Infografiken_
 
 _Merkmale und Merkmalausprägung_
 
-1. Investition bis 202: 75 Millionen in Europa (Ich gehe davon aus es 75 M. € sind) 
+1. Investition bis 2020: 75 Millionen in Europa (Ich gehe davon aus es 75 M. € sind) 
 
 2. 200 Millionen Dollar
 
