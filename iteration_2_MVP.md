@@ -25,7 +25,7 @@ Ein Schema ist eine Vereinbarung für die einheitliche Beschreibung einer gemein
 Es ist zu entscheiden, welche Merkmale in ein Schema aufgenommen werden. In diesem Projekt unterscheiden wir zwei Kategorien
 
 * Datenmerkmale: Merkmale über IoT Prognosen
-* Metadaten-Merkamle: Merkmale über Autoren, Herkunft, Jahr der Datenmerkmale
+* Metadaten-Merkmale: Merkmale über Autoren, Herkunft, Jahr der Datenmerkmale
 
 Eine wichtige Aufgabe kommt dabei dem Harmonisieren / Vereinheitlichen zu. Hierbei muss entschieden werden, welche Synonyme ein Merkmal bilden. Beispielsweise sollen die Merkmale "devices", "Geräteanzahlen", "connected devices" alle synonym zu dem Merkmal "Geräte" verwendet werden. Die entstehenden Konventionen bilden eine einheitliche Bezeichnung von gefunden Datenmerkmalen. Mit diesem wissen können die Teilnehmer ihre Teilergebnisse aus der [ersten Iteration](iteration_1_experiment) erfolgreich in eine einheitliche Datenbasis eintragen. 
 
