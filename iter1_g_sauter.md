@@ -111,7 +111,7 @@ Quelle: verizonenterprise
 
 Zu 3.) B2B-Szenarien für M2M und IoT
 
-	Autor: Klaus Hauptfeisch (freier Journalist München)
+	Autor: Klaus Hauptfleisch (freier Journalist München)
 	
 	Erstelldatum: 11.07.2015
 
