@@ -58,7 +58,7 @@ Diese Iteration führt jeder Teilnehmer für sich aus. Es entstehen jeweils eige
 
 Am Ende der Iteration sind die Voraussetzungen erfüllt, um eine gemeinsame Datenbasis zu erstellen.
 
-**(2. Iteration (MVP)](iteration_2_MVP)**
+**[2. Iteration (MVP)](iteration_2_MVP)**
 
 Dies ist die erste Iteration, in der das Gesamtsystem für alle weiteren Iterationen entsteht
 
