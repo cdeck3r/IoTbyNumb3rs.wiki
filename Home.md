@@ -83,3 +83,4 @@ Intermediärer Schritt:
 
 * 2016-10-13, [Kickoff Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161013_MeetingNotes.pdf)
 * 2016-11-03, [Iteration 1 Review Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161103_MeetingNotes.pdf)
+* 2016-11-24, [Iteration 2 Status Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161124_MeetingNotes.pdf)
