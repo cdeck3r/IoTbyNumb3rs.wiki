@@ -36,7 +36,8 @@ Im Linkfeld wird der entsprechende Link eingetragen.
 
 Eine andere Alternative wäre mit der Google Spreadsheet Formel.
 
-**=HYPERLINK("http://infographicsme.com/IoT.php";"Ranking basierend auf Webanalyse")**
+
+    =HYPERLINK("http://infographicsme.com/IoT.php";"Ranking basierend auf Webanalyse")
 
 
 
