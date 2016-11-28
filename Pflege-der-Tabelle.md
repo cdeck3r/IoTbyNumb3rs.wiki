@@ -35,7 +35,7 @@ Hinweis:
 * Die Attributnamen sollten nicht doppelt vorkommen Beispielsweise "Anzahl der Geräte" und "Anzahl der Dinge"; diese beiden Merkmale gehören zusammen 
 
 
-### 2. Sobald man sich einig ist sollten die Besprochenen Merkmale in der obigen Zeile definiert werden (siehe obige **Beispiel**)
+### 2. Sobald man sich einig ist sollten die Besprochenen Merkmale in der obigen Zeile definiert werden (siehe  Beispiele der anderen Merkmale)
 
 Hinweis: 
 * Diese Aufgabe hat der Gruppenmitglied der sein Merkmal mit den Gruppenmitgliedern besprochen und durchgesetzt hat! 
