@@ -13,13 +13,15 @@
 ***
 Neu hinzugekommen durch Gülnur
 * Art der Geräte: Bps. Smartphone, Waschmaschine usw. 
-***
+
 
 
 
 ***
 Neu hinzugekommen durch Name des Gruppenmitglieds
-*...
+* ...
+
+
 ***
 
 
