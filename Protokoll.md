@@ -17,6 +17,9 @@ Die Aufgaben sind klar. Bekims Beispiel siehe Link: https://github.com/cdeck3r/I
 Jeder kann loslegen! 
 
 
-Teilgenommen haben:  
 
+
+
+Teilgenommen haben:  
 Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
+Protokoliert von Gülnur
