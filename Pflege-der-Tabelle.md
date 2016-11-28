@@ -19,17 +19,17 @@ Neu hinzugekommen (Name des Gruppenmitglieds)
 
 ## Spaltennamen bzw. Merkmale definieren:  
 
-**1. Vorab sollte über WhatsApp, Skype Beispiele oder mündlich die Erweiterung der Tabelle mit neuen Merkmalen diskutiert werden. 
+### 1. Vorab sollte über WhatsApp, Skype Beispiele oder mündlich die Erweiterung der Tabelle mit neuen Merkmalen diskutiert werden. 
 
 Hinweis: 
 * Die Attributnamen sollten möglichst kurz sein. 
 * Die Attributnamen sollten nicht doppelt vorkommen Beispielsweise "Anzahl der Geräte" und "Anzahl der Dinge"; diese beiden Merkmale gehören zusammen 
 
 
-**2. Sobald man sich einig ist sollten die Besprochenen Merkmale in der obigen Zeile definiert werden (siehe Beispiel von Gruppenmitglied Gülnur)
+### 2. Sobald man sich einig ist sollten die Besprochenen Merkmale in der obigen Zeile definiert werden (siehe Beispiel von Gruppenmitglied Gülnur)
 
 Hinweis: 
 * Diese Aufgabe hat der Gruppenmitglied der sein Merkmal mit den Gruppenmitgliedern besprochen und durchgesetzt hat! 
 
 
-**3. Alle anderen Gruppenmitglieder haben die Aufgabe seine eigene Tabelle nach den Angaben zu erweitern, sodass alles einheitlich ist. 
+### 3. Alle anderen Gruppenmitglieder haben die Aufgabe seine eigene Tabelle nach den Angaben zu erweitern, sodass alles einheitlich ist. 
