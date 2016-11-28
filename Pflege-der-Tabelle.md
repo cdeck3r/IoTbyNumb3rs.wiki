@@ -12,6 +12,8 @@
 
 
 Neu hinzugekommen (Gülnur)
+***
+
 * Art der Geräte: Bps. Smartphone, Waschmaschine usw. 
 
 ...
