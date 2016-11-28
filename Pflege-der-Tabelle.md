@@ -18,7 +18,8 @@ Neu hinzugekommen durch Gülnur
 
 
 ***
-Neu hinzugekommen durch Name des Gruppenmitglieds...
+Neu hinzugekommen durch Name des Gruppenmitglieds
+*...
 ***
 
 
