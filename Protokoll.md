@@ -8,8 +8,9 @@ Inhalt des Meetings: Der Verantwortliche (Bekim) stellt die Tabelle, die er vorb
 
 Hinweis: Für neue Merkmale verwenden wir die letzte Spalte in der Tabelle (Bsp. Sonstige Merkmale) 
 
-Ziel: Jeder Gruppenmitglied kennt seine Doings.
-Aufgaben sind klar. Jeder kann loslegen! 
+Ziel: Alle Daten aus Iteration 1 werden in die jeweiligen Tabellen übertragen. Jeder Gruppenmitglied hat seine eigene Tabelle. 
+
+Die Aufgaben sind klar. Jeder kann loslegen! 
 
 
 Teilgenommen haben:  
@@ -20,4 +21,3 @@ Alessio
 Joel
 Giuliano 
 Gülnur 
-
