@@ -11,12 +11,14 @@
 * Quelle vom Autor: Verweis der Quelle oder der Infografik 
 
 ***
-Neu hinzugekommen (Gülnur)
+Neu hinzugekommen durch Gülnur
 * Art der Geräte: Bps. Smartphone, Waschmaschine usw. 
 ***
 
 
-...Neu hinzugekommen (Name des Gruppenmitglieds)
+
+***
+Neu hinzugekommen durch Name des Gruppenmitglieds...
 ***
 
 
