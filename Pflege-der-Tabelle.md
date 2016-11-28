@@ -10,15 +10,13 @@
 * Zeit der Erstellung: Veröffentlichung des Artikels 
 * Quelle vom Autor: Verweis der Quelle oder der Infografik 
 
-
-Neu hinzugekommen (Gülnur)
 ***
-
+Neu hinzugekommen (Gülnur)
 * Art der Geräte: Bps. Smartphone, Waschmaschine usw. 
-
+***
 ...
 Neu hinzugekommen (Name des Gruppenmitglieds)
-
+***
 ## Spaltennamen bzw. Merkmale definieren:  
 
 ### 1. Vorab sollte über WhatsApp, Skype Beispiele oder mündlich die Erweiterung der Tabelle mit neuen Merkmalen diskutiert werden. 
