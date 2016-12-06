@@ -13,7 +13,7 @@
 ***
 **Beispiel:**
 Neu hinzugekommen durch Gülnur
-* Art der Geräte: Bps. Smartphone, Waschmaschine usw. 
+* Geräteart: Bps. Smartphone, Waschmaschine usw. 
 
 
 
