@@ -1,5 +1,15 @@
 #  Meeting Notes
 
+
+
+
+
+
+
+
+
+
+***
 * **2016-11-21**
 
 Grund des Meetings: Absprache der Vorgehensweise in Integration 2 
@@ -26,4 +36,3 @@ Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur
 Protokoliert von Gülnur
 
 
-***
