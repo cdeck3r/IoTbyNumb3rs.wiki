@@ -24,3 +24,6 @@ Teilgenommen haben:
 Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
 
 Protokoliert von Gülnur
+
+
+***
