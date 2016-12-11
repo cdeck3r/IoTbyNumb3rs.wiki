@@ -13,7 +13,7 @@ Ziel: Alle Gruppenmitglieder übernehmen Bekims Tabelle und haben dieselben Attr
 
 Für Weitere Attribute werden die letzten Spalten verwendet & mit den Gruppenmitgliedern über WhatsApp besprochen bzw. mitgeteilt. 
 
-*Deadline: 12.12.2016*
+# Deadline: 12.12.2016
 
 
 Teilgenommen haben:  
