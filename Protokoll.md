@@ -15,6 +15,7 @@ Für Weitere Attribute werden die letzten Spalten verwendet & mit den Gruppenmit
 
 # Deadline: 12.12.2016
 
+Ort: Telko über Skype 
 
 Teilgenommen haben:  
 Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
@@ -43,10 +44,9 @@ Jeder kann loslegen!
 
 
 
-
+Ort: Hochschule 
 
 Teilgenommen haben:  
 Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
 
 Protokoliert von Gülnur
-
