@@ -1,10 +1,25 @@
 #  Meeting Notes
 
 
+* **2016-12-08**
+
+Grund des Meetings: Vereinheitlichung der Tabelle & Kürzung der Attributnamen 
+
+Dauer: ca. 20 Minuten
+
+Inhalt des Meetings: Der Verantwortliche (Bekim) erklärt die Tabelle mit den neu hinzugekommenen Attributen (ID, Wertanstieg etc.). 
+
+Ziel: Alle Gruppenmitglieder übernehmen Bekims Tabelle und haben dieselben Attributnamen. Neue Spalten werden mit neuen Daten gefüllt. 
+
+Für Weitere Attribute werden die letzten Spalten verwendet & mit den Gruppenmitgliedern über WhatsApp besprochen bzw. mitgeteilt. 
+
+**Deadline: 12.12.2016 **
 
 
+Teilgenommen haben:  
+Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
 
-
+Protokoliert von Gülnur
 
 
 
@@ -34,5 +49,4 @@ Teilgenommen haben:
 Bekim, Blerta, Alessio, Joel, Giuliano & Gülnur 
 
 Protokoliert von Gülnur
-
 
