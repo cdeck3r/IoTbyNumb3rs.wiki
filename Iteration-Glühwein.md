@@ -1,24 +1,24 @@
 # Kurzbeschreibung 
 Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Gerätearten
 
-* Teamleitung: XYZ
-* Start 18.12.2016
+* Teamleitung: Joel Pereira
+* Start 19.12.2016
 * Ende  23.12.2016
 
 # Kennzahlen für die Zielerreichung
 
-* Anzahl neuer Infografiken: 50
-* Anzahl neuer Zeilen in der Tabelle: 30
-* Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt: 20
+* Anzahl neuer Infografiken: 18
+* Anzahl neuer Zeilen in der Tabelle: 12
+* Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt: 10
 * neue Frage automatisch auswerten: 1
 
 # Auswertung und Zielerreichung 
 _(Ende der Iteration)_
 
-Anzahl neuer Infografiken | 50 | X 
+Kennzahl | Ziel | Erreicht 
 --- | --- | ---
-Anzahl neuer Zeilen in der Tabelle | 30 | Y 
-Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 20 | Z 
+Anzahl neuer Infografiken | 18 | X 
+Anzahl neuer Zeilen in der Tabelle | 12 | Y 
+Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 10 | Z 
 
 neue Frage: Wieviele ... gibt es im ... 
-
