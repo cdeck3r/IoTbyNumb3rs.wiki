@@ -18,5 +18,5 @@ Kennzahl | Ziel | Erreicht
 --- | --- | ---
 Anzahl neuer Infografiken | 12 | X 
 Anzahl neuer Zeilen in der Tabelle | 8 | Y 
-Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 16 | Z 
+Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 6 | Z 
 
