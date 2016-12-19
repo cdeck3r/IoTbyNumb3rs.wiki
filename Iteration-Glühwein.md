@@ -8,7 +8,7 @@ Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Gerätearten
 # Kennzahlen für die Zielerreichung
 
 * Anzahl neuer Infografiken: 12
-* Anzahl neuer Zeilen in der Tabelle: 10
+* Anzahl neuer Zeilen in der Tabelle: 8
 * Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt: 6
 
 # Auswertung und Zielerreichung 
