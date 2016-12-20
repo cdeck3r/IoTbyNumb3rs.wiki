@@ -20,3 +20,6 @@ Anzahl neuer Infografiken | 12 | X
 Anzahl neuer Zeilen in der Tabelle | 8 | Y 
 Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 6 | Z 
 
+# Teilnehmer
+
+* [Joel Pereira](iter_gluehwein_J_Pereira)
