@@ -14,6 +14,7 @@
 # Extrahierte Daten
 
 1.Mit dem Internet verbundene Autos weltweit in Prozent:
+
 2012: 3%
 
 2013: 5%
