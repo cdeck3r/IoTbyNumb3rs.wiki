@@ -24,35 +24,36 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 2012 --> 0,02 Milliarden Fitness & Heart Rate Monitors
 
-2012 -->
+2012 --> Action cameras
 
-2012 -->
+2012 --> Activity Monitors
 
-2012 -->
+2012 --> Foot Pods & Pedometers
 
-2012 -->
+2012 --> Outdoor Pursuits Computers
 
-2012 -->
+2012 --> Sports & Running Computers
 
-2016 -->
+2016 --> Smart Watches
 
-2016 -->
+2016 --> Smart Glasses
 
-2016 -->
+2016 --> Fitness & Heart Rate Monitors
 
-2016 -->
+2016 --> Action cameras
 
-2016 -->
+2016 --> Activity Monitors
 
-2016 -->
+2016 --> Foot Pods & Pedometers
 
-2016 -->
+2016 --> Outdoor Pursuits Computers
 
-2016 -->
+2016 --> Sports & Running Computers
 
-2016 -->
+2016 --> Smart earbuds / headsets
 
-2016 -->
+2016 --> Smart clothing & other wearables
+                               
 
 2019 -->
 
