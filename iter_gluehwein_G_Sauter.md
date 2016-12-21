@@ -5,12 +5,12 @@ Link Sammlungen: URLs zu IoT Infografiken mit dem Fokus Gerätearten
 
 ***
 
-## 1.Machines go online      
+## 1. MEMS and sensor shipments for wearable device 
 
-Link zum Diagramm: http://reviews.moddownload.com/20150922/wrtovksvdghao.png
+Link zum Diagramm: http://memsjournal.typepad.com/.a/6a00d8345225f869e201bb079a1885970d-pi
 
 
-![Geräte, die jeden Tag mit dem Internet verbunden werden.](http://reviews.moddownload.com/20150922/wrtovksvdghao.png)
+![](http://memsjournal.typepad.com/.a/6a00d8345225f869e201bb079a1885970d-pi)
 
 
 
@@ -19,4 +19,6 @@ Link zum Diagramm: http://reviews.moddownload.com/20150922/wrtovksvdghao.png
 Merkmale und Merkmalausprägung aus den Infografiken
 
 ***
+
+**Merkmale zu 1. MEMS and sensor shipments for wearable device** 
 
