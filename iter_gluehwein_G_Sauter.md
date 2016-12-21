@@ -16,3 +16,7 @@ Link zum Diagramm: http://reviews.moddownload.com/20150922/wrtovksvdghao.png
 
 # Extrahierte Daten
 
+Merkmale und Merkmalausprägung aus den Infografiken
+
+***
+
