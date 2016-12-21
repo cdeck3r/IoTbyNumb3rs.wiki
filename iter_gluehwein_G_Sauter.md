@@ -22,3 +22,54 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 **Merkmale zu 1. MEMS and sensor shipments for wearable device** 
 
+2012 --> 0,02 Milliarden Fitness & Heart Rate Monitors
+
+2012 -->
+
+2012 -->
+
+2012 -->
+
+2012 -->
+
+2012 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
