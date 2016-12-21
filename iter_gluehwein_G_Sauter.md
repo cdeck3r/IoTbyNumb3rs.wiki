@@ -55,22 +55,20 @@ Merkmale und Merkmalausprägung aus den Infografiken
 2016 --> Smart clothing & other wearables
                                
 
-2019 -->
+2019 --> Smart Glasses
 
-2019 -->
+2019 --> Fitness & Heart Rate Monitors
 
-2019 -->
+2019 --> Action cameras
 
-2019 -->
+2019 --> Activity Monitors
 
-2019 -->
+2019 --> Foot Pods & Pedometers
 
-2019 -->
+2019 --> Outdoor Pursuits Computers
 
-2019 -->
+2019 --> Sports & Running Computers
 
-2019 -->
+2019 --> Smart earbuds / headsets
 
-2019 -->
-
-2019 -->
+2019 --> Smart clothing & other wearables
