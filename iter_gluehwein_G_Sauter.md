@@ -24,13 +24,13 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 2012 --> 0,02 Milliarden Fitness & Heart Rate Monitors
 
-2012 --> Action cameras
+2012 --> 0,005 Milliarden Action cameras
 
-2012 --> Activity Monitors
+2012 --> 0,0025 Milliarden Activity Monitors
 
-2012 --> Foot Pods & Pedometers
+2012 --> 0,0225 Milliarden Foot Pods & Pedometers
 
-2012 --> Outdoor Pursuits Computers
+2012 --> 0,006 Milliarden Outdoor Pursuits Computers
 
 2012 --> Sports & Running Computers
 
