@@ -22,53 +22,63 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 **Merkmale zu 1. MEMS and sensor shipments for wearable device** 
 
-2012 --> 0,02 Milliarden Fitness & Heart Rate Monitors
+2012 --> 0,0139 Milliarden Fitness & Heart Rate Monitors
 
-2012 --> 0,005 Milliarden Action cameras
+2012 --> 0,0037 Milliarden Action cameras
 
-2012 --> 0,0025 Milliarden Activity Monitors
+2012 --> 0,00239 Milliarden Activity Monitors
 
-2012 --> 0,0225 Milliarden Foot Pods & Pedometers
+2012 --> 0,018 Milliarden Foot Pods & Pedometers
 
-2012 --> 0,006 Milliarden Outdoor Pursuits Computers
+2012 --> 0,00566 Milliarden Outdoor Pursuits Computers
 
-2012 --> Sports & Running Computers
+2012 --> 0,005 Milliarden Sports & Running Computers
 
-2016 --> Smart Watches
+2012 --> 0,000435 Milliarden Smart clothing & other wearables
 
-2016 --> Smart Glasses
+2016 --> 0,117 Milliarden Smart Watches
 
-2016 --> Fitness & Heart Rate Monitors
+2016 --> 0,0063 Milliarden Smart Glasses
 
-2016 --> Action cameras
+2016 --> 0,0061 Milliarden Fitness & Heart Rate Monitors
 
-2016 --> Activity Monitors
+2016 --> 0,03246 Milliarden Action cameras
 
-2016 --> Foot Pods & Pedometers
+2016 --> 0,01568 Milliarden Activity Monitors
 
-2016 --> Outdoor Pursuits Computers
+2016 --> 0,0087 Milliarden Foot Pods & Pedometers
 
-2016 --> Sports & Running Computers
+2016 --> 0,01938 Milliarden Outdoor Pursuits Computers
 
-2016 --> Smart earbuds / headsets
+2016 --> 0,01002 Milliarden Sports & Running Computers
 
-2016 --> Smart clothing & other wearables
+2016 --> 0,008932 Milliarden Smart earbuds / headsets
+
+2016 --> 0,000653 Milliarden Smart clothing & other wearables
+
+0,0039
                                
 
-2019 --> Smart Glasses
+2019 --> 0,244 Milliarden Smart Watches
 
-2019 --> Fitness & Heart Rate Monitors
+2019 --> 0,0488 Milliarden Smart Glasses
 
-2019 --> Action cameras
+2019 --> 0,04575 Milliarden Fitness & Heart Rate Monitors
 
-2019 --> Activity Monitors
+2019 --> 0,0309 Milliarden Action cameras
 
-2019 --> Foot Pods & Pedometers
+2019 --> 0,02069 Milliarden Activity Monitors
 
-2019 --> Outdoor Pursuits Computers
+2019 --> 0,020478 Milliarden Foot Pods & Pedometers
 
-2019 --> Sports & Running Computers
+2019 --> 0,0135 Milliarden Outdoor Pursuits Computers
 
-2019 --> Smart earbuds / headsets
+2019 --> 0,01198 Milliarden Sports & Running Computers
 
-2019 --> Smart clothing & other wearables
+
+2019 --> 0,00283 Milliarden Smart earbuds / headsets
+
+2019 --> 0,030064 Milliarden  Smart clothing & other wearables
+
+
+ 
