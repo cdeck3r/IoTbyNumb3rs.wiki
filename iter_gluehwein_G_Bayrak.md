@@ -6,7 +6,7 @@
 
 1. _Infografik_
 
-/Users/gulnurbayrak/Desktop/Bildschirmfoto 2016-12-23 um 18.49.05.png
+![](/Users/gulnurbayrak/Desktop/Bildschirmfoto 2016-12-23 um 18.49.05.png)
 
 
 * _Titel: _Fakten und Prognosen: Die Vernetzung der Welt
