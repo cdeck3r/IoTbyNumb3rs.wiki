@@ -18,3 +18,7 @@ Erlös |Umsatz |Geräte |Geräteart
 2. _Infografik_ 
 * _Titel_
 * _Link:_
+
+Erlös |Umsatz |Geräte |Geräteart
+--- |--- |--- |--- 
+ X|x|x|x
