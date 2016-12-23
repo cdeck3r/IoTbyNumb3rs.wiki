@@ -4,8 +4,8 @@
 ####Datenquelle
 
 1. Infografik
-* „Titel“
-* "Link:" 
+* _Titel_
+* _Link:_
 
 
 
@@ -15,8 +15,8 @@
 ####Datenquelle
 
 2. Infografik 
-* „Titel“
-* "Link:"
+* _Titel_
+* _Link:_
 
 
 
