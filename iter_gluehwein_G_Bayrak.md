@@ -11,6 +11,10 @@
 Erlös |Umsatz |Geräte |Geräteart
 --- |--- |--- |--- 
  X|x|x|x
+
+### Erste Fragen
+
+
 ***
 
 ####2.Datenquelle
@@ -22,3 +26,7 @@ Erlös |Umsatz |Geräte |Geräteart
 Erlös |Umsatz |Geräte |Geräteart
 --- |--- |--- |--- 
  X|x|x|x
+
+
+
+### Erste Fragen
