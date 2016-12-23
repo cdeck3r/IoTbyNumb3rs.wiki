@@ -1,4 +1,4 @@
-## Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Gerätearten
+## Ziel: Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Gerätearten
 
 
 
