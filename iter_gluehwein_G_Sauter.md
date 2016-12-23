@@ -13,6 +13,13 @@ Link zum Diagramm: http://memsjournal.typepad.com/.a/6a00d8345225f869e201bb079a1
 ![](http://memsjournal.typepad.com/.a/6a00d8345225f869e201bb079a1885970d-pi)
 
 
+## 2. Number of devices in the internet of everything
+
+Link zum Diagramm: http://www.ironpaper.com/webintel/wp-content/uploads/2015/03/IoT-qty-of-devices-in-the-internet-of-things-600x440.png
+
+
+![](http://www.ironpaper.com/webintel/wp-content/uploads/2015/03/IoT-qty-of-devices-in-the-internet-of-things-600x440.png)
+
 
 # Extrahierte Daten
 
@@ -75,6 +82,53 @@ Merkmale und Merkmalausprägung aus den Infografiken
 2019 --> 0,00283 Milliarden Smart earbuds / headsets
 
 2019 --> 0,030064 Milliarden  Smart clothing & other wearables
+
+
+***
+
+**Merkmale zu 2. Number of devices in the internet of everything**
+
+2013 --> Personal Computers
+
+2013 -->
+
+2013 -->
+
+2013 -->
+
+2013 -->
+
+2013 -->
+
+2013 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2016 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
+
+2019 -->
 
 
 
