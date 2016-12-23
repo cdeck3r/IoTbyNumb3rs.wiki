@@ -90,45 +90,45 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 2013 --> Personal Computers
 
-2013 -->
+2013 --> Smartphones
 
-2013 -->
+2013 --> Tablets
 
-2013 -->
+2013 --> Connected/Smart TVs
 
-2013 -->
+2013 --> Wearables
 
-2013 -->
+2013 --> Connected Cars
 
-2013 -->
+2013 --> Internet Of Things
 
-2016 -->
+2016 --> Personal Computers
 
-2016 -->
+2016 --> Smartphones
 
-2016 -->
+2016 --> Tablets
 
-2016 -->
+2016 --> Connected/Smart TVs
 
-2016 -->
+2016 --> Wearables
 
-2016 -->
+2016 --> Connected Cars
 
-2016 -->
+2016 --> Internet Of Things
 
-2019 -->
+2019 --> Personal Computers
 
-2019 -->
+2019 --> Smartphones
 
-2019 -->
+2019 --> Tablets
 
-2019 -->
+2019 --> Connected/Smart TVs
 
-2019 -->
+2019 --> Wearables
 
-2019 -->
+2019 --> Connected Cars
 
-2019 -->
+2019 --> Internet Of Things
 
 
 
