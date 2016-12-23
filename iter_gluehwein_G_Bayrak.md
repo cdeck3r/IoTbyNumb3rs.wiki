@@ -12,8 +12,7 @@
 * _Titel:_  Das Internet der Dinge überholt das Mobiltelefon
 2021 werden weltweit 28 Mrd. Geräte digital vernetzt sein 
 * _Link:_ https://www.der-bank-blog.de/15-schwerpunkte-beim-internet-der-dinge/technologie/21756/
-
-*_Quelle:_ https://venturescannerinsights.wordpress.com/2016/02/04/making-sense-of-the-iot-ecosystem/
+* _Quelle:_ https://venturescannerinsights.wordpress.com/2016/02/04/making-sense-of-the-iot-ecosystem/
 
 
 
