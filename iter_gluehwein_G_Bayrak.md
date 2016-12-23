@@ -24,7 +24,7 @@ Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
 
 ####2.Datenquelle
 
-2. _Infografik_ 
+2.2 _Infografik_ 
 * _Titel_
 * _Link:_
 
