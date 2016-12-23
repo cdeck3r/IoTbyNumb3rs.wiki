@@ -21,15 +21,14 @@
 
 Erlös |Umsatz |Geräte |Geräteart/Branche|Jahr |Autor |Terminierung
 --- |--- |--- |--- |--- |--- |--- 
--|-|16 Milliarden|Gesundheit, Fitness, Automobil, Spielzeuge, Armbanduhr, Dronen, Roboter, Schmuck usw.|2021|Dr. Hansjörg Leichsenring|06.06.2016
+-|-|28 Mrd.|Gesundheit, Fitness, Automobil, Spielzeuge, Armbanduhr, Dronen, Roboter, Schmuck usw.|2021|Dr. Hansjörg Leichsenring|06.06.2016
 
 ### Erste Fragen
 
-* Werden die vernetzten Geräte auf der ganzen Welt angeboten?
+* Welches Unternehmen verkauft bereits vernetzte Geräte?  
 
 * Wie viel Geld wird ein Vernetztes Gerät Bsp. Schmuck kosten?
 
-* Wird mein Bett auch vernetzt sein:):)? 
 
 ***
 
