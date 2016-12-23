@@ -8,9 +8,9 @@
 * _Titel_
 * _Link:_
 
-Erlös |Umsatz |Geräte |Geräteart
---- |--- |--- |--- 
- X|x|x|x
+Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
+--- |--- |--- |--- |--- |--- |--- 
+ X|x|x|x|x|x|x
 
 ### Erste Fragen
 
