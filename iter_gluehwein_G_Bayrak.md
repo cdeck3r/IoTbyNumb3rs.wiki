@@ -10,7 +10,6 @@
 
 Erlös |Umsatz |Geräte |Geräteart|Investition |Wertanstieg |Jahr |Autor |Quelle |Terminierung|Urquelle | Urheber
 --- |--- |--- |--- |--- |--- |--- |--- |--- |--- |---
-X|X|X|X|X|X|X|X|X|X
 
 ***
 
