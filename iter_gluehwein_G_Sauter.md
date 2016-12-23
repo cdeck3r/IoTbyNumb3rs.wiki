@@ -88,47 +88,47 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 **Merkmale zu 2. Number of devices in the internet of everything**
 
-2013 --> Personal Computers
+2013 --> 1,45254 Milliarden Personal Computers
 
-2013 --> Smartphones
+2013 --> 1,5201 Milliarden Smartphones
 
-2013 --> Tablets
+2013 --> 0,37158 Milliarden Tablets
 
-2013 --> Connected/Smart TVs
+2013 --> 0,27024 Milliarden Connected/Smart TVs
 
-2013 --> Wearables
+2013 --> 0,03378 Milliarden Wearables
 
-2013 --> Connected Cars
+2013 --> 0,03378 Milliarden Connected Cars
 
-2013 --> Internet Of Things
+2013 --> 1,8579 Milliarden Internet Of Things
 
-2016 --> Personal Computers
+2016 --> 1,99302 Milliarden Personal Computers
 
-2016 --> Smartphones
+2016 --> 3,0402 Milliarden Smartphones
 
-2016 --> Tablets
+2016 --> 1,48632 Milliarden Tablets
 
-2016 --> Connected/Smart TVs
+2016 --> 0,6756 Milliarden Connected/Smart TVs
 
-2016 --> Wearables
+2016 --> 0,3378 Milliarden Wearables
 
-2016 --> Connected Cars
+2016 --> 0,13512 Milliarden Connected Cars
 
-2016 --> Internet Of Things
+2016 --> 7,46538 Milliarden Internet Of Things
 
-2019 --> Personal Computers
+2019 --> 2,43216 Milliarden Personal Computers
 
-2019 --> Smartphones
+2019 --> 4,12116 Milliarden Smartphones
 
-2019 --> Tablets
+2019 --> 2,0268 Milliarden Tablets
 
-2019 --> Connected/Smart TVs
+2019 --> 1,14852 Milliarden Connected/Smart TVs
 
-2019 --> Wearables
+2019 --> 0,57426 Milliarden Wearables
 
-2019 --> Connected Cars
+2019 --> 0,30402 Milliarden Connected Cars
 
-2019 --> Internet Of Things
+2019 --> 24,01758 Milliarden Internet Of Things
 
 
 
