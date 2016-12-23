@@ -6,11 +6,11 @@
 
 1. _Infografik_
 
-![](/Users/gulnurbayrak/Desktop/Bildschirmfoto 2016-12-23 um 18.49.05.png)
 
 
-* _Titel: _Fakten und Prognosen: Die Vernetzung der Welt
-* _Link:_ http://www.siemens.com/innovation/de/home/pictures-of-the-future/digitalisierung-und-software/internet-of-things-fakten-und-prognosen.html
+
+* _Titel:_ Fakten und Prognosen: Die Vernetzung der Welt
+* _Link:_ 
 
 
 Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
