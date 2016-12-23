@@ -77,4 +77,11 @@ Merkmale und Merkmalausprägung aus den Infografiken
 2019 --> 0,030064 Milliarden  Smart clothing & other wearables
 
 
+
+***
+
+***
+
+**Metadaten zu 1.**
+
  
