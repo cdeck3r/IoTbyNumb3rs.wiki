@@ -8,7 +8,7 @@
 * _Titel_
 * _Link:_
 
-Erlös |Umsatz |Geräte |Geräteart|Investition |Wertanstieg |Jahr |Autor |Quelle |Terminierung|Urquelle | Urheber
+Erlös |Umsatz |Geräte |Geräteart|Investition |Wertanstieg |Jahr |Autor |Quelle |Terminierung|Urquelle |Urheber
 --- |--- |--- |--- |--- |--- |--- |--- |--- |--- |---
 X| | | | | | | | | |
 ***
