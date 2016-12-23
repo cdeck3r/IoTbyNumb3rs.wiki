@@ -1,5 +1,7 @@
-## Mehr Daten für bestehende Attribute insbesondere mit Fokus auf <style="color:red">Gerätearten<style="color:red">
+## Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Gerätearten
 
+
+<style="color:red"> and <font color="red">
 
 ####Datenquelle
 
@@ -17,5 +19,4 @@
 2. _Infografik_ 
 * _Titel_
 * _Link:_
-
 
