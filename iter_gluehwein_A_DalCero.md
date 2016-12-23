@@ -277,4 +277,55 @@ Ursprungsquelle: Semico Research
 
 
 
+# Graphik 2
+
+![Graphik 2](http://blogs-images.forbes.com/louiscolumbus/files/2016/07/Internet-of-Things-Forecast.jpg)
+
+###Linksammlung (Datenquelle)
+1. [IoT Device 2](https://marketrealist.imgix.net/uploads/2014/11/iot-devices.png?w=660&fit=max&auto=format)
+
+Datenquelle: http://www.appstechnews.com/news/2016/jul/25/internet-of-things-will-replace-mobile-phones-as-most-connected-device-in-2018/
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr:  25.07.2016
+
+********Jahr:           2015 ********
+
+total: 15 Milliarden
+
+Cellular                 0,4 Milliarden
+
+Non-Cellular             4,2 Milliarden
+
+PC/Laptop/Tablet         1,7 Milliarden
+
+Mobile phone             7,1 Milliarden
+
+Fixed phone              1,7 Milliarden
+
+
+
+********Jahr:           2021 ********
+
+total: 28 Milliarden
+
+Cellular                 1,5 Milliarden
+
+Non-Cellular             14,2 Milliarden
+
+PC/Laptop/Tablet         1,8 Milliarden
+
+Mobile phone             8,6 Milliarden
+
+Fixed phone              1,4 Milliarden
+
+
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über online Geräte in Sektoren, Weltweit
+
 
