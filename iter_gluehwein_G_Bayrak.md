@@ -9,7 +9,7 @@
 
 
 
-* _Titel:_ Fakten und Prognosen: Die Vernetzung der Welt
+* _Titel:_ 
 * _Link:_ 
 
 
