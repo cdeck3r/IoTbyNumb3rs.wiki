@@ -6,6 +6,8 @@
 
 1.1 _Infografiken_
 
+![](https://venturescannerinsights.files.wordpress.com/2016/11/average-iot-startup-age.jpg?w=636)
+
 
 
 
@@ -18,7 +20,7 @@
 
 
 Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
---- |--- |--- |--- |--- |--- |--- 
+28 |--- |--- |--- |2021|--- |--- 
  X|x|x|x|x|x|x
 
 ### Erste Fragen
