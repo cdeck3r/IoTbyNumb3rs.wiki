@@ -84,4 +84,17 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 **Metadaten zu 1.**
 
+***
+
+Autor: Jérémie Bouchaud
+
+Internetseite des Autors: https://de.linkedin.com/in/jeremiebouchaud
+
+Beruf: Director and Senior Principal Analyst
+
+Zeit der Erstellung: Jahr 2014
+
+
+
+
  
