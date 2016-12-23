@@ -8,9 +8,9 @@
 * _Titel_
 * _Link:_
 
-Erlös |Umsatz |Geräte |Geräteart|Investition |Wertanstieg |Jahr |Autor |Quelle |Terminierung|Urquelle |Urheber
---- |--- |--- |--- |--- |--- |--- |--- |--- |--- |---
-X| | | | | | | | | |
+Erlös |Umsatz |Geräte |Geräteart
+--- |--- |--- |--- 
+ X|x|x|x
 ***
 
 ####Datenquelle
