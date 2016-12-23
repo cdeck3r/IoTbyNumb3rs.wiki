@@ -3,7 +3,7 @@
 
 ####Datenquelle
 
-1. Infografik
+1. _Infografik_
 * _Titel_
 * _Link:_
 
@@ -14,7 +14,7 @@
 
 ####Datenquelle
 
-2. Infografik 
+2. _Infografik_ 
 * _Titel_
 * _Link:_
 
