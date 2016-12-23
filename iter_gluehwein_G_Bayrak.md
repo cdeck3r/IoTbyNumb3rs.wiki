@@ -7,7 +7,7 @@
 1.1 _Infografiken_
 
 ![](https://venturescannerinsights.files.wordpress.com/2016/11/average-iot-startup-age.jpg?w=636)
-
+![](https://venturescannerinsights.files.wordpress.com/2016/02/iot-map-gif.gif)
 
 
 
@@ -19,12 +19,17 @@
 
 
 
-Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
+Erlös |Umsatz |Geräte |Geräteart/Branche|Jahr |Autor |Terminierung
 --- |--- |--- |--- |--- |--- |--- 
-28|-|-|x|2021|x|x
+-|-|16 Milliarden|Gesundheit, Fitness, Automobil, Spielzeuge, Armbanduhr, Dronen, Roboter, Schmuck usw.|2021|Dr. Hansjörg Leichsenring|06.06.2016
 
 ### Erste Fragen
 
+* Werden die vernetzten Geräte auf der ganzen Welt angeboten?
+
+* Wie viel Geld wird ein Vernetztes Gerät Bsp. Schmuck kosten?
+
+* Wird mein Bett auch vernetzt sein:):)? 
 
 ***
 
