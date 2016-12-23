@@ -40,25 +40,22 @@ Merkmale und Merkmalausprägung aus den Infografiken
 
 2016 --> 0,0063 Milliarden Smart Glasses
 
-2016 --> 0,0061 Milliarden Fitness & Heart Rate Monitors
+2016 --> 0,03246 Milliarden Fitness & Heart Rate Monitors
 
-2016 --> 0,03246 Milliarden Action cameras
+2016 --> 0,01568 Milliarden Action cameras
 
-2016 --> 0,01568 Milliarden Activity Monitors
+2016 --> 0,0087 Milliarden Activity Monitors
 
-2016 --> 0,0087 Milliarden Foot Pods & Pedometers
+2016 --> 0,01938 Milliarden Foot Pods & Pedometers
 
-2016 --> 0,01938 Milliarden Outdoor Pursuits Computers
+2016 --> 0,01002 Milliarden Outdoor Pursuits Computers
 
-2016 --> 0,01002 Milliarden Sports & Running Computers
+2016 --> 0,008932 Milliarden Sports & Running Computers
 
-2016 --> 0,008932 Milliarden Smart earbuds / headsets
+2016 --> 0,000653 Milliarden Smart earbuds / headsets
 
-2016 --> 0,000653 Milliarden Smart clothing & other wearables
-
-0,0039
-                               
-
+2016 --> 0,0039 Milliarden Smart clothing & other wearables
+                     
 2019 --> 0,244 Milliarden Smart Watches
 
 2019 --> 0,0488 Milliarden Smart Glasses
@@ -74,7 +71,6 @@ Merkmale und Merkmalausprägung aus den Infografiken
 2019 --> 0,0135 Milliarden Outdoor Pursuits Computers
 
 2019 --> 0,01198 Milliarden Sports & Running Computers
-
 
 2019 --> 0,00283 Milliarden Smart earbuds / headsets
 
