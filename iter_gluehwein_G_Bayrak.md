@@ -38,9 +38,9 @@ Geräte |Geräteart/Branche|Jahr |Autor |Terminierung
 * _Titel_
 * _Link:_
 
-Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
---- |--- |--- |--- |--- |--- |--- 
- X|x|x|x|x|x|x
+Geräte |Geräteart|Jahr |Autor |Terminierung
+--- |--- |--- |--- |--- 
+|x|x|x|x
 
 
 
