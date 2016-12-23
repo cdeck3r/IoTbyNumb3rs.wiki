@@ -19,9 +19,9 @@
 
 
 
-Erlös |Umsatz |Geräte |Geräteart/Branche|Jahr |Autor |Terminierung
---- |--- |--- |--- |--- |--- |--- 
--|-|28 Mrd.|Gesundheit, Fitness, Automobil, Spielzeuge, Armbanduhr, Dronen, Roboter, Schmuck usw.|2021|Dr. Hansjörg Leichsenring|06.06.2016
+Geräte |Geräteart/Branche|Jahr |Autor |Terminierung
+--- |--- |--- |--- |--- 
+28 Mrd.|Gesundheit, Fitness, Automobil, Spielzeuge, Armbanduhr, Dronen, Roboter, Schmuck usw.|2021|Dr. Hansjörg Leichsenring|06.06.2016
 
 ### Erste Fragen
 
