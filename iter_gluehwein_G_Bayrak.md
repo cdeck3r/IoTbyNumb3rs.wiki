@@ -21,7 +21,7 @@
 
 Erlös |Umsatz |Geräte |Geräteart|Jahr |Autor |Terminierung
 --- |--- |--- |--- |--- |--- |--- 
-28|x|x|x|2021|x|x
+28|-|-|x|2021|x|x
 
 ### Erste Fragen
 
