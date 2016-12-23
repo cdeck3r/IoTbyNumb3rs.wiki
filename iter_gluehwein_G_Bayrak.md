@@ -9,9 +9,9 @@
 * _Link:_
 
 
-Erlös|Umsatz|Geräte|Geräteart| |  |  |  |  |  |  |  |  |  |  |  |  
---- | --- | --- | --- | ---- | --- | --- | --- | ---
-|  |  |  |  |  |  |  |  |  |  
+Erlös |Umsatz |Geräte |Geräteart 
+--- | --- | --- | --- | 
+|  |  |  |   
 
 
 
