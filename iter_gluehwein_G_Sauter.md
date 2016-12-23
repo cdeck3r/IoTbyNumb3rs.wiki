@@ -148,6 +148,20 @@ Beruf: Director and Senior Principal Analyst
 
 Zeit der Erstellung: Jahr 2014
 
+**Metadaten zu 2.**
+
+
+***
+
+Autor: John Greenough
+
+Internetseite des Autors: https://www.linkedin.com/in/johngreenough/de
+
+Beruf: Senior Analyst at IBM
+
+Zeit der Erstellung: 08.April 2015
+
+
 
 
 
