@@ -20,6 +20,11 @@ Anzahl neuer Infografiken | 12 | X
 Anzahl neuer Zeilen in der Tabelle | 8 | Y 
 Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 6 | Z 
 
-# Teilnehmer
+# Ergebnisse
 
 * [Joel Pereira](iter_gluehwein_J_Pereira)
+* [Guelnur Bayrak](iter_gluehwein_bayrak)
+* [Giuliano Sauter](iter_gluehwein_sauter)
+* [Alessio dal Cero](Iter_gluehwein_DalCero)
+* [Blerta Duraku](Iter_gluehwein_Duraku)
+* [Bekim Morina](Iter_gluehwein_Morina)
