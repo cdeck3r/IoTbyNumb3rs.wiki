@@ -125,6 +125,13 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 ***
 
+Autor: Dr. Andreas Gentner
+
+Internetseite des Autors: https://www2.deloitte.com/de/de/profiles/agentner.html 
+
+Beruf: Leiter Technology, Media & Telecommunications bei Delikte
+
+Zeit der Erstellung: 13.März 2016
 
 
 ***
