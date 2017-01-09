@@ -107,41 +107,41 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 **Merkmale zu 2. Weltweite IT-Ausgaben in Milliarden  US-Dollar**
 
-2012 --> Milliarden Dollar Umsatz in Datencentersysteme
+2012 --> 0,13524 Milliarden Dollar Umsatz in Datencentersysteme
 
-2012 --> Milliarden Dollar Umsatz in Enterprisesoftware
+2012 --> 0,27636 Milliarden Dollar Umsatz in Enterprisesoftware
 
-2012 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+2012 --> 0,6664 Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
 
-2012 --> Milliarden Dollar Umsatz in IT-Services
+2012 --> 0,8804 Milliarden Dollar Umsatz in IT-Services
 
-2012 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+2012 --> 1,65996 Milliarden Dollar Umsatz in Telekommunikationsdienste 
 
-2012 --> Milliarden Dollar Umsatz Gesamt
+2012 --> 3,618 Milliarden Dollar Umsatz Gesamt
 
-2013 --> Milliarden Dollar Umsatz in Datencentersysteme
+2013 --> 0,14112 Milliarden Dollar Umsatz in Datencentersysteme
 
-2013 --> Milliarden Dollar Umsatz in Enterprisesoftware
+2013 --> 0,294 Milliarden Dollar Umsatz in Enterprisesoftware
 
-2013 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+2013 --> 0,72128 Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
 
-2013 --> Milliarden Dollar Umsatz in IT-Services
+2013 --> 0,92316 Milliarden Dollar Umsatz in IT-Services
 
-2013 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+2013 --> 1,68744 Milliarden Dollar Umsatz in Telekommunikationsdienste 
 
-2013 --> Milliarden Dollar Umsatz Gesamt
+2013 --> 3,767 Milliarden Dollar Umsatz Gesamt
 
-2014 --> Milliarden Dollar Umsatz in Datencentersysteme
+2014 --> 0,147 Milliarden Dollar Umsatz in Datencentersysteme
 
-2014 --> Milliarden Dollar Umsatz in Enterprisesoftware
+2014 --> 0,31556 Milliarden Dollar Umsatz in Enterprisesoftware
 
-2014 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+2014 --> 0,76048 Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
 
-2014 --> Milliarden Dollar Umsatz in IT-Services
+2014 --> 0,9702 Milliarden Dollar Umsatz in IT-Services
 
-2014 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+2014 --> 1,72376 Milliarden Dollar Umsatz in Telekommunikationsdienste 
 
-2014 --> Milliarden Dollar Umsatz Gesamt
+2014 --> 3,917 Milliarden Dollar Umsatz Gesamt
 
 
 ***
