@@ -181,41 +181,41 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 2012 --> 33,2 Milliarden Dollar Gesamtumsatz
 
-2013 --> Milliarden Dollar Umsatz in Connected Cities
+2013 --> 29,6 Milliarden Dollar Umsatz in Connected Cities
 
-2013 --> Milliarden Dollar Umsatz in Industrial Internet
+2013 --> 7,8 Milliarden Dollar Umsatz in Industrial Internet
 
-2013 --> Milliarden Dollar Umsatz in Wearable Systems
+2013 --> 0,8 Milliarden Dollar Umsatz in Wearable Systems
 
-2013 --> Milliarden Dollar Umsatz in Connected Vehicles
+2013 --> 1,0 Milliarden Dollar Umsatz in Connected Vehicles
 
-2013 --> Milliarden Dollar Umsatz in Connected Homes
+2013 --> 0,7 Milliarden Dollar Umsatz in Connected Homes
 
-2013 --> Milliarden Dollar Gesamtumsatz
+2013 --> 39,9 Milliarden Dollar Gesamtumsatz
 
-2014 --> Milliarden Dollar Umsatz in Connected Cities
+2014 --> 35,3 Milliarden Dollar Umsatz in Connected Cities
 
-2014 --> Milliarden Dollar Umsatz in Industrial Internet
+2014 --> 9,6 Milliarden Dollar Umsatz in Industrial Internet
 
-2014 --> Milliarden Dollar Umsatz in Wearable Systems
+2014 --> 1,1 Milliarden Dollar Umsatz in Wearable Systems
 
-2014 --> Milliarden Dollar Umsatz in Connected Vehicles
+2014 --> 1,4 Milliarden Dollar Umsatz in Connected Vehicles
 
-2014 --> Milliarden Dollar Umsatz in Connected Homes
+2014 --> 1,0 Milliarden Dollar Umsatz in Connected Homes
 
-2014 --> Milliarden Dollar Gesamtumsatz
+2014 --> 48,4 Milliarden Dollar Gesamtumsatz
 
-2015 --> Milliarden Dollar Umsatz in Connected Cities
+2015 --> 40,5 Milliarden Dollar Umsatz in Connected Cities
 
-2015 --> Milliarden Dollar Umsatz in Industrial Internet
+2015 --> 12,4 Milliarden Dollar Umsatz in Industrial Internet
 
-2015 --> Milliarden Dollar Umsatz in Wearable Systems
+2015 --> 6,1 Milliarden Dollar Umsatz in Wearable Systems
 
-2015 --> Milliarden Dollar Umsatz in Connected Vehicles
+2015 --> 2,0 Milliarden Dollar Umsatz in Connected Vehicles
 
-2015 --> Milliarden Dollar Umsatz in Connected Homes
+2015 --> 1,4 Milliarden Dollar Umsatz in Connected Homes
 
-2015 --> Milliarden Dollar Gesamtumsatz
+2015 --> 62,4 Milliarden Dollar Gesamtumsatz
 
 
 
