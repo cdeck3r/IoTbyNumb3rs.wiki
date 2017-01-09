@@ -35,20 +35,39 @@ Umsatz|Jahr |Autor |Terminierung|Sonstiges
 
 ####2.Datenquelle
 
+
+
 2.1 _Infografik_ 
 
 
+![] (http://images.computerwoche.de/images/computerwoche/bdb/1865379/1066x600.png)
 
-* _Titel:_ 
 
-* _Link:_ 
+* _Titel:_ Prognostizierter Umsatz mit dem "Internet der Dinge" in Europa in den Jahren 2007 bis 2020 (in Millionen Euro)
 
-* _Quelle:_
+* _Link:_ https://de.statista.com/statistik/daten/studie/169292/umfrage/prognostizierter-umsatz-mit-dem-internet-der-dinge-in-europa/
 
-Umsatz|Jahr |Autor |Terminierung|Sonstiges 
---- |--- |--- |--- |--- 
-||||
+http://www.computerwoche.de/g/prognosen-und-trends-der-analysten,103564,10
 
+
+* _Quelle:_ Statista
+
+Umsatz|Jahr|Sonstiges
+--- |--- |--- 
+150|2007|EU
+200|2008|EU
+250|2009|EU
+450|2010|EU
+825|2011|EU
+1.250|2012|EU
+1.510|2013|EU
+1.650|2014|EU
+1.820|2015|EU
+2.000|2016|EU
+2.180|2017|EU
+2.320|2018|EU
+2.460|2019|EU
+2.530|2020|EU
 
 
 ### Erste Fragen
