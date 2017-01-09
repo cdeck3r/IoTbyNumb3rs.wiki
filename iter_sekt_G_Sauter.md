@@ -52,51 +52,51 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 **Merkmale zu 1. Globaler IoT-Umsatz nach Regionen** 
 
-2010 --> Milliarden Euro Umsatz in der APAC Region
+2010 --> 30,3 Milliarden Euro Umsatz in der APAC Region
 
-2010 --> Milliarden Euro Umsatz in der Amerika Region
+2010 --> 21,82 Milliarden Euro Umsatz in der Amerika Region
 
-2010 --> Milliarden Euro Umsatz in Deutschland
+2010 --> 3,8 Milliarden Euro Umsatz in Deutschland
 
-2012 --> Milliarden Euro Umsatz in der APAC Region
+2012 --> 56,96 Milliarden Euro Umsatz in der APAC Region
 
-2012 --> Milliarden Euro Umsatz in der Amerika Region
+2012 --> 26,66 Milliarden Euro Umsatz in der Amerika Region
 
-2012 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2012 --> 4,85 Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
 
-2012 --> Milliarden Euro Umsatz in Deutschland
+2012 --> 5,9 Milliarden Euro Umsatz in Deutschland
 
-2014 --> Milliarden Euro Umsatz in der APAC Region
+2014 --> 89,69 Milliarden Euro Umsatz in der APAC Region
 
-2014 --> Milliarden Euro Umsatz in der Amerika Region
+2014 --> 65,45 Milliarden Euro Umsatz in der Amerika Region
 
-2014 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2014 --> 7,27 Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
 
-2014 --> Milliarden Euro Umsatz in Deutschland
+2014 --> 9,2 Milliarden Euro Umsatz in Deutschland
 
-2016 --> Milliarden Euro Umsatz in der APAC Region
+2016 --> 141,8 Milliarden Euro Umsatz in der APAC Region
 
-2016 --> Milliarden Euro Umsatz in der Amerika Region
+2016 --> 99,38 Milliarden Euro Umsatz in der Amerika Region
 
-2016 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2016 --> 21,82 Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
 
-2016 --> Milliarden Euro Umsatz in Deutschland
+2016 --> 13,7 Milliarden Euro Umsatz in Deutschland
 
-2018 --> Milliarden Euro Umsatz in der APAC Region
+2018 --> 261,79 Milliarden Euro Umsatz in der APAC Region
 
-2018 --> Milliarden Euro Umsatz in der Amerika Region
+2018 --> 184,22 Milliarden Euro Umsatz in der Amerika Region
 
-2018 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2018 --> 46,1 Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
 
-2018 --> Milliarden Euro Umsatz in Deutschland
+2018 --> 24,5 Milliarden Euro Umsatz in Deutschland
 
-2020 --> Milliarden Euro Umsatz in der APAC Region
+2020 --> 552,67 Milliarden Euro Umsatz in der APAC Region
 
-2020 --> Milliarden Euro Umsatz in der Amerika Region
+2020 --> 387,82 Milliarden Euro Umsatz in der Amerika Region
 
-2020 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2020 --> 117,56 Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
 
-2020 --> Milliarden Euro Umsatz in Deutschland
+2020 --> 50,1 Milliarden Euro Umsatz in Deutschland
 
 ***
 
