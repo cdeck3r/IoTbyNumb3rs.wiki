@@ -34,7 +34,7 @@ Link zum Diagramm: http://www.zdnet.de/wp-content/uploads/2013/04/statista_gartn
 
 Link zum Diagramm: 
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj24oC6w7XRAhVCfiwKHeLjDzAQjRwIBw&url=https%3A%2F%2Ftwitter.com%2Fedvart_com&bvm=bv.142059868,d.bGg&psig=AFQjCNHV2lKbiXXVL4GtvqVpqfSmnwxrog&ust=1484067113191427)
+![](http://img-europe.electrocomponents.com/euro/img/global/campaigns/iot/IOT_5-german-ARTWORK.png)
 
 
 ***
