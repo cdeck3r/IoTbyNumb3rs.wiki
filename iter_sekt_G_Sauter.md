@@ -18,7 +18,7 @@ Link zum Diagramm: http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-conten
 
 
 
-## 2. Weltweite IT-Ausgaben in Milliarden Dollar
+## 2. Weltweite IT-Ausgaben in Milliarden  US-Dollar
 
 Link zum Diagramm: http://www.zdnet.de/wp-content/uploads/2013/04/statista_gartner_it-ausgaben.jpg
 
