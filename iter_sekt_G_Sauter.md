@@ -52,16 +52,63 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 **Merkmale zu 1. Globaler IoT-Umsatz nach Regionen** 
 
+2010 --> Milliarden Euro Umsatz in der APAC Region
+
+2010 --> Milliarden Euro Umsatz in der Amerika Region
+
+2010 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2012 --> Milliarden Euro Umsatz in der APAC Region
+
+2012 --> Milliarden Euro Umsatz in der Amerika Region
+
+2012 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2012 --> Milliarden Euro Umsatz in Deutschland
+
+2014 --> Milliarden Euro Umsatz in der APAC Region
+
+2014 --> Milliarden Euro Umsatz in der Amerika Region
+
+2014 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2014 --> Milliarden Euro Umsatz in Deutschland
+
+2016 --> Milliarden Euro Umsatz in der APAC Region
+
+2016 --> Milliarden Euro Umsatz in der Amerika Region
+
+2016 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2016 --> Milliarden Euro Umsatz in Deutschland
+
+2018 --> Milliarden Euro Umsatz in der APAC Region
+
+2018 --> Milliarden Euro Umsatz in der Amerika Region
+
+2018 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2018 --> Milliarden Euro Umsatz in Deutschland
+
+2020 --> Milliarden Euro Umsatz in der APAC Region
+
+2020 --> Milliarden Euro Umsatz in der Amerika Region
+
+2020 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+
+2020 --> Milliarden Euro Umsatz in Deutschland
+
+***
 
 
 **Merkmale zu 2.**
 
 
-
+***
 **Merkmale zu 3.**
 
 
-
+***
 **Merkmale zu 4.**
 
 
