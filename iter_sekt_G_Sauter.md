@@ -46,19 +46,19 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 ***
 
-**Merkmale zu 1. ** 
+**Merkmale zu 1.** 
 
 
 
-**Merkmale zu 2. **
+**Merkmale zu 2.**
 
 
 
-**Merkmale zu 3. **
+**Merkmale zu 3.**
 
 
 
-**Merkmale zu 4. **
+**Merkmale zu 4.**
 
 
 
