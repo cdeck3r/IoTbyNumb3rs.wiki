@@ -43,8 +43,11 @@ Link zum Diagramm: http://blog.wiwo.de/look-at-it/2016/09/29/internet-of-things-
 
 
 
-## 4.
+## 4. Weltweiter Umsatz des IoT in Milliarden Dollar
 
+Link zum Diagramm: http://oiger.de/2015/07/16/starkes-marktwachstum-im-internet-der-dinge/154520
+
+![](http://oiger.de/wp-content/uploads/bulletin20150715Fig01.png)
 
 ***
 
