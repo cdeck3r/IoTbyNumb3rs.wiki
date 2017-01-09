@@ -4,21 +4,29 @@
 
 ####1.Datenquelle
 
-1.1 _Infografiken_
+1.1 _Infografik_
+
+
+![] (http://www.sps-magazin.de/bilder/artikel/149523.jpg)
+
+
+* _Titel:_  Attraktiver Markt: IoT Umsatzpotenzial
+* _Link:_ https://www2.deloitte.com/content/dam/Deloitte/de/Documents/technology-media-telecommunications/Deloitte_TMT_Industrielles%20Internet%20der%20Dinge.pdf
+* _Quelle:_ Quelle: Tech Navio
 
 
 
 
-* _Titel:_  
-* _Link:_ 
-* _Quelle:_ 
-
-
-
-
-Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
+Umsatz|Jahr |Autor |Terminierung|Sonstiges 
 --- |--- |--- |--- |--- 
-||||
+3,8|2010|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+5,9|2012|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+9,2|2014|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+13,7|2016|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+24,5|2018|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+50,1|2020|Menes Kum, Wanja Giessen, Sven Heinzelmann & Ralf Esser|2016|Land: DE
+
+
 
 ### Erste Fragen
 
@@ -27,7 +35,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 ####2.Datenquelle
 
-2.1 _Infografiken_ 
+2.1 _Infografik_ 
 
 
 
@@ -37,7 +45,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 * _Quelle:_
 
-Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
+Umsatz|Jahr |Autor |Terminierung|Sonstiges 
 --- |--- |--- |--- |--- 
 ||||
 
@@ -50,7 +58,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 ####3.Datenquelle
 
-3.1 _Infografiken_ 
+3.1 _Infografik_ 
 
 
 
@@ -60,7 +68,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 * _Quelle:_
 
-Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
+Umsatz|Jahr |Autor |Terminierung|Sonstiges 
 --- |--- |--- |--- |--- 
 ||||
 
@@ -73,7 +81,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 ####4.Datenquelle
 
-4.1 _Infografiken_ 
+4.1 _Infografik_ 
 
 
 
@@ -83,7 +91,7 @@ Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
 
 * _Quelle:_
 
-Geräte |Geräteart/Bereich|Jahr |Autor |Terminierung
+Umsatz|Jahr |Autor |Terminierung|Sonstiges 
 --- |--- |--- |--- |--- 
 ||||
 
