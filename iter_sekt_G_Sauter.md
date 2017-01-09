@@ -169,6 +169,54 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 ***
 **Merkmale zu 4.**
 
+2012 --> 24,7 Milliarden Dollar Umsatz in Connected Cities
+
+2012 --> 6,4 Milliarden Dollar Umsatz in Industrial Internet
+
+2012 --> 0,7 Milliarden Dollar Umsatz in Wearable Systems
+
+2012 --> 0,8 Milliarden Dollar Umsatz in Connected Vehicles
+
+2012 --> 0,6 Milliarden Dollar Umsatz in Connected Homes
+
+2012 --> 33,2 Milliarden Dollar Gesamtumsatz
+
+2013 --> Milliarden Dollar Umsatz in Connected Cities
+
+2013 --> Milliarden Dollar Umsatz in Industrial Internet
+
+2013 --> Milliarden Dollar Umsatz in Wearable Systems
+
+2013 --> Milliarden Dollar Umsatz in Connected Vehicles
+
+2013 --> Milliarden Dollar Umsatz in Connected Homes
+
+2013 --> Milliarden Dollar Gesamtumsatz
+
+2014 --> Milliarden Dollar Umsatz in Connected Cities
+
+2014 --> Milliarden Dollar Umsatz in Industrial Internet
+
+2014 --> Milliarden Dollar Umsatz in Wearable Systems
+
+2014 --> Milliarden Dollar Umsatz in Connected Vehicles
+
+2014 --> Milliarden Dollar Umsatz in Connected Homes
+
+2014 --> Milliarden Dollar Gesamtumsatz
+
+2015 --> Milliarden Dollar Umsatz in Connected Cities
+
+2015 --> Milliarden Dollar Umsatz in Industrial Internet
+
+2015 --> Milliarden Dollar Umsatz in Wearable Systems
+
+2015 --> Milliarden Dollar Umsatz in Connected Vehicles
+
+2015 --> Milliarden Dollar Umsatz in Connected Homes
+
+2015 --> Milliarden Dollar Gesamtumsatz
+
 
 
 
