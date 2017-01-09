@@ -5,8 +5,12 @@ Link Sammlungen: URLs zu IoT Infografiken mit dem Fokus Umsatz
 
 ***
 
-## 1.
+## 1. Globaler IoT-Umsatz nach Regionen
 
+Link zum Diagramm: http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-content/uploads/2016/03/grafik-deloitte-umsatz-iot-welt.jpg
+
+
+![](http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-content/uploads/2016/03/grafik-deloitte-umsatz-iot-welt.jpg)
 
 ***
 
@@ -46,7 +50,7 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 ***
 
-**Merkmale zu 1.** 
+**Merkmale zu 1. Globaler IoT-Umsatz nach Regionen** 
 
 
 
