@@ -169,7 +169,7 @@ Autor: Dr. Andreas Gentner
 
 Internetseite des Autors: https://www2.deloitte.com/de/de/profiles/agentner.html 
 
-Beruf: Leiter Technology, Media & Telecommunications bei Delikte
+Beruf: Leiter Technology, Media & Telecommunications bei Delloite
 
 Zeit der Erstellung: 13.März 2016
 
@@ -181,6 +181,14 @@ Zeit der Erstellung: 13.März 2016
 
 
 ***
+
+Autor: Stefan Beiersmann
+
+Internetseite des Autors: http://www.zdnet.de/autor/stefan-beiersmann/
+
+Beruf: Freier Mitarbeiter, Autor bei ZDNet
+
+Zeit der Erstellung: 04.04.2013
 
 ***
 
