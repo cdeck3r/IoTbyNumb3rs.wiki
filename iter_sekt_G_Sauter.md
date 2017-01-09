@@ -32,7 +32,7 @@ Link zum Diagramm: http://www.zdnet.de/wp-content/uploads/2013/04/statista_gartn
 
 ## 3. Umsatz des IoT in Deutschland
 
-Link zum Diagramm: 
+Link zum Diagramm: http://blog.wiwo.de/look-at-it/2016/09/29/internet-of-things-von-14-milliarden-euro-umsatz-in-deutschland-auf-50-milliarden-euro-bis-2020/
 
 ![](http://img-europe.electrocomponents.com/euro/img/global/campaigns/iot/IOT_5-german-ARTWORK.png)
 
@@ -149,8 +149,19 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 
 ***
-**Merkmale zu 3.**
+**Merkmale zu 3. Umsatz des IoT in Deutschland**
 
+2010 --> 3,8 Milliarden Euro Umsatz
+
+2012 --> 5,9 Milliarden Euro Umsatz
+
+2014 --> 9,2 Milliarden Euro Umsatz
+
+2016 --> 13,7 Milliarden Euro Umsatz
+
+2018 --> 24,5 Milliarden Euro Umsatz
+
+2020 --> 50,1 Milliarden Euro Umsatz
 
 ***
 **Merkmale zu 4.**
