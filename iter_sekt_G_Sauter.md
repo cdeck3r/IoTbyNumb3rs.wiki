@@ -56,7 +56,7 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 2010 --> Milliarden Euro Umsatz in der Amerika Region
 
-2010 --> Milliarden Euro Umsatz in der EMEA Region exklusiv Deutschland
+2010 --> Milliarden Euro Umsatz in Deutschland
 
 2012 --> Milliarden Euro Umsatz in der APAC Region
 
