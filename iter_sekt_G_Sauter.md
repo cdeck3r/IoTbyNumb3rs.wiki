@@ -105,7 +105,7 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 ***
 
 
-**Merkmale zu 2.**
+**Merkmale zu 2. Weltweite IT-Ausgaben in Milliarden  US-Dollar**
 
 
 ***
