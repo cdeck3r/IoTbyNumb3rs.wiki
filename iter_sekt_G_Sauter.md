@@ -280,4 +280,12 @@ Zeit der Erstellung: 29.09.2016
 
 ***
 
+Autor: Heiko Weckbrodt
+
+Internetseite des Autors: https://www.facebook.com/hweckbrodt
+
+Beruf: Wirtschafts- und Wissenschaftsjournalist, Chefredakteur und Admin des Nachrichtenportals Oiger
+
+Zeit der Erstellung: 16.07.2015
+
 ***
