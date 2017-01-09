@@ -107,6 +107,42 @@ Merkmale und Merkmalsausprägung aus den Infografiken
 
 **Merkmale zu 2. Weltweite IT-Ausgaben in Milliarden  US-Dollar**
 
+2012 --> Milliarden Dollar Umsatz in Datencentersysteme
+
+2012 --> Milliarden Dollar Umsatz in Enterprisesoftware
+
+2012 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+
+2012 --> Milliarden Dollar Umsatz in IT-Services
+
+2012 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+
+2012 --> Milliarden Dollar Umsatz Gesamt
+
+2013 --> Milliarden Dollar Umsatz in Datencentersysteme
+
+2013 --> Milliarden Dollar Umsatz in Enterprisesoftware
+
+2013 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+
+2013 --> Milliarden Dollar Umsatz in IT-Services
+
+2013 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+
+2013 --> Milliarden Dollar Umsatz Gesamt
+
+2014 --> Milliarden Dollar Umsatz in Datencentersysteme
+
+2014 --> Milliarden Dollar Umsatz in Enterprisesoftware
+
+2014 --> Milliarden Dollar Umsatz in Geräte (Pc's, Handys, Tablets, Drucker)
+
+2014 --> Milliarden Dollar Umsatz in IT-Services
+
+2014 --> Milliarden Dollar Umsatz in Telekommunikationsdienste 
+
+2014 --> Milliarden Dollar Umsatz Gesamt
+
 
 ***
 **Merkmale zu 3.**
