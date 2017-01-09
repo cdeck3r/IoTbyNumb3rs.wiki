@@ -8,16 +8,35 @@ Link Sammlungen: URLs zu IoT Infografiken mit dem Fokus Umsatz
 ## 1.
 
 
+***
+
+***
+
+
 
 ## 2. 
 
+
+***
+
+***
 
 
 ## 3.
 
 
+***
+
+***
+
+
 
 ## 4.
+
+
+***
+
+***
 
 
 
