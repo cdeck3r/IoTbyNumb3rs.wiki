@@ -213,10 +213,18 @@ Zeit der Erstellung: 04.04.2013
 
 ***
 
+Autor: Michael Kroker
+
+Internetseite des Autors: https://www.xing.com/profile/Michael_Kroker
+
+Beruf: Journalist
+
+Zeit der Erstellung: 29.09.2016
+
 ***
 
 
-**Metadaten zu 2.**
+**Metadaten zu 4.**
 
 
 ***
