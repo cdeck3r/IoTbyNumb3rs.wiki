@@ -47,3 +47,12 @@
 * Quelle machine design 30.11.2016
 * Autor Victoria Fraza Kickham
 * Urquelle IC insights 
+
+-----------------------------------------------------------
+
+![](https://c1.sfdcstatic.com/content/dam/blogs/legacy/2014/03/6a00e54ee3905b883301a51189db6f970.jpg/_jcr_content/renditions/800wi.jpg)
+
+* 2014 $1,9 Billionen Umsatz weltweit
+* Quelle salesforce (Blog) 20.03.14
+* Autor Stuart Leung
+* Urquelle Gartner
