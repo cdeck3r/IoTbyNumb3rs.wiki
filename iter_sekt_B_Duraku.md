@@ -33,3 +33,17 @@
 * Urquelle IC insights
 
 -----------------------------------------------------------
+
+![](http://machinedesign.com/site-files/machinedesign.com/files/uploads/2016/10/12/IoTSemiconMarket.gif)
+
+* 2013 $9,6 Mrd Wachstum 22%
+* 2014 $11,9 Mrd Wachstum 24%
+* 2015 $15,4 Mrd Wachstum 29%
+* 2016 $18,4 Mrd Wachstum 19%
+* 2017 $21,1 Mrd Wachstum 15%
+* 2018 $25,2 Mrd Wachstum 19%
+* 2019 $29,6 Mrd Wachstum 17%
+
+* Quelle machine design 30.11.2016
+* Autor Victoria Fraza Kickham
+* Urquelle IC insights 
