@@ -30,6 +30,9 @@ Umsatz|Jahr |Autor |Terminierung|Sonstiges
 
 ### Erste Fragen
 
+Wie hoch ist der Umsatz im Jahr 2018?
+
+Um wie viel Prozent Wachstum handelt es sich zwischen 2016 und 2018?
 
 ***
 
@@ -72,6 +75,9 @@ Umsatz|Jahr|Sonstiges
 
 ### Erste Fragen
 
+Wie ist der IoT Umsatz in den Nachbarländern (Bsp.: Frankreich) im Jahre 2016? 
+
+Ist der potenzielle Umsatz im Jahr 2020 realistisch? 
 
 ***
 
@@ -96,6 +102,9 @@ Umsatz|Jahr |Autor |Terminierung|Zeitraum|Geräteart
 
 ### Erste Fragen
 
+Wie hoch ist der gesamte IoT Umsatz von Haushaltsgeräten in Jahr 2016 gesamt? 
+
+Wie hoch ist der IoT Umsatz im Jahr 2018? 
 
 ***
 
