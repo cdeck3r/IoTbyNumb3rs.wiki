@@ -79,17 +79,18 @@ Umsatz|Jahr|Sonstiges
 
 3.1 _Infografik_ 
 
+![] (http://www.metoda.com/fileadmin/user_upload/Internet_of_Things_klein.png)
+
+* _Titel:_ IoT der Markt für vernetzte Haushaltsgeräte 
+
+* _Link:_ http://images.google.de/imgres?imgurl=http%3A%2F%2Fwww.metoda.com%2Ffileadmin%2Fuser_upload%2FInternet_of_Things_klein.png&imgrefurl=http%3A%2F%2Fwww.metoda.com%2Funternehmen%2Fpresseartikel%2Fnews%2Finternet-of-things-nischenmarkt-mit-potential%2F&h=2953&w=1913&tbnid=iF2q_-RIeDq_0M%3A&vet=1&docid=vfzOotqItjke7M&ei=PFV3WLqeA53xwAKngYTgAw&tbm=isch&iact=rc&uact=3&dur=350&page=12&start=264&ndsp=23&ved=0ahUKEwi6rM6CrrzRAhWdOFAKHacAATw4yAEQMwhWKFQwVA&bih=706&biw=1366
 
 
-* _Titel:_ 
+* _Quelle:_ Eigene Marktforschung 
 
-* _Link:_ 
-
-* _Quelle:_
-
-Umsatz|Jahr |Autor |Terminierung|Sonstiges 
---- |--- |--- |--- |--- 
-||||
+Umsatz|Jahr |Autor |Terminierung|Zeitraum|Geräteart
+--- |--- |--- |--- |--- |--- 
+534.210|2016|-|08.03.2016|03.02.-01.03.2016|Haushaltsgeräte 
 
 
 
