@@ -21,6 +21,9 @@
 
 ![](http://blogs-images.forbes.com/louiscolumbus/files/2015/12/Internet-of-things-forecast-Microsoft.jpg)
 
+
+# Merkmale
+
 _____
 **Merkmale zu 1.
 
@@ -106,7 +109,9 @@ Other: 1790
 ___________________________________________________________________
 
 
-***
+# MetaDaten
+
+*** MetaDaten
 
 **MetaDaten zu 1. **
 ________________________________________________________________
