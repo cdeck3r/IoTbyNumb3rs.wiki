@@ -7,16 +7,17 @@
 
 [http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-content/uploads/2016/03/grafik-deloitte-umsatz-iot-deutschland.jpg](http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-content/uploads/2016/03/grafik-deloitte-umsatz-iot-deutschland.jpg)
 
+![](http://ap-verlag.de/clickandbuilds/WordPress/MyCMS4/wp-content/uploads/2016/03/grafik-deloitte-umsatz-iot-deutschland.jpg)
 
-###2.Global Revenue of the "Internet of things" from 2007 to 2020
-
-
-
-###3. Revenue by Electronic Equipment 
+###2.
 
 
 
-###4. Global revenue of the enterprise
+###3. 
+
+
+
+###4. 
 
 _____
 **Merkmale zu 1.
