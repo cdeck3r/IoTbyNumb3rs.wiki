@@ -21,8 +21,6 @@
 
 ![](http://blogs-images.forbes.com/louiscolumbus/files/2015/12/Internet-of-things-forecast-Microsoft.jpg)
 
-###4. 
-
 _____
 **Merkmale zu 1.
 
@@ -107,9 +105,6 @@ Government: 570
 Other: 1790
 ___________________________________________________________________
 
-**Merkmale zu 4.
-
-___________________________________________________________________
 
 ***
 
@@ -144,18 +139,6 @@ Internetseite vom Autor: http://www.forbes.com/sites/louiscolumbus/2015/12/27/ro
 Quelle vom Autor: Cisco
 
 Zeit der Erstellung (Upload): 27.10.2015
-___________________________________________________________________
-
-**MetaDaten zu 4. **
-________________________________________________________________
-Autor:
-
-Internetseite vom Autor: 
-
-Quelle vom Autor: 
-
-
-Zeit der Erstellung (Upload): 
 ___________________________________________________________________
 
 ***
