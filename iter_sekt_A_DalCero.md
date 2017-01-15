@@ -163,3 +163,51 @@ Kategorie: Prognose über Umsatz IoT, Weltweit
 Autor: Jeff Tranter, Blog ICS
 
 Grafikquelle: Gartner Inc., 2014
+
+
+
+
+# Graphik 3
+
+![Graphik 3](https://iot-analytics.com/wp/wp-content/uploads/2014/10/IoT-Revenue-forecast-3.png)
+
+###Linksammlung (Datenquelle)
+1. [IoT Sales 3](https://iot-analytics.com/wp/wp-content/uploads/2014/10/IoT-Revenue-forecast-3.png)
+
+Datenquelle: https://www.ics.com/blog/qt-and-internet-things-part-1
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr:  17.10.2014
+
+********Jahr:           2014 ********
+
+
+total: 2,3 Billionen
+
+
+ 
+********Jahr:           2020 ********
+
+
+total: 7  Billionen
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über Umsatz IoT, Weltweit
+
+Autor: Knud Lasse Lueth, Blog IOT Analytics
+
+Grafikquelle: IoT Analytics, 2014
