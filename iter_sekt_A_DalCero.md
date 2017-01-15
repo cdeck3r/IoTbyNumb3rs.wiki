@@ -76,4 +76,90 @@ total: 5648,6 Milliarden
 
 Kategorie: Prognose über Umsatz IoT, Weltweit
 
+Autor: Ronit Soen, Blog Seebo
 
+Grafikquelle: IDC 2014
+
+
+
+# Graphik 2
+
+![Graphik 2](https://www.ics.com/sites/default/files/images/screen-shot-2014-11-03-at-09-36-57.png)
+
+###Linksammlung (Datenquelle)
+1. [IoT Sales 2](https://www.ics.com/sites/default/files/images/screen-shot-2014-11-03-at-09-36-57.png)
+
+Datenquelle: https://www.ics.com/blog/qt-and-internet-things-part-1
+
+###extrahierte Daten (Merkmale + Zahlen)
+
+Erstellungsjahr:  17.02.2016
+
+********Jahr:           2013 ********
+
+
+total: 7500 Millionen
+
+
+ 
+********Jahr:           2014 ********
+
+
+total: 10000   Millionen
+
+
+
+********Jahr:           2015 ********
+
+
+total: 14000 Milionen
+
+
+********Jahr:           2016 ********
+
+
+total: 17500 Millionen
+
+
+
+********Jahr:           2017 ********
+
+
+total: 19000 Millionen
+
+
+
+********Jahr:           2018 ********
+
+
+total: 22500 Millionen
+
+
+
+
+********Jahr:           2019 ********
+
+
+total: 325000 Millionen
+
+
+
+********Jahr:           2020 ********
+
+
+total: 42000 Millionen
+
+
+
+
+
+
+
+
+### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
+
+Kategorie: Prognose über Umsatz IoT, Weltweit
+
+Autor: Jeff Tranter, Blog ICS
+
+Grafikquelle: Gartner Inc., 2014
