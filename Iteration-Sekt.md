@@ -16,7 +16,7 @@ _(Ende der Iteration)_
 
 Kennzahl | Ziel | Erreicht 
 --- | --- | ---
-Anzahl neuer Infografiken | 24  | 21
+Anzahl neuer Infografiken | 24  | 22
 Anzahl neuer Zeilen in der Tabelle | 50 | 216 
 Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 25 | 216
 
