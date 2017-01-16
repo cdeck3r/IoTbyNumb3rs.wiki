@@ -8,17 +8,17 @@
 # Kennzahlen für die Zielerreichung
 
 * Anzahl neuer Infografiken: 24
-* Anzahl neuer Zeilen in der Tabelle: 12
-* Anzahl neuer Zeilen mit Attribut Umsatz ausgefüllt: 24
+* Anzahl neuer Zeilen in der Tabelle: 50
+* Anzahl neuer Zeilen mit Attribut Umsatz ausgefüllt: 25
 
 # Auswertung und Zielerreichung 
 _(Ende der Iteration)_
 
 Kennzahl | Ziel | Erreicht 
 --- | --- | ---
-Anzahl neuer Infografiken |  | 
-Anzahl neuer Zeilen in der Tabelle |  |  
-Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt |  | 
+Anzahl neuer Infografiken | 24  | 23
+Anzahl neuer Zeilen in der Tabelle | 50 | 216 
+Anzahl neuer Zeilen mit Attribut Gerätearten ausgefüllt | 25 | 216
 
 # Ergebnisse
 
