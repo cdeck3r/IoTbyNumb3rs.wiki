@@ -1,0 +1,29 @@
+# Kurzbeschreibung
+
+Präsentation und Poster erstellen
+
+Teamleiter: Blerta Duraku
+Start:
+Ende: 26.01.2017
+
+# Struktur der Präsentation
+
+* Thema (2 Folien)
+  * IoT
+  * Ziel und Aufgabe
+* Vorgehen (2-3 Folien)
+  * Team, Iterativ, schrittweises Vorgehen, verteiltes Team, kollaborativ Arbeiten
+  * techn. Unterstützung: Slack, Whatsapp, Skype, vollständige Projekt im Wiki, kollaborative Datenerfassung mit Google Spreadsheet
+  * Dokumentierter Prozess der Zusammenarbeit festgelegt, z.B. wie Daten ergänzt werden, neue Attribute
+  * Screenshots, Iterationen aufzählen
+* Ergebnisse (2 Folien)
+  * Wieviele Datensätze, wieviele verschieden Infografiken, wichtigesten Attribute
+  * Team Performance, d.h. Zuwachs der Daten pro Iteration
+* Erkenntnisse (1 Folie pro Bsp.)
+  * Auswertungen über Daten, z.B. 
+    * 2 Kontrastbsp., z.B. Vorhersagen, die besonders ähnlich sind oder besonders unterschied., 
+    * Unterschiedliche Vorhersagen unterschiedlicher Autorengruppen (Wiss., Journalisten, Berater)
+
+# Poster
+
+Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance und Erkenntnisse
