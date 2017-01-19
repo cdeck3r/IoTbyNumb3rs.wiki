@@ -28,3 +28,13 @@ Präsentation und Poster erstellen
 
 Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance und Erkenntnisse
 
+# Teamaufteilung
+
+* ...
+* ...
+* ...
+
+# Zielerreichung und Ergebnisse der Iteration
+
+* Link zum ppt Präsentation im Repo
+* Link zum Poster im Repo
