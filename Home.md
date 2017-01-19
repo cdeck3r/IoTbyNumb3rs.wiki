@@ -86,4 +86,5 @@ Intermediärer Schritt:
 * 2016-11-24, [Iteration 2 Status Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161124_MeetingNotes.pdf)
 * 2016-11-21, [Vorgehensweise Iteration 2](Protokoll)
 * 2016-12-15, [Iteration 2 Review Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20161215_MeetingNotes.pdf)
+* 2017-01-19, [Final Iteration Meeting](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/MeetingNotes/20170119_MeetingNotes.pdf)
 
