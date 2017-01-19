@@ -3,7 +3,7 @@
 Präsentation und Poster erstellen
 
 * Teamleiter: Blerta Duraku
-* Start:
+* Start: 20.01.2017
 * Ende: 26.01.2017
 
 # Struktur der Präsentation
