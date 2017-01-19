@@ -36,5 +36,7 @@ Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance
 
 # Zielerreichung und Ergebnisse der Iteration
 
+Repo: https://github.com/cdeck3r/IoTbyNumb3rs/tree/master/Presentation
+
 * Link zum ppt Präsentation im Repo
 * Link zum Poster im Repo
