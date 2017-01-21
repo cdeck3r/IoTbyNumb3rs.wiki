@@ -7,9 +7,11 @@
 
 Datenquelle: http://xenlife.com.au/internet-things-path-technology-heading/
 
+Erstellungsjahr Artikel: 2011
+
 ###extrahierte Daten (Merkmale + Zahlen)
 
-Erstellungsjahr: 2011
+
 
 **Jahr:            2003**
 
@@ -61,6 +63,8 @@ Kategorie: Prognose über online Geräte pro Person, Weltweit
 
 Ursprungsquelle: Cisco IBSG, April 2011
 
+
+
 ### Datenschema
 
 Merkmale : Weltpopulation, verbundene Geräte, verbundene Geräte pro Kopf, Jahresangaben
@@ -83,9 +87,11 @@ Merkmale : Weltpopulation, verbundene Geräte, verbundene Geräte pro Kopf, Jahr
 
 Datenquelle: https://ams-ix.net/newsitems/87
 
+Erstellungsjahr Artikel: 2013
+
 ###extrahierte Daten (Merkmale + Zahlen)
 
-Erstellungsjahr: 2013
+
 
 **Aufkommende Technologien 2015**
 
@@ -169,9 +175,11 @@ Merkmale : Verschiedene Devices, prozentuale Wachstum, Jahresangaben
 
 Datenquelle: http://www.forbes.com/sites/gilpress/2014/08/22/internet-of-things-by-the-numbers-market-estimates-and-forecasts/#4ee1dd712dc9
 
+Erstellungsjahr Artikel: 2013
+
+
 ###extrahierte Daten (Merkmale + Zahlen)
 
-Erstellungsjahr: 2013
 
 **Jahr:            2014**
 
@@ -276,9 +284,11 @@ Merkmale : verbundene Fahrzeuge, Kontinente, Jahresangaben
 
 Datenquelle: http://www.semiwiki.com/forum/content/5492-iot-implementation-challenges.html
 
+Erstellungsjahr Artikel: 2015
+
 ###extrahierte Daten (Merkmale + Zahlen)
 
-Erstellungsjahr: 2015
+
 
 **Jahr:            1993**
 
@@ -379,9 +389,10 @@ Merkmale : verbundene Geräte, Jahresangaben
 
 Datenquelle: https://iot-analytics.com/top-10-iot-project-application-areas-q3-2016/
 
-###extrahierte Daten (Merkmale + Zahlen)
+Erstellungsjahr Artikel: 2016
 
-Erstellungsjahr: 2016
+
+###extrahierte Daten (Merkmale + Zahlen)
 
 
 
@@ -532,9 +543,12 @@ Merkmale : IoT segmente, Prozentuale Angaben, globale Sektoren
 
 Datenquelle: http://www.semiwiki.com/forum/content/5492-iot-implementation-challenges.html
 
+Erstellungsjahr Artikel: 2014
+
+
 ###extrahierte Daten (Merkmale + Zahlen)
 
-Erstellungsjahr: 2014
+
 
 **Jahr:            1984**
 
