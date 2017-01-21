@@ -49,6 +49,9 @@ Geräte/Person  : 6,58
 
 ### Liste mit Fragen
 
+Was sind das für Geräte ? 
+
+Woher stammen diese Prognosen ?
 
 
 
@@ -58,7 +61,13 @@ Kategorie: Prognose über online Geräte pro Person, Weltweit
 
 Ursprungsquelle: Cisco IBSG, April 2011
 
-### gemeinsames Datenschema
+### Datenschema
+
+Merkmale : Weltpopulation, verbundene Geräte, verbundene Geräte pro Kopf, Jahresangaben
+
+
+
+
 
 
 
@@ -128,7 +137,8 @@ Internet TV:
 ### Liste mit Fragen
 
 Werden große Geräte immer seltener ? 
-Übernimmt das Tablet den laptop und desktop ?
+
+Übernimmt das Tablet den Laptop und Desktop ?
 
 
 
@@ -141,7 +151,11 @@ Kategorie: Prognose über Nutzung vernetzter Geräte
 Ursprungsquelle: AMS-IX
 Jahr:            Mai 2013
 
-### gemeinsames Datenschema
+### Datenschema
+
+
+Merkmale : Verschiedene Devices, prozentuale Wachstum, Jahresangaben
+
 
 
 
@@ -235,7 +249,7 @@ Rest der Welt:    ca.15 Millionen
 
 ### Liste mit Fragen
 
-Wird bis 2030 der größte Teil der Fahrezuge online sein ?
+Wird bis 2030 der größte Teil der Fahrzeuge online sein ?
 
 
 
@@ -246,8 +260,10 @@ Kategorie: Prognose über online Fahrzeuge, Weltweit
 
 Ursprungsquelle: ABI Research
 
-### gemeinsames Datenschema
+### Datenschema
 
+
+Merkmale : verbundene Fahrzeuge, Kontinente, Jahresangaben
 
 
 
@@ -338,6 +354,8 @@ Geräte online  : 50,1   Milliarden
 
 Wie kommen diese Zahlen zustande ?
 
+Weicht die Prognose schon von tatsächlichen Zahlen ab?
+
 
 
 ### Datenkategorisierungen und Meta-Informationen zu den Datenquellen
@@ -346,7 +364,9 @@ Kategorie: Prognose über online Geräte, Weltweit
 
 Ursprungsquelle: National Cable & Telecommunications Association, April 2015
 
-### gemeinsames Datenschema
+###  Datenschema
+
+Merkmale : verbundene Geräte, Jahresangaben
 
 
 
@@ -486,6 +506,9 @@ Apac:             ca.4% Millionen
 
 ### Liste mit Fragen
 
+In welchem Sektor befindet sich das stärkste Wachstum und warum?
+
+Welche Region der Welt fördert IoT am meisten?
 
 
 
@@ -495,7 +518,9 @@ Kategorie: Statistik über prozentuale Verteilung der IoT Segmente, Weltweit
 
 Ursprungsquelle: IoT Analytics, Umfrage 640+
 
-### gemeinsames Datenschema
+### Datenschema
+
+Merkmale : IoT segmente, Prozentuale Angaben, globale Sektoren
 
 
 # Graphik 6
@@ -541,6 +566,7 @@ Erstellungsjahr: 2014
 ### Liste mit Fragen
 
 Welche Datenmengen benötigen online Geräte?
+
 Welche neuen Technologien entstehen daraus ?
 
 
@@ -551,7 +577,9 @@ Kategorie: Prognose über Datenübertragung der Geräte
 
 Ursprungsquelle: Roopali Sood and Atul Garg
 
-### gemeinsames Datenschema
+###  Datenschema
+
+Merkmale : Datenraten, Jahresangaben
 
 
 
