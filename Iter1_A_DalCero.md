@@ -12,6 +12,14 @@ Erstellungsjahr Artikel: 2011
 ###extrahierte Daten (Merkmale + Zahlen)
 
 
+Jahr |Weltbevölkerung in Milliarden|Geräte online in Millionen|Geräte pro Person 
+--- |--- |--- |--- |--- 
+2003|6,3|500|0,08|
+2010|6,3|500|0,08|
+2003|6,3|500|0,08|
+2003|6,3|500|0,08|
+2003|6,3|500|0,08|
+
 
 **Jahr:            2003**
 
