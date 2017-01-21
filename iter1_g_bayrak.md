@@ -104,7 +104,7 @@ ___________________________________________________________________
 * 10.Werden neue Geräte hinzukommen? 
 
 ***
-# Infografik 
+# Infografiken 
 
 
 * (6)„Was alles vernetzt wird“
