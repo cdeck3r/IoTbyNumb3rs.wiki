@@ -108,22 +108,4 @@ Wie hoch ist der IoT Umsatz im Jahr 2018?
 
 ***
 
-####4.Datenquelle
 
-4.1 _Infografik_ 
-
-
-
-* _Titel:_ 
-
-* _Link:_ 
-
-* _Quelle:_
-
-Umsatz|Jahr |Autor |Terminierung|Sonstiges 
---- |--- |--- |--- |--- 
-||||
-
-
-
-### Erste Fragen
