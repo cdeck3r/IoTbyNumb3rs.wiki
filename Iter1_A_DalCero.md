@@ -81,6 +81,7 @@ Thermostate |59%
 **Benutzung der online Geräteart**
 
 Gerät|Jahr |Prozent 
+--- |--- |---
 Smartphone|2011|20%
 Smartphone|2015|43%
 Tablet||2011|8%
