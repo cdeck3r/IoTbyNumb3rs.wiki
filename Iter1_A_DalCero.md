@@ -21,41 +21,6 @@ Jahr |Weltbevölkerung in Milliarden|Geräte online in Milliarden|Geräte pro Pe
 
 
 
-**Jahr:            2003**
-
-Weltbevölkerung: 6,3 Millarden
-
-Geräte online  : 500 Millionen
-
-Geräte/Person  : 0,08
-
-**Jahr:            2010**
-
-Weltbevölkerung: 6,8  Millarden
-
-Geräte online  : 12,5 Milliarden
-
-Geräte/Person  : 1,84
-
-
-**Jahr:            2015**
-
-Weltbevölkerung: 7,2  Millarden
-
-Geräte online  : 25   Milliarden
-
-Geräte/Person  : 3,47
-
-
-**Jahr:            2020**
-
-Weltbevölkerung: 7,6  Millarden
-
-Geräte online  : 50   Milliarden
-
-Geräte/Person  : 6,58
-
-
 
 ### Liste mit Fragen
 
@@ -110,50 +75,28 @@ Lichter/Glühbirnen|56%
 Thermostate |59%
 
 
-Lichten/Glühbirnen online: 56%
-Thermostate online       : 59%
 
 
 
 **Benutzung der online Geräteart**
 
+Gerät|Jahr |Prozent 
+Smartphone|2011|20%
+Smartphone|2015|43%
+Tablet||2011|8%
+Tablet||2015|43%
+Mediaplayer|2011|18%
+Mediaplayer|2015|49%
+Laptop|2013|40%
+Laptop|2015|30%
+Desktop|2013|37%
+Desktop|2015|25%
+TV|2011|18%
+TV|2015|44%
 
 
-smartphone:   
 
-              2011 = 20%
 
-              2015 = 43%
-
-tablet:       
-
-              2011 = 8%
-
-              2015 = 44%
-
-mediaplayer:  
-
-              2011 = 18%
-
-              2015 = 49%
-
-laptop:       
-
-              2013 = 40%
-
-              2015 = 30%
-
-desktop:     
-
-              2013 = 37% 
-
-              2015 = 25%
-
-Internet TV:  
-
-              2011 = 18% 
-
-              2015 = 44%
 
 
 
