@@ -84,8 +84,8 @@ Gerät|Jahr |Prozent
 --- |--- |---
 Smartphone|2011|20%
 Smartphone|2015|43%
-Tablet||2011|8%
-Tablet||2015|43%
+Tablet|2011|8%
+Tablet|2015|43%
 Mediaplayer|2011|18%
 Mediaplayer|2015|49%
 Laptop|2013|40%
@@ -142,75 +142,30 @@ Erstellungsjahr Artikel: 2013
 ###extrahierte Daten (Merkmale + Zahlen)
 
 
-**Jahr:            2014**
-
-Fahrzeuge:        ca.3 Millionen
-
-
-Nordamerika:      ca.1,5 Millionen
-
-Rest der Welt:    ca.1,5 Millionen
-
-
-**Jahr:            2018**
-
-
-Fahrzeuge:        ca.30 Millionen
-
-
-Nordamerika:      ca.10 Millionen
-
-Europa:           ca.5 Millionen
-
-Asien:            ca.4,5 Millnionen
-
-Rest der Welt:    ca.0,5 Millionen
-
-
-
-**Jahr:            2022**
-
-Fahrzeuge:        ca.110 Millionen
-
-
-Nordamerika:      ca.45 Millionen
-
-Europa:           ca.35 Millionen
-
-Asien:            ca.25 Millnionen
-
-Rest der Welt:    ca.5 Millionen
-
-
-**Jahr:            2026**
-
-
-Fahrzeuge:        ca.220 Millionen
-
-
-Nordamerika:      ca.80 Millionen
-
-Europa:           ca.65 Millionen
-
-Asien:            ca.65 Millnionen
-
-Rest der Welt:    ca.10 Millionen
-
-
-
-**Jahr:            2030**
-
-
-Fahrzeuge:        ca.400 Millionen
-
-
-Nordamerika:      ca.155 Millionen
-
-Europa:           ca.120 Millionen
-
-Asien:            ca.120 Millnionen
-
-Rest der Welt:    ca.15 Millionen
+Region| Jahr | Fahrzeuge Insgesammt | Fahrzeuge in Millionen pro Region
+---|---|---|---
+Nordamerika |2014 |3 | 1,5
+Rest der Welt |2014 |3 | 1,5
+-|-|-|-
+Nordamerika |2018 |30 | 10
+Europa|2018 |30 | 5
+Asien|2018 |30 | 4,5
+Rest der Welt |2018 |30 | 0,5
+-|-|-|-
+Nordamerika |2022 |110 | 45
+Europa|2022 |110 | 35
+Asien|2022 |110 | 25
+Rest der Welt |2022 |110 | 5
+-|-|-|-
+Nordamerika |2026 |220 | 80
+Europa|2026 |220 | 65
+Asien|2026 |220 | 65
+Rest der Welt |2026 |220 | 10
+-|-|-|-
+Nordamerika |2030 |400 | 155
+Europa|2030 |400 | 120
+Asien|2030 |400 | 120
+Rest der Welt |2030 |400 | 15
 
 
 
