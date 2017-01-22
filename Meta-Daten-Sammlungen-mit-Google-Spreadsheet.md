@@ -13,11 +13,11 @@ Ohne ein Google Konto, erhält man nur Lese Rechte.
 
 Jeder stellt sich eine eigene Tabellen Seite, mit dem Namen "MetaDatenSammlung_Anfangsbuchstaben vom Vorname_ Nachname".
 
-![Tabelle Anlegen ](https://s22.postimg.org/adjjtqehd/iot1.png)
+![Tabelle Anlegen ](https://s24.postimg.org/6slqtl1yt/image.png)
 
 Das Aussehen bzw. die Gestaltung der Tabellen sollte einheitlich gestaltet sein. 
 
-![Tabelle Anlegen ](https://s15.postimg.org/mnevs7wcb/Gest.png)
+![Tabelle Anlegen ](https://s28.postimg.org/vmj0dxffh/image.png)
 
 
 
@@ -26,11 +26,16 @@ Das Aussehen bzw. die Gestaltung der Tabellen sollte einheitlich gestaltet sein.
 
 * In der Spalte URL, klickt auf den Button "Link einfügen" 
 
-![Link einfügen](https://s18.postimg.org/j9saznj61/Link_1.png)
+![Link einfügen](https://s29.postimg.org/xzs7qgc53/i33.png)
+
+***
+
 
 Im Textfeld wird die Überschrift der Seite eingetragen. 
 
 Im Linkfeld wird der entsprechende Link eingetragen.
+
+
 
 
 ![Link einfügen2](https://s16.postimg.org/5p3t8ilbp/Link2.png)
@@ -38,21 +43,31 @@ Im Linkfeld wird der entsprechende Link eingetragen.
 Eine andere Alternative wäre mit der Google Spreadsheet Formel.
 
 
-    =HYPERLINK("http://infographicsme.com/IoT.php";"Ranking basierend auf Webanalyse")
+    =HYPERLINK("http://infographicsme.com/IoT.php";"http://infographicsme.com/IoT.php")
 
 
+***
 
 * Erlöse, Umsätze und Geräte Angaben in Milliarden.
 
+* "Investition" -> prozentualer Wertanstieg  von der Spalte "Geräte".
+
 * Jahre ist gleich zu setzen mit Ereignis Jahr.
 
-* Mit "Merkmal 1" ist gemeint: Merkmale vom Autor wie zum Beispiel Schriftsteller, Blogger, Informationsdienstleister/Blog    usw.
+* Mit "Autor" ist gemeint: Merkmale vom Autor wie zum Beispiel Schriftsteller, Blogger, Informationsdienstleister/Blog    usw.
 
-* Mit "Merkmal 2" ist gemeint: Merkmale von Quelle vom Autor wie zum Beispiel Schriftsteller, Blogger, Informationsdienstleister/Blog usw.
+* "Quelle" --> Quelle vom Autor.
 
-* Mit "Zeit der Erstellung" ist gemeint: Erstellungsdatum von den Infographiken.
+
+* Mit "Terminierung" ist gemeint: Erstellungsdatum von den Infographiken.
+
+* "Urquelle"  = Ursprungsquelle 
+
+* Mit "Urheber" ist gemeint: Merkmale von Quelle vom Autor wie zum Beispiel Schriftsteller, Blogger, Informationsdienstleister/Blog usw.
+
 
 * Wenn keine Informationen vorhanden sein sollten in den jeweiligen Spalten, dann wir das Feld leer gelassen. 
+
 
 
 ***
