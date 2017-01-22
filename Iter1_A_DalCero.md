@@ -84,14 +84,19 @@ Gerät|Jahr |Prozent
 --- |--- |---
 Smartphone|2011|20%
 Smartphone|2015|43%
+-|-|-|-
 Tablet|2011|8%
 Tablet|2015|43%
+-|-|-|-
 Mediaplayer|2011|18%
 Mediaplayer|2015|49%
+-|-|-|-
 Laptop|2013|40%
 Laptop|2015|30%
+-|-|-|-
 Desktop|2013|37%
 Desktop|2015|25%
+-|-|-|-
 TV|2011|18%
 TV|2015|44%
 
