@@ -101,7 +101,14 @@ Erstellungsjahr Artikel: 2013
 
 
 
+
 **Aufkommende Technologien 2015**
+
+Geräte|Prozent
+--- |--- 
+Lichter/Glühbirnen|56%
+Thermostate |59%
+
 
 Lichten/Glühbirnen online: 56%
 Thermostate online       : 59%
@@ -109,6 +116,8 @@ Thermostate online       : 59%
 
 
 **Benutzung der online Geräteart**
+
+
 
 smartphone:   
 
