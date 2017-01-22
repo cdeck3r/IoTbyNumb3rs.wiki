@@ -24,15 +24,25 @@ Präsentation und Poster erstellen
     * 2 Kontrastbsp., z.B. Vorhersagen, die besonders ähnlich sind oder besonders unterschied., 
     * Unterschiedliche Vorhersagen unterschiedlicher Autorengruppen (Wiss., Journalisten, Berater)
 
+# Gestaltung der Präsentation
+
+* Ein Diagramm/Grafik pro Folie (max.2 um einen Vergleich aufzustellen)
+* max. 20 Folien
+* Farbschema wählen, nicht zu viele Farben, da es schnell unruhig wirkt (z.B. kein Rot, signalisiert Warnung)
+* weniger Text dafür mehr Grafiken
+* einheitliche Schriftart und -größe.
+* keine ganzen Sätze, nur Stichpunkte
+
 # Poster
 
 Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance und Erkenntnisse
 
 # Teamaufteilung
 
-* ...
-* ...
-* ...
+* Erstellung des Posters
+* Erstellung der Präsentation
+* Erstellen der Statistiken ink. Grafiken
+* Präsentieren des Projekts am 26.01.17
 
 # Zielerreichung und Ergebnisse der Iteration
 
