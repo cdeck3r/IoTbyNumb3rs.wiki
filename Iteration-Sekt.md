@@ -1,5 +1,6 @@
 # Kurzbeschreibung 
 
+Mehr Daten für bestehende Attribute insbesondere mit Fokus auf Umsatz
 
 * Teamleitung: Joel Pereira
 * Start: 09.01.2017
