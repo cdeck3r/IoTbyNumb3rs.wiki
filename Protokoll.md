@@ -23,7 +23,7 @@ Inhalt des Meetings:
 2. Vorgehen & Ergebnisse durch Bekim
 3. Erkenntnisse durch Blerta ggf. Unterstützung durch Bekim 
 
-* Übung des Vortrags am 25.01.2017; Ort: Hochschule; Raum: offen   
+* Übung des Vortrags am 25.01.2017 9:00 Uhr; Ort: Hochschule; Raum: offen    
  
 **Vorbereitung des Posters** 
 
