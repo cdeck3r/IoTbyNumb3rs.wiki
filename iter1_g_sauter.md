@@ -47,6 +47,10 @@ http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf
 
 ![](http://docplayer.net/docs-images/17/128732/images/3-0.png)
 
+9.)     Vernetzte Welt
+
+http://www.cebit.de/de/news/thema/internet-of-things.xhtml
+
 
 # Extrahierte Daten  
 
@@ -84,6 +88,8 @@ Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3
 
 8.  Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. 
     Und fürbass Jahr 2020 50 Milliarden Geräte.  
+
+9.  Laut Gartner werden bis zum Jahr 2020 ca. 20 Milliarden Geräte über das Internet verbunden sein. 
 
 
 # Datenschema 
@@ -153,7 +159,7 @@ Zu 8.) The Internet of Things
 
 	Autor: Dave Evans
 
-	Erstelldatum: April 2011
+	Erstelldatum: April 2011  
 	
 1.		Quelle: Source: Wikipedia, 2011. 
 2.	Source: Cisco IBSG, 2011. 
@@ -174,6 +180,105 @@ Zu 8.) The Internet of Things
 17.	Source: United Nations, 2010. 
 18.	Source: “Smart Dust Sensor Network with Piezoelectric Energy Harvesting,” Yee Win Shwe and Yung C. Liang, ICITA, 2009, http://www.icita.org/papers/34-sg-Liang- 217.pdf 
 19.	Source: “First Practical Nanogenerator Produces Electricity with Pinch of the Fingers,” PhysOrg.com, March 29, 2011, http://www.physorg.com/news/2011-03- nanogenerator-electricity-fingers.html 
+  
+Zu 9.) Vernetzte Welt
+
+       Autor:
+
+       Erstelldatum: Jahr 2016
+
+       Quelle: Gartner.com
+
+Zu 10.) 
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 11.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 12.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 13.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 14.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 15.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 16.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 17.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 18.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 19.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 20.)
+
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+
+
 
 
 ## Merkmale für gemeinsame Datenbasis
