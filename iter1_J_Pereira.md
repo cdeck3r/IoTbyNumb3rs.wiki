@@ -214,39 +214,45 @@ ___________________________________________________________________
 ###MetaDaten zu 1. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://www.computerwoche.de/a/fakten-zahlen-diagramme-powerpoint-folien-zum-thema-internet-der-dinge,3218234
 
-Autor:
+Autor: Thomas Fischer
 
-Quelle: 
+Beruf: Fachjournalist
 
-Datum der Erstellung: 
+Quelle: Gartner, Cisco IBSG
+
+Datum der Erstellung: 29.10.2015
 
 ___________________________________________________________________
  
 ###MetaDaten zu 2. 
 ___________________________________________________________________
  
-Internetseite: http://www.heizungsfinder.de/blog/welche-zukunft-hat-das-smart-home/
+Internetseite: https://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/
 
-Autor: Andreas 
+Autor: Mathias Brandt
 
-Quelle: n.N.
+Beruf: Data Journalist
 
-Datum der Erstellung: 27.07.2015
+Quelle: Gartner
+
+Datum der Erstellung: 12.11.2014
 ___________________________________________________________________
 
 
 ###MetaDaten zu 3. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://winfwiki.wi-fom.de/index.php/Einfluss_des_Internet_der_Dinge_auf_die_Automobilbranche#Literatur-_und_Quellenverzeichnis
 
-Autor:
+Autor: Artur Pschenitschnyj, Laurent Barthels, Martin Ram
 
-Quelle: 
+Beruf: Studenten
 
-Datum der Erstellung: 
+Quelle: Mathias Brandt
+
+Datum der Erstellung: 26.01.2016
 
 ___________________________________________________________________
 
