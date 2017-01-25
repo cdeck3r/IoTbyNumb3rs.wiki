@@ -108,12 +108,9 @@ Government: 570
 Other: 1790
 ___________________________________________________________________
 
-
 # MetaDaten
 
-*** MetaDaten
-
-**MetaDaten zu 1. **
+*MetaDaten zu 1. *
 ________________________________________________________________
 Autor: Manage It
 
@@ -124,7 +121,7 @@ Quelle vom Autor: Deloitte
 Zeit der Erstellung (Upload): 19.03.2016
 ___________________________________________________________________
 
-**MetaDaten zu 2. **
+*MetaDaten zu 2. *
 ________________________________________________________________
 Autor: Bloomberg Intelligence
 
@@ -135,7 +132,7 @@ Quelle vom Autor: IDC
 Zeit der Erstellung (Upload): 24.10.2014
 ___________________________________________________________________
 
-**MetaDaten zu 3. **
+*MetaDaten zu 3. *
 ________________________________________________________________
 Autor: Louis Columbus
 
@@ -145,5 +142,3 @@ Quelle vom Autor: Cisco
 
 Zeit der Erstellung (Upload): 27.10.2015
 ___________________________________________________________________
-
-***
