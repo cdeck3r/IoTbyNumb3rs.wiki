@@ -323,7 +323,17 @@ Zu 17.) Internet of Things: The Third Wave
 
         Erstelldatum: 26.01.2015
 
-        Quelle:
+        Quelle: http://guardianlv.com/2014/01/internet-of-things-advantages-may-far-outweigh-its-    drawbacks/#s2wdB7S5Bj6L5Vij.99
+
+http://www.goldmansachs.com/our-thinking/outlook/internet-of-things/iot-report.pdf
+
+http://www.claropartners.com/the-internet-of-things-is-not-a-trend/
+
+https://allseenalliance.org/
+
+https://www.linkedin.com/pulse/article/20140319132744-246665791-the-internet-of-everything-ioe?trk=mp-reader-card
+
+
 
 Zu 18.) How blockchain can change the future of IoT
  
