@@ -9,12 +9,12 @@ http://www.computerwoche.de/a/fakten-zahlen-diagramme-powerpoint-folien-zum-them
 ![](http://image.slidesharecdn.com/internetderdingeinzahlenundfakten-151028195529-lva1-app6891/95/internet-der-dinge-in-zahlen-und-fakten-4-1024.jpg?cb=1446062218)
 
 
-###2. Anzahl der verbundenen Geräte
+###2. Anzahl der weltweit mit dem Internet verbundenen Geräte in Mrd
 https://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/
 
 ![](http://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg)
 
-###3. Anzahl der Geräte ohne PC, Tablets und Smartphone
+###3. Geschätzte Anzahl der weltweiten Geräte in Mrd
 http://winfwiki.wi-fom.de/index.php/Einfluss_des_Internet_der_Dinge_auf_die_Automobilbranche#Literatur-_und_Quellenverzeichnis
 
 ![](http://winfwiki.wi-fom.de/images/thumb/1/13/Statistik_Vernetzung.png/440px-Statistik_Vernetzung.png)
@@ -24,22 +24,21 @@ http://de.slideshare.net/Swiss_eGovernment_Forum/segf-2015-45369362
 
 ![](http://image.slidesharecdn.com/soloibmschweiznorbertender-150303070639-conversion-gate01/95/segf-2015-das-internet-der-dinge-von-bedeutung-fr-eine-moderne-verwaltung-4-638.jpg?cb=1425366429)
 
-###5. 
+###5. IoT Wachstum bis 2020
 http://www.elektronikpraxis.vogel.de/iot/articles/507357/
 
 ![](http://images.vogel.de/vogelonline/bdb/932500/932593/sourceimage.jpg)
 
-###6. IoT Prognose 2020
+###6. IoT Statistiken 
 http://www.informationisbeautiful.net/visualizations/the-internet-of-things-a-primer/
 
-![]()
 
-###7. Entwicklung IoT
+###7. Wachstum IoT: Anzahl verbundener Geräte
 https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
 
 ![](https://www.enterpriseirregulars.com/wp-content/uploads/2016/01/growth-iot.jpg)
 
-###8. Anzahl der Geräte
+###8. Connected Life 2020
 https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
 
 ![](https://gigaom.com/wp-content/uploads/sites/1/2011/10/updated-gsma-infographic-final.jpg)
@@ -48,7 +47,41 @@ https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-ma
 
 ###Merkmale zu 1.
 
-Vernetzte Geräte 2020: 50 Milliarden Vernetzte Geräte pro Person: 6,58 Automotive: 3,511 Milliarden Consumer: 13,173 Milliarden Geschäftlich: 8,323 Milliarden Sonstige: 25,007 Milliarden
+Vernetzte Geräte:
+
+2003: Anzahl: 0,5 Mrd
+      Geräte pro Person: 0,08
+      
+2010: Anzahl:12,5 Mrd
+      Geräte pro Person: 1,84
+
+2015: Anzahl: 25 Mrd
+      Geräte pro Person: 3,47
+
+2020: Anzahl: 50 Mrd  
+      Geräte pro Person: 6,58
+
+Installierte Geräte nach Kategorie:
+
+2013: Automotive: 0,096 Mrd
+      Consumer: 1,842 Mrd
+      Geschäftlich:  1,094 Mrd
+      Sonstige: 3,032 Mrd
+
+2014: Automotive: 3,511 Mrd
+      Consumer: 2,245 Mrd
+      Geschäftlich: 1,316 Mrd
+      Sonstige: 3,750 Mrd
+
+2015: Automotive: 4,881 Mrd
+      Consumer: 2,875 Mrd
+      Geschäftlich: 1,633 Mrd
+      Sonstige: 25,007 Mrd
+
+2020: Automotive: 3,511 Mrd
+      Consumer: 13,173 Mrd
+      Geschäftlich: 8,323 Mrd
+      Sonstige: 25,007 Mrd
 ___________________________________________________________________
 
 ###Merkmale zu 2. 
@@ -218,7 +251,6 @@ Wie hoch ist die Anzahl der vernetzten Geräte über 2020 hinaus?
 Steht der Einsatz von IoT im Zusammenhang mit der Verbreitung des Internets oder Anzahl der vernetzten Personen?
 
 Weshalb investierten Unternehmen ab 2009 verstärkt in IoT?
-
 
 
 
