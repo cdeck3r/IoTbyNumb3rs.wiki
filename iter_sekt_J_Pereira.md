@@ -25,7 +25,9 @@
 # Merkmale
 
 _____
-**Merkmale zu 1.
+###Merkmale zu 1.  
+  <br />
+**IoT Umsatzverteilung 2020:**  
 
 Verarbeitendes Gewerbe: 10,09 Mrd €
 
@@ -48,9 +50,11 @@ Bildung: 0,5 Mrd €
 Versicherung: 0,27 Mrd €
 
 ___________________________________________________________________
-
-**Merkmale zu 2. 
-
+  
+###Merkmale zu 2.  
+  <br />
+**Umsatz mit IoT:**  
+  
 2013: 1,93 Mrd
 
 2014: 2,30 Mrd
@@ -68,11 +72,11 @@ ___________________________________________________________________
 2020: 7,07 Mrd
 
 ___________________________________________________________________
-
-**Merkmale zu 3.
-
-*2014 in Mrd:
-
+  
+###Merkmale zu 3.  
+  <br />
+**Umsatz 2014 in Mrd:**  
+  
 Banking: 92
 
 Manufacturing: 472
@@ -87,10 +91,10 @@ Utilities: 100
 
 Government: 301
 
-Other: 877
-
-*2018 in Mrd:
-
+Other: 877  
+  <br />
+**Umsatz 2018 in Mrd:**  
+  
 Banking: 154
 
 Manufacturing: 913
@@ -110,35 +114,38 @@ ___________________________________________________________________
 
 # MetaDaten
 
-*MetaDaten zu 1. *
+###MetaDaten zu 1.
 ________________________________________________________________
+
+Internetseite: http://ap-verlag.de/wachstumstreiber-internet-of-things-iot-perspektiven-fuer-telekommunikationsanbieter/19871/
+
 Autor: Manage It
 
-Internetseite vom Autor: http://ap-verlag.de/wachstumstreiber-internet-of-things-iot-perspektiven-fuer-telekommunikationsanbieter/19871/
+Quelle: Deloitte
 
-Quelle vom Autor: Deloitte
-
-Zeit der Erstellung (Upload): 19.03.2016
+Datum der Erstellung: 19.03.2016
 ___________________________________________________________________
 
-*MetaDaten zu 2. *
-________________________________________________________________
+###MetaDaten zu 2.
+___________________________________________________________________
+
+Internetseite: https://www.bloomberg.com/professional/blog/internet-things-4-6-trillion-market/
+
 Autor: Bloomberg Intelligence
 
-Internetseite vom Autor: https://www.bloomberg.com/professional/blog/internet-things-4-6-trillion-market/
+Quelle: IDC
 
-Quelle vom Autor: IDC
-
-Zeit der Erstellung (Upload): 24.10.2014
+Datum der Erstellung: 24.10.2014
 ___________________________________________________________________
 
-*MetaDaten zu 3. *
+###MetaDaten zu 3.
 ________________________________________________________________
+
+Internetseite: http://www.forbes.com/sites/louiscolumbus/2015/12/27/roundup-of-internet-of-things-forecasts-and-market-estimates-2015/#7397139b48a0
+
 Autor: Louis Columbus
 
-Internetseite vom Autor: http://www.forbes.com/sites/louiscolumbus/2015/12/27/roundup-of-internet-of-things-forecasts-and-market-estimates-2015/#7397139b48a0
+Quelle: Cisco
 
-Quelle vom Autor: Cisco
-
-Zeit der Erstellung (Upload): 27.10.2015
+Datum der Erstellung: 27.10.2015
 ___________________________________________________________________
