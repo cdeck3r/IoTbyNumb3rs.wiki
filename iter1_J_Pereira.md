@@ -46,42 +46,51 @@ https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-ma
 # Merkmale
 
 ###Merkmale zu 1.
+<br />
+**Vernetzte Geräte:** <br />
 
-Vernetzte Geräte:
-
-2003: Anzahl: 0,5 Mrd
-      Geräte pro Person: 0,08
+2003:  
+Anzahl: 0,5 Mrd  
+Geräte pro Person: 0,08  
       
-2010: Anzahl:12,5 Mrd
-      Geräte pro Person: 1,84
+2010:  
+Anzahl: 12,5 Mrd  
+Geräte pro Person: 1,84  
 
-2015: Anzahl: 25 Mrd
-      Geräte pro Person: 3,47
+2015:  
+Anzahl: 25 Mrd  
+Geräte pro Person: 3,47  
 
-2020: Anzahl: 50 Mrd  
-      Geräte pro Person: 6,58
-
-Installierte Geräte nach Kategorie:
-
-2013: Automotive: 0,096 Mrd
-      Consumer: 1,842 Mrd
-      Geschäftlich:  1,094 Mrd
-      Sonstige: 3,032 Mrd
-
-2014: Automotive: 3,511 Mrd
-      Consumer: 2,245 Mrd
-      Geschäftlich: 1,316 Mrd
-      Sonstige: 3,750 Mrd
-
-2015: Automotive: 4,881 Mrd
-      Consumer: 2,875 Mrd
-      Geschäftlich: 1,633 Mrd
-      Sonstige: 25,007 Mrd
-
-2020: Automotive: 3,511 Mrd
-      Consumer: 13,173 Mrd
-      Geschäftlich: 8,323 Mrd
-      Sonstige: 25,007 Mrd
+2020:  
+Anzahl: 50 Mrd  
+Geräte pro Person: 6,58  
+  
+<br />
+**Installierte Geräte nach Kategorie:**  
+  
+2013:  
+Automotive: 0,096 Mrd  
+Consumer: 1,842 Mrd  
+Geschäftlich:  1,094 Mrd  
+Sonstige: 3,032 Mrd  
+  
+2014:  
+Automotive: 3,511 Mrd  
+Consumer: 2,245 Mrd  
+Geschäftlich: 1,316 Mrd  
+Sonstige: 3,750 Mrd  
+  
+2015:  
+Automotive: 4,881 Mrd  
+Consumer: 2,875 Mrd  
+Geschäftlich: 1,633 Mrd  
+Sonstige: 25,007 Mrd  
+  
+2020:  
+Automotive: 3,511 Mrd  
+Consumer: 13,173 Mrd  
+Geschäftlich: 8,323 Mrd  
+Sonstige: 25,007 Mrd  
 ___________________________________________________________________
 
 ###Merkmale zu 2. 
@@ -251,6 +260,5 @@ Wie hoch ist die Anzahl der vernetzten Geräte über 2020 hinaus?
 Steht der Einsatz von IoT im Zusammenhang mit der Verbreitung des Internets oder Anzahl der vernetzten Personen?
 
 Weshalb investierten Unternehmen ab 2009 verstärkt in IoT?
-
 
 
