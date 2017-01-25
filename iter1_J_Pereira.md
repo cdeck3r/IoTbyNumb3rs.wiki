@@ -260,13 +260,15 @@ ___________________________________________________________________
 ###MetaDaten zu 4. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://de.slideshare.net/Swiss_eGovernment_Forum/segf-2015-45369362
 
-Autor:
+Autor: Norbert Ender
 
-Quelle: 
+Beruf: Smarter Cities Leader
 
-Datum der Erstellung: 
+Quelle: Cisco IBSG
+
+Datum der Erstellung: 03.03.2015
 
 ___________________________________________________________________
 
@@ -274,13 +276,15 @@ ___________________________________________________________________
 ###MetaDaten zu 5. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://www.elektronikpraxis.vogel.de/iot/articles/507357/
 
-Autor:
+Autor: Sebastian Gerstl
 
-Quelle: 
+Beruf: Redakteur
 
-Datum der Erstellung: 
+Quelle: Mario Morales (Program Vice President of IDC)
+
+Datum der Erstellung: 09.10.2015
 
 ___________________________________________________________________
 
