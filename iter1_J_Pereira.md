@@ -292,13 +292,13 @@ ___________________________________________________________________
 ###MetaDaten zu 6. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://www.informationisbeautiful.net/visualizations/the-internet-of-things-a-primer/
 
-Autor:
+Autor: n.N.
 
-Quelle: 
+Quelle: Cisco, Forbes, Gartner, SAP
 
-Datum der Erstellung: 
+Datum der Erstellung: 03.01.2016
 
 ___________________________________________________________________
 
@@ -306,13 +306,15 @@ ___________________________________________________________________
 ###MetaDaten zu 7. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
 
-Autor:
+Autor: Louis Columbus
 
-Quelle: 
+Beruf: Vice President Marketing at iBASEt
 
-Datum der Erstellung: 
+Quelle: Cisco
+
+Datum der Erstellung: 03.01.2016
 
 ___________________________________________________________________
 
@@ -320,13 +322,13 @@ ___________________________________________________________________
 ###MetaDaten zu 8. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: https://gigaom.com/2011/10/13/internet-of-things-will-have-24-billion-devices-by-2020/
 
-Autor:
+Autor: Om Malik
 
-Quelle: 
+Quelle: GSMA
 
-Datum der Erstellung: 
+Datum der Erstellung: 13.10.2011
 
 ___________________________________________________________________
 
