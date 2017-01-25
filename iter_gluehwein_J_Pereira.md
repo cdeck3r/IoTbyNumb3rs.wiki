@@ -10,9 +10,9 @@ http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_c
 
 
 ###2. Global Internet of Things Revenue Mrd 
-http://www.netzwerke.com/wp-content/uploads/bild-1-prognose.png
+http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ein-Vergleich-möglicher-Szenarien-Grafik-4.png
 
-![](http://www.netzwerke.com/wp-content/uploads/bild-1-prognose.png)
+![](http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ein-Vergleich-möglicher-Szenarien-Grafik-4.png)
 
 
 # Merkmale
@@ -63,25 +63,24 @@ ___________________________________________________________________
 ###MetaDaten zu 1. 
 ___________________________________________________________________
 
-Internetseite: 
+Internetseite: http://emberify.com/blog/connected-cars-exploring-the-automotive-aspect-of-iots/
 
-Autor:
+Autor: NIVEDIT MAJUMDAR
 
-Quelle:
+Quelle: Statista
 
-Datum der Erstellung: 
+Datum der Erstellung: 23.03.2015
 
 ___________________________________________________________________
  
 ###MetaDaten zu 2. 
 ___________________________________________________________________
  
-Internetseite: 
+Internetseite: http://www.heizungsfinder.de/blog/welche-zukunft-hat-das-smart-home/
 
-Autor:
+Autor: Andreas 
 
-Quelle:
+Quelle: n.N.
 
-Datum der Erstellung: 
+Datum der Erstellung: 27.07.2015
 ___________________________________________________________________
-
