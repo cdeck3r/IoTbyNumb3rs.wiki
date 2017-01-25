@@ -1,6 +1,7 @@
 # Vergleich der Werte von gleichem Ursprung
 
-*  Die zwei häufigst genannten Quellen/Urquellen sind Cisco und Gartner
+*  Die zwei häufigst genannten Quellen/Urquellen sind Cisco und Gartner.
+*  Die Zahlen sagen die Häufigkeit des Auftretens gleicher Werte aus, die aus der selben Urquelle stammen.
 
 ![Tabelle](https://cloud.githubusercontent.com/assets/22872866/22299925/24a5a7b0-e326-11e6-8033-d231cd868097.PNG)
 
