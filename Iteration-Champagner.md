@@ -1,6 +1,7 @@
 # Kurzbeschreibung
 
-Präsentation und Poster erstellen
+* Präsentation und Poster erstellen
+* Auswertung der Daten mit Hilfe der gestellten Fragen
 
 * Teamleiter: Blerta Duraku
 * Start: 20.01.2017
