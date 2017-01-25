@@ -51,6 +51,50 @@ http://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoT_IBSG_0411FINAL.pdf
 
 http://www.cebit.de/de/news/thema/internet-of-things.xhtml
 
+10.)    Prognosen für das Internet of Things
+
+https://entwickler.de/online/iot/7-prognosen-internet-of-things-209631.html
+
+11.)    Internet of Things (IoT)
+
+http://www.computerwoche.de/a/wie-iot-cyberangriffen-tuer-und-tor-oeffnen-kann,3215297
+
+12.)    Internet der Dinge; Fakten und Prognosen
+
+http://www.siemens.com/innovation/de/home/pictures-of-the-future/digitalisierung-und-software/internet-of-things-fakten-und-prognosen.html
+
+13.)    Ist das Internet der Dinge der Hort des Bösen?
+
+http://www.tecchannel.de/a/wie-das-iot-cyber-angriffen-tuer-und-tor-oeffnen-kann,3280275
+
+14.)    8 ways the Internet of things will change the way we live and work
+
+http://www.theglobeandmail.com/report-on-business/rob-magazine/the-future-is-smart/article24586994/
+
+15.)    IoT trends that will change the way businesses, governments and consumers interact with the world
+
+http://www.businessinsider.de/top-internet-of-things-trends-2016-1?r=US&IR=T
+
+16.)    Internet of Things 2020
+
+https://www.atkearney.com/documents/4634214/6398631/A.T.+Kearney_Internet+of+Things+2020+Presentation_Online.pdf/af7e6a55-cde2-4490-8066-a95664efd35a
+
+17.)    Internet of Things: The Third Wave
+
+https://www.bbvaopenmind.com/en/internet-of-things-iot-the-third-wave/
+
+18.)    How blockchain can change the future of IoT
+
+http://venturebeat.com/2016/11/20/how-blockchain-can-change-the-future-of-iot/
+
+19.)    Device democracy- Saving the future of the Internet of Things
+
+http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?htmlfid=GBE03620USEN
+
+20.)    10 Predictions for the Future of the Internet of Things
+
+http://blogs.cisco.com/cle/10-predictions-for-the-future-of-the-internet-of-things
+
 
 # Extrahierte Daten  
 
