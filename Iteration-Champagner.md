@@ -49,5 +49,7 @@ Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance
 
 Repo: https://github.com/cdeck3r/IoTbyNumb3rs/tree/master/Presentation
 
+* [Jahresüberblick](iter_Champagner_Jahresüberblick)
+* [Ver
 * Link zum ppt Präsentation im Repo
 * Link zum Poster im Repo
