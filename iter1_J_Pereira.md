@@ -187,8 +187,26 @@ ___________________________________________________________________
 
 ###Merkmale zu 8. 
 
+**Verbundene Geräte:**  
+  
+2011: 9 Mrd
+2020: 24 Mrd  
+  
+**Verbunde Mobiltelefone:**  
+  
+2011: 6 Mrd  
+2020: 12 Mrd  
+  
+**Umsatzchancen:**
+    
+2020:  
 
-
+Gesamt: 1200 Mrd Dollar  
+Europa: 305 Mrd Dollar  
+Asien: 447 Mrd Dollar  
+Nordamerika: 241 Mrd Dollar  
+Lateinamerika:92 Mrd Dollar
+Mittel-/Ostafrika: 87 Mrd Dollar
 ___________________________________________________________________
 
 # MetaDaten
