@@ -323,15 +323,15 @@ Zu 17.) Internet of Things: The Third Wave
 
         Erstelldatum: 26.01.2015
 
-        Quelle: http://guardianlv.com/2014/01/internet-of-things-advantages-may-far-outweigh-its-    drawbacks/#s2wdB7S5Bj6L5Vij.99
+1.        Quelle:  http://guardianlv.com/2014/01/internet-of-things-advantages-may-far-outweigh-its- drawbacks/#s2wdB7S5Bj6L5Vij.99
 
-http://www.goldmansachs.com/our-thinking/outlook/internet-of-things/iot-report.pdf
+2. http://www.goldmansachs.com/our-thinking/outlook/internet-of-things/iot-report.pdf
 
-http://www.claropartners.com/the-internet-of-things-is-not-a-trend/
+3. http://www.claropartners.com/the-internet-of-things-is-not-a-trend/
 
-https://allseenalliance.org/
+4. https://allseenalliance.org/
 
-https://www.linkedin.com/pulse/article/20140319132744-246665791-the-internet-of-everything-ioe?trk=mp-reader-card
+5. https://www.linkedin.com/pulse/article/20140319132744-246665791-the-internet-of-everything-ioe?trk=mp-reader-card
 
 
 
@@ -349,7 +349,29 @@ Zu 19.) Device democracy- Saving the future of the Internet of Things
 
         Erstelldatum: 2015
 
-        Quelle:
+        Quelle: 1 Reimer, Jeremy. Total Share: Personal Computer Market Share 1975-2010. December 7, 2012. http://jeremyreimer.com/m-item.lsp?i=137. Accessed on August 29, 2014.
+2 Gartner press release. “Gartner Says the Internet of Things Installed Base Will Grow to 26 Billion Units By 2020.” December 12, 2013. http://www.gartner.com/newsroom/ id/2636073. Accessed on August 29, 2014.
+3 Triplett, Jack E. “The Solow productivity paradox: what do computers do to productivi- ty?” Brookings Institution. April 1999. The Canadian Journal of Economics. http://www. jstor.org/discover/10.2307/136425?uid=37397 76&uid=2129&uid=2&uid=70&uid=4&uid= 3739256&sid=21104098246301. Accessed on August 29, 2014.
+4 Reimer, Jeremy. Total Share: Personal Computer Market Share 1975-2010. December 7, 2012. http://jeremyreimer.com/m-item.lsp?i=137. Accessed on August 29, 2014.
+5 Jorgenson, Dale W., Harvard University; Mun Ho, Resources for the Future; and Jon Samuels, Johns Hopkins University. “INFORMATION TECHNOLOGY AND U.S. PRODUC- TIVITY GROWTH: Evidence from a Prototype Industry Production Account.” November 19, 2010. http://scholar.harvard.edu/files/jorgenson/files/02_jorgenson_ho_samuels19n- ov20101_2.pdf Accessed on August 29, 2014.
+6 Reimer, Jeremy. Total Share: Personal Computer Market Share 1975-2010. December 7, 2012. http://jeremyreimer.com/m-item.lsp?i=137. Accessed on August 29, 2014.
+7 Ibid.
+8 Institute for Business Value analysis.
+9 Winkler, Rolfe. “What Google gains from Nest Labs: Data Automation at Heart of $3.2 Billion Deal.” Wall Street Journal. January 14, 2014. http://online.wsj.com/news/articles/ SB10001424052702303819704579321043556056678. Accessed on August 29, 2014.
+  
+10 Institute for Business Value analysis.
+11 NYSE Transactions, Statistics and Data Library. https://www.nyse.com/data/transac-
+tions-statistics-data-library. Accessed on August 29, 2014.
+12 The count: Social media counts. Personalizemedia. http://www.personalizemedia.com/
+the-count/. Accessed on August 29, 2014.
+13 Gibson, William. “Fresh Air.” NPR. August 31, 1993. http://www.notable-quotes.com/g/
+gibson_william.html Accessed on August 29, 2014.
+14 Maymounkov, Petar and David Mazières. “Kademlia: A Peer-to-peer Information System Based on the XOR Metric.” New York University. http://pdos.csail.mit.edu/~petar/papers/ maymounkov-kademlia-lncs.pdf. Accessed on August 29, 2014.
+15 “A Next-Generation Smart Contract and Decentralized Application Platform.” GitHub: ethereum/wiki. https://github.com/ethereum/wiki/wiki/%5BEnglish%5D-White-Paper. Accessed on August 29, 2014.
+16 “Peer to peer rental: The rise of the sharing economy.” The Economist. March 9, 2013.
+http://www.economist.com/news/leaders/21573104-internet-everything-hire-rise-shar- ing-economy. Accessed on August 29, 2014.
+17 Gartner perspective: IT Spending 2010. http://www.financialexecutives.org/eweb/up- load/FEI/Gartner.pdf. Accessed on August 29, 2014.
+18 Searls, Doc. “Why we need first person technologies on the Net.” March 19, 2014. http:// blogs.law.harvard.edu/vrm/2014/03/19/why-we-need-first-person-technologies-on-the- net/. Accessed on August 29, 2014.
 
 Zu 20.) 10 Predictions for the Future of the Internet of Things
 
