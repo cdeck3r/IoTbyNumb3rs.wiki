@@ -1,19 +1,23 @@
+# Datenquellen
 
-# Links
 
-1.http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_connected_to_the_internet_worldwide.png
+
+###1. IoT B2B Umsatzverteilung 2020
+
+http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_connected_to_the_internet_worldwide.png
 
 ![](http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_connected_to_the_internet_worldwide.png)
 
 
-2.http://www.netzwerke.com/wp-content/uploads/bild-1-prognose.png
+###2. Global Internet of Things Revenue Mrd 
+http://www.netzwerke.com/wp-content/uploads/bild-1-prognose.png
 
 ![](http://www.netzwerke.com/wp-content/uploads/bild-1-prognose.png)
 
 
-# Extrahierte Daten
+# Merkmale
 
-1.Mit dem Internet verbundene Autos weltweit in Prozent:
+###Merkmale zu 1.
 
 2012: 3%
 
@@ -33,8 +37,9 @@
 
 2020: 22%
 
+___________________________________________________________________
 
-2.Mit dem Internet verbundene Haushalte in Deutschland
+###Merkmale zu 2. 
 
 2013: 300.000
 
@@ -51,11 +56,32 @@
 2019: 825.000
 
 2020: 1.000.000
+___________________________________________________________________
 
-# Meta-Daten
+# MetaDaten
 
-1. Gartner, Statista
+###MetaDaten zu 1. 
+___________________________________________________________________
 
-2. Connected Home
+Internetseite: 
 
-# Fragen
+Autor:
+
+Quelle:
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+ 
+###MetaDaten zu 2. 
+___________________________________________________________________
+ 
+Internetseite: 
+
+Autor:
+
+Quelle:
+
+Datum der Erstellung: 
+___________________________________________________________________
+
