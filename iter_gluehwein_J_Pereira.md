@@ -2,14 +2,14 @@
 
 
 
-###1. IoT B2B Umsatzverteilung 2020
+###1. Verteilung von Autos die mit dem Internet verbunden sind
 
 http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_connected_to_the_internet_worldwide.png
 
 ![](http://www.emberify.com/blog/wp-content/uploads/2015/03/emberify_share_of_cars_connected_to_the_internet_worldwide.png)
 
 
-###2. Global Internet of Things Revenue Mrd 
+###2. Smart Home Haushalte
 http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ein-Vergleich-möglicher-Szenarien-Grafik-4.png
 
 ![](http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ein-Vergleich-möglicher-Szenarien-Grafik-4.png)
