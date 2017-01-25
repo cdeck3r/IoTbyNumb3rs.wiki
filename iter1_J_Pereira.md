@@ -1,71 +1,211 @@
+# Datenquellen
 
-### Links
 
-1.http://www.computerwoche.de/a/fakten-zahlen-diagramme-powerpoint-folien-zum-thema-internet-der-dinge,3218234
 
-1.1 IoT Weltbevölkerung im Vergleich mit vernetzten Geräten, Installierte Geräte nach Kategorie
-![Weltbev_Installierte_Geraete](http://image.slidesharecdn.com/internetderdingeinzahlenundfakten-151028195529-lva1-app6891/95/internet-der-dinge-in-zahlen-und-fakten-4-1024.jpg?cb=1446062218)
+###1. IoT Weltbevölkerung im Vergleich mit vernetzten Geräten, Installierte Geräte nach Kategorie
 
-1.2 Einsatzgebiete von IoT
-![Einsatzgebiete von IoT](http://image.slidesharecdn.com/internetderdingeinzahlenundfakten-151028195529-lva1-app6891/95/internet-der-dinge-in-zahlen-und-fakten-6-1024.jpg?cb=1446062218)
+http://www.computerwoche.de/a/fakten-zahlen-diagramme-powerpoint-folien-zum-thema-internet-der-dinge,3218234
 
-1.3 IoT: Consumer Anschaffung welcher Geräte und in welchem Zeitraum 
-![Consumer](http://image.slidesharecdn.com/internetderdingeinzahlenundfakten-151028195529-lva1-app6891/95/internet-der-dinge-in-zahlen-und-fakten-8-1024.jpg?cb=1446062218)
+![](http://image.slidesharecdn.com/internetderdingeinzahlenundfakten-151028195529-lva1-app6891/95/internet-der-dinge-in-zahlen-und-fakten-4-1024.jpg?cb=1446062218)
 
-2.https://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/
 
-Anzahl der verbundenen Geräte
-![Verbundene Geräte](http://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg)
+###2. Anzahl der verbundenen Geräte
+https://de.statista.com/infografik/2937/mit-dem-internet-of-things-verbundenen-geraete/
 
-3.http://winfwiki.wi-fom.de/index.php/Einfluss_des_Internet_der_Dinge_auf_die_Automobilbranche#Literatur-_und_Quellenverzeichnis
+![](http://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg)
 
-Anzahl der Geräte ohne PC, Tablets und Smartphone
+###3. Anzahl der Geräte ohne PC, Tablets und Smartphone
+http://winfwiki.wi-fom.de/index.php/Einfluss_des_Internet_der_Dinge_auf_die_Automobilbranche#Literatur-_und_Quellenverzeichnis
 
-![Anzahl Geräte bis 2020](http://winfwiki.wi-fom.de/images/thumb/1/13/Statistik_Vernetzung.png/440px-Statistik_Vernetzung.png)
+![](http://winfwiki.wi-fom.de/images/thumb/1/13/Statistik_Vernetzung.png/440px-Statistik_Vernetzung.png)
 
-4.http://de.slideshare.net/Swiss_eGovernment_Forum/segf-2015-45369362
+###4. Anzahl vernetzter Geräte
+http://de.slideshare.net/Swiss_eGovernment_Forum/segf-2015-45369362
 
-![Anzahl vernetzter Geräte](http://image.slidesharecdn.com/soloibmschweiznorbertender-150303070639-conversion-gate01/95/segf-2015-das-internet-der-dinge-von-bedeutung-fr-eine-moderne-verwaltung-4-638.jpg?cb=1425366429)
+![](http://image.slidesharecdn.com/soloibmschweiznorbertender-150303070639-conversion-gate01/95/segf-2015-das-internet-der-dinge-von-bedeutung-fr-eine-moderne-verwaltung-4-638.jpg?cb=1425366429)
 
-5.http://www.elektronikpraxis.vogel.de/iot/articles/507357/
+###5. 
+http://www.elektronikpraxis.vogel.de/iot/articles/507357/
 
-![IoT Prognose 2020](http://images.vogel.de/vogelonline/bdb/932500/932593/sourceimage.jpg)
+![](http://images.vogel.de/vogelonline/bdb/932500/932593/sourceimage.jpg)
 
-6.http://www.informationisbeautiful.net/visualizations/the-internet-of-things-a-primer/
+###6. IoT Prognose 2020
+http://www.informationisbeautiful.net/visualizations/the-internet-of-things-a-primer/
 
-7.https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
+![]()
 
-![Entwicklung IoT](https://www.enterpriseirregulars.com/wp-content/uploads/2016/01/growth-iot.jpg)
+###7. Entwicklung IoT
+https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
 
-8.https://gigaom.com/2011/10/13/internet-of-things-will-have-24-billion-devices-by-2020/
-![Anzahl der Geräte](https://gigaom.com/wp-content/uploads/sites/1/2011/10/updated-gsma-infographic-final.jpg)
+![](https://www.enterpriseirregulars.com/wp-content/uploads/2016/01/growth-iot.jpg)
 
-### Extrahierte Daten
+###8. Anzahl der Geräte
+https://www.enterpriseirregulars.com/104084/roundup-internet-things-forecasts-market-estimates-2015/
 
-1.1 Vernetzte Geräte 2020: 50 Milliarden Vernetzte Geräte pro Person: 6,58 Automotive: 3,511 Milliarden Consumer: 13,173 Milliarden Geschäftlich: 8,323 Milliarden Sonstige: 25,007 Milliarden
+![](https://gigaom.com/wp-content/uploads/sites/1/2011/10/updated-gsma-infographic-final.jpg)
 
-1.2 Einsatzgebiete in Prozent: Automotive: 4,1% Sicherheit: 7,7% Einzelhandel: 8,3% Gesundheitswesen: 30,3% Industrieproduktion: 40,2%
+# Merkmale
 
-1.3 Gründe gegen einen Kauf von vernetzten Geräte 2014: Nutzen noch nicht wahrgenommen: 36% Sicherheitsbedenken: 23% Preis: 23% Andere: 18%
+###Merkmale zu 1.
 
-2.Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+Vernetzte Geräte 2020: 50 Milliarden Vernetzte Geräte pro Person: 6,58 Automotive: 3,511 Milliarden Consumer: 13,173 Milliarden Geschäftlich: 8,323 Milliarden Sonstige: 25,007 Milliarden
+___________________________________________________________________
 
-3.Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+###Merkmale zu 2. 
 
-4.Anzahl vernetzter Geräte: 2020 50 Milliarden Anzahl pro Person: 6,58
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
 
-5.Vernetzte Geräte: 2020 25 Milliarden
+___________________________________________________________________
+
+###Merkmale zu 3. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+###Merkmale zu 4. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+###Merkmale zu 5. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+###Merkmale zu 6. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+###Merkmale zu 7. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+###Merkmale zu 8. 
+
+Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+___________________________________________________________________
+
+# MetaDaten
+
+###MetaDaten zu 1. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
  
-6.Vernetzte Geräte: 2020 26 Milliarden 
+###MetaDaten zu 2. 
+___________________________________________________________________
+ 
+Internetseite: http://www.heizungsfinder.de/blog/welche-zukunft-hat-das-smart-home/
 
-7.Anzahl vernetzter Geräte: 2020 50 Milliarden
+Autor: Andreas 
 
-8.Anzahl vernetzter Geräte: 2020 24 Milliarden
+Quelle: n.N.
+
+Datum der Erstellung: 27.07.2015
+___________________________________________________________________
 
 
-### META-Daten
+###MetaDaten zu 3. 
+___________________________________________________________________
 
-### Fragen
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+
+###MetaDaten zu 4. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+
+###MetaDaten zu 5. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+
+###MetaDaten zu 6. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+
+###MetaDaten zu 7. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+
+###MetaDaten zu 8. 
+___________________________________________________________________
+
+Internetseite: 
+
+Autor:
+
+Quelle: 
+
+Datum der Erstellung: 
+
+___________________________________________________________________
+
+# Fragen
+
 
 Wie hoch ist die Anzahl der vernetzten Geräte 2020?
 
@@ -78,7 +218,6 @@ Wie hoch ist die Anzahl der vernetzten Geräte über 2020 hinaus?
 Steht der Einsatz von IoT im Zusammenhang mit der Verbreitung des Internets oder Anzahl der vernetzten Personen?
 
 Weshalb investierten Unternehmen ab 2009 verstärkt in IoT?
-
 
 
 
