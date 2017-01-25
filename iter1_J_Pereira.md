@@ -95,43 +95,99 @@ ___________________________________________________________________
 
 ###Merkmale zu 2. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+**Anzahl vernetzter Geräte:**  
+  
+2013: 3,03 Mrd
+
+2014: 3,75 Mrd
+
+2015: 4,88 Mrd
+
+2020: 25,01 Mrd
 
 ___________________________________________________________________
 
 ###Merkmale zu 3. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
+**Anzahl vernetzter Geräte:**  
+  
+2013: 3,03 Mrd
+
+2014: 3,75 Mrd
+
+2015: 4,88 Mrd
+
+2020: 25,01 Mrd
 
 ___________________________________________________________________
 
 ###Merkmale zu 4. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+**Vernetzte Geräte:** <br />
+
+2003:  
+Anzahl: 0,5 Mrd  
+Geräte pro Person: 0,08  
+      
+2010:  
+Anzahl: 12,5 Mrd  
+Geräte pro Person: 1,84  
+
+2015:  
+Anzahl: 25 Mrd  
+Geräte pro Person: 3,47  
+
+2020:  
+Anzahl: 50 Mrd  
+Geräte pro Person: 6,58  
 
 ___________________________________________________________________
 
 ###Merkmale zu 5. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+2020:  
+
+Verbundene Personen: 4 Mrd  
+Umsatzchancen: 4000 Mrd Dollar  
+Apps: 25 Mio  
+Verbunden Geräte: 25 Mrd  
+Datenmenge: 50 Billionen GB   
 
 ___________________________________________________________________
 
 ###Merkmale zu 6. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+2020:  
+
+Verbundene Geräte: 26 Mrd  
+Verbundene Autos: 253 Mio  
+Verbundene Lichter: 100 Mio  
+
 
 ___________________________________________________________________
 
 ###Merkmale zu 7. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+**Anzahl verbundener Geräte:**
+
+2003: 0,5 Mrd  
+2012: 8,7 Mrd  
+2013: 11,2 Mrd  
+2014: 14,2 Mrd  
+2015: 18,2 Mrd  
+2016: 22,9 Mrd  
+2017: 28,4 Mrd  
+2018: 34,8 Mrd  
+2019: 42,1 Mrd  
+2020: 50,1 Mrd  
+
 
 ___________________________________________________________________
 
 ###Merkmale zu 8. 
 
-Anzahl vernetzter Geräte: 2020 25,01 Milliarden
+
 
 ___________________________________________________________________
 
@@ -260,5 +316,4 @@ Wie hoch ist die Anzahl der vernetzten Geräte über 2020 hinaus?
 Steht der Einsatz von IoT im Zusammenhang mit der Verbreitung des Internets oder Anzahl der vernetzten Personen?
 
 Weshalb investierten Unternehmen ab 2009 verstärkt in IoT?
-
 
