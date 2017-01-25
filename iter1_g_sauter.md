@@ -263,89 +263,89 @@ Zu 9.) Vernetzte Welt
 
 Zu 10.) Prognosen für das Internet of Things
 
-        Autor:
+        Autor: Mascha Schnellbacher
 
-        Erstelldatum:
+        Erstelldatum: Februar 2016
 
-        Quelle:
+        Quelle: Gartner.com
 
 Zu 11.) Internet of Things (IoT)
 
-        Autor:
+        Autor: Dr. Oliver Brdiczka
 
-        Erstelldatum:
+        Erstelldatum: 14.09.2015
 
-        Quelle:
+        Quelle: 
 
 Zu 12.) Internet der Dinge; Fakten und Prognosen
 
-        Autor:
+        Autor: Gitta Rohling
 
-        Erstelldatum:
+        Erstelldatum: 01.10.2014
 
-        Quelle:
+        Quelle: Gartner.com
 
 Zu 13.) Ist das Internet der Dinge der Hort des Bösen?
 
-        Autor:
+        Autor: Dr. Oliver Brdiczka
 
-        Erstelldatum:
+        Erstelldatum: 24.09.2015
 
         Quelle:
 
 Zu 14.) 8 ways the Internet of things will change the way we live and work
 
-        Autor:
+        Autor: Alec Scott
 
         Erstelldatum:
 
-        Quelle:
+        Quelle: Gartner.com, Cisco.com; John Chambers
 
 Zu 15.) IoT Trends that will change the way businesses, governments and consumers interact with the world
 
-        Autor:
+        Autor: John Greenough und Jonathan Camhi
 
-        Erstelldatum:
+        Erstelldatum: 29.08.2016
 
         Quelle:
 
 Zu 16.) Internet of Things 2020
 
-        Autor:
+        Autor: Alex Blatter und Mark Holman
 
         Erstelldatum:
 
-        Quelle:
+        Quelle: Sysomos, A.T. Kearney, BI Intelligence, US Census Bureau, Silicon Valley Index
 
 Zu 17.) Internet of Things: The Third Wave
 
-        Autor:
+        Autor: Ahmed Banafa
 
-        Erstelldatum:
+        Erstelldatum: 26.01.2015
 
         Quelle:
 
 Zu 18.) How blockchain can change the future of IoT
  
-        Autor:
+        Autor: Ben Dickson
 
-        Erstelldatum:
+        Erstelldatum: 20.11.2016
 
-        Quelle:
+        Quelle: Gartner.com
 
 Zu 19.) Device democracy- Saving the future of the Internet of Things
 
-        Autor:
+        Autor: Veena Pureswaran und Paul Brody
 
-        Erstelldatum:
+        Erstelldatum: 2015
 
         Quelle:
 
 Zu 20.) 10 Predictions for the Future of the Internet of Things
 
-        Autor:
+        Autor: Stuart Taylor
 
-        Erstelldatum:
+        Erstelldatum: 03.06.2015
 
         Quelle:
 
