@@ -71,7 +71,7 @@ http://www.tecchannel.de/a/wie-das-iot-cyber-angriffen-tuer-und-tor-oeffnen-kann
 
 http://www.theglobeandmail.com/report-on-business/rob-magazine/the-future-is-smart/article24586994/
 
-15.)    IoT trends that will change the way businesses, governments and consumers interact with the world
+15.)    IoT trends that will change the way businesses, governments and consumers interact with   the world
 
 http://www.businessinsider.de/top-internet-of-things-trends-2016-1?r=US&IR=T
 
@@ -133,7 +133,35 @@ Der weltweite Umsatz von IoT steigt von 750 Milliarden Dollar (Stand 2015) auf 3
 8.  Cisco prognostizierte im Jahre 2011 für das Jahr 2015 25 Milliarden IoT Geräte. 
     Und fürbass Jahr 2020 50 Milliarden Geräte.  
 
-9.  Laut Gartner werden bis zum Jahr 2020 ca. 20 Milliarden Geräte über das Internet verbunden sein. 
+9.  Laut Gartner werden bis zum Jahr 2020 ca. 50 Milliarden Geräte über das Internet verbunden sein. 
+
+10. Mascha Schnellbacher, welche sich auf Gartner verweisen lässt, schätzt die Zahl der im Jahr 2020 mit dem
+    Internet verbundenen Geräte auf 50 Milliarden.
+
+11. Bis 2020 soll es ca. 10 Milliarden Internet-fähiger Geräte geben, 
+    die mehr als 8 Billionen Dollar Umsatz generieren.
+
+12. Es wird prognostiziert, dass bis zum Jahr 2020 zwischen 26 und 33 Milliarden Dinge im Internet vernetzt sein werden.
+
+13. Anzahl der mit dem Internet verbundenen Geräte bis 2020 wird auf 10 Milliarden geschätzt.
+
+14. Anzahl der IoT steigt auf 25 Milliarden Stück im Jahr 2020. (Gartner)
+    Anzahl der IoT steigt auf 50 Milliarden Stück im Jahr 2020 und der weltweite Umsatz wächst 
+    auf 19 Billionen US-Dollar.
+
+15. Anzahl der mit dem Internet verbundenen Geräte steigt bis zum Jahr 2020 auf ca. 34 Milliarden Stück an.
+
+16. Bis zum Jahr 2020 werden 30 Milliarden Geräte mit dem Internet verbunden sein.
+
+17. Anzahl der mit dem Internet verbundenen Geräte bis 2020 wird auf 28 Milliarden geschätzt.
+
+18. Im Jahr 2020 soll es 20 Milliarden IoT's auf der Welt geben, außerdem soll der jährliche Umsatz mit diesen,
+    auf 3 Billionen US-Dollar wachsen. (Gartner)
+
+19. Anzahl der IoT Geräte bis 2020 wird auf 25 Milliarden geschätzt.
+    Anzahl der IoT Geräte bis 2050 wird auf über 100 Milliarden geschätzt.
+
+20. Anzahl der IoT Geräte steigt bis ins Jahr 2020 auf 50 Milliarden Stück an. Das entspricht ca. 6 Geräten pro Person.
 
 
 # Datenschema 
@@ -233,7 +261,7 @@ Zu 9.) Vernetzte Welt
 
        Quelle: Gartner.com
 
-Zu 10.) 
+Zu 10.) Prognosen für das Internet of Things
 
         Autor:
 
@@ -241,7 +269,7 @@ Zu 10.)
 
         Quelle:
 
-Zu 11.)
+Zu 11.) Internet of Things (IoT)
 
         Autor:
 
@@ -249,7 +277,7 @@ Zu 11.)
 
         Quelle:
 
-Zu 12.)
+Zu 12.) Internet der Dinge; Fakten und Prognosen
 
         Autor:
 
@@ -257,7 +285,7 @@ Zu 12.)
 
         Quelle:
 
-Zu 13.)
+Zu 13.) Ist das Internet der Dinge der Hort des Bösen?
 
         Autor:
 
@@ -265,7 +293,7 @@ Zu 13.)
 
         Quelle:
 
-Zu 14.)
+Zu 14.) 8 ways the Internet of things will change the way we live and work
 
         Autor:
 
@@ -273,7 +301,7 @@ Zu 14.)
 
         Quelle:
 
-Zu 15.)
+Zu 15.) IoT Trends that will change the way businesses, governments and consumers interact with the world
 
         Autor:
 
@@ -281,7 +309,7 @@ Zu 15.)
 
         Quelle:
 
-Zu 16.)
+Zu 16.) Internet of Things 2020
 
         Autor:
 
@@ -289,7 +317,7 @@ Zu 16.)
 
         Quelle:
 
-Zu 17.)
+Zu 17.) Internet of Things: The Third Wave
 
         Autor:
 
@@ -297,7 +325,15 @@ Zu 17.)
 
         Quelle:
 
-Zu 18.)
+Zu 18.) How blockchain can change the future of IoT
+ 
+        Autor:
+
+        Erstelldatum:
+
+        Quelle:
+
+Zu 19.) Device democracy- Saving the future of the Internet of Things
 
         Autor:
 
@@ -305,15 +341,7 @@ Zu 18.)
 
         Quelle:
 
-Zu 19.)
-
-        Autor:
-
-        Erstelldatum:
-
-        Quelle:
-
-Zu 20.)
+Zu 20.) 10 Predictions for the Future of the Internet of Things
 
         Autor:
 
