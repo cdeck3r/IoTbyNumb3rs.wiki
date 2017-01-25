@@ -18,7 +18,9 @@ http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ei
 # Merkmale
 
 ###Merkmale zu 1.
-
+  <br />
+**Verteilung verbundener Autos in %:**  
+  
 2012: 3%
 
 2013: 5%
@@ -38,9 +40,11 @@ http://www.heizungsfinder.de/blog/wp-content/uploads/2015/07/18028-Smart-Home-ei
 2020: 22%
 
 ___________________________________________________________________
-
-###Merkmale zu 2. 
-
+  
+###Merkmale zu 2.  
+  <br />
+**Anzahl verbundener Haushalte:**  
+  
 2013: 300.000
 
 2014: 350.000
