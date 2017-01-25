@@ -126,19 +126,19 @@ ___________________________________________________________________
 
 **Vernetzte Geräte:** <br />
 
-2003:  
+*2003:*  
 Anzahl: 0,5 Mrd  
 Geräte pro Person: 0,08  
       
-2010:  
+*2010:*  
 Anzahl: 12,5 Mrd  
 Geräte pro Person: 1,84  
 
-2015:  
+*2015:*  
 Anzahl: 25 Mrd  
 Geräte pro Person: 3,47  
 
-2020:  
+*2020:*  
 Anzahl: 50 Mrd  
 Geräte pro Person: 6,58  
 
@@ -146,7 +146,7 @@ ___________________________________________________________________
 
 ###Merkmale zu 5. 
 
-2020:  
+*2020:*  
 
 Verbundene Personen: 4 Mrd  
 Umsatzchancen: 4000 Mrd Dollar  
@@ -158,7 +158,7 @@ ___________________________________________________________________
 
 ###Merkmale zu 6. 
 
-2020:  
+*2020:*  
 
 Verbundene Geräte: 26 Mrd  
 Verbundene Autos: 253 Mio  
@@ -189,17 +189,17 @@ ___________________________________________________________________
 
 **Verbundene Geräte:**  
   
-2011: 9 Mrd
+2011: 9 Mrd  
 2020: 24 Mrd  
   
-**Verbunde Mobiltelefone:**  
+**Verbundene Mobiltelefone:**  
   
 2011: 6 Mrd  
 2020: 12 Mrd  
   
 **Umsatzchancen:**
     
-2020:  
+*2020:*  
 
 Gesamt: 1200 Mrd Dollar  
 Europa: 305 Mrd Dollar  
@@ -334,4 +334,3 @@ Wie hoch ist die Anzahl der vernetzten Geräte über 2020 hinaus?
 Steht der Einsatz von IoT im Zusammenhang mit der Verbreitung des Internets oder Anzahl der vernetzten Personen?
 
 Weshalb investierten Unternehmen ab 2009 verstärkt in IoT?
-
