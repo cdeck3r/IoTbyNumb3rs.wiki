@@ -52,5 +52,5 @@ Repo: https://github.com/cdeck3r/IoTbyNumb3rs/tree/master/Presentation
 * [Jahresüberblick](iter_Champagner_Jahresüberblick)
 * [Vergleich der Autoren](iter_Champagner_Vergleich_Autoren)
 * [Gleicher Ursprung](iter_Champagner_Vergleich_Quellen)
-* Link zum ppt Präsentation im Repo
-* Link zum Poster im Repo
+* [Präsentation](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/Presentation/IoT%20_Präsentation.pptx)
+* [Poster](https://github.com/cdeck3r/IoTbyNumb3rs/blob/master/Presentation/IoT-Semesterprojekt.ppt)
