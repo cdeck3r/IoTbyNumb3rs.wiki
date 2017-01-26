@@ -62,3 +62,18 @@ Urheberquelle: Gartner
 * Outside 0,6 -0,9
 
 Urheberquelle: [McKinsey Global Institute analysis](http://www.mckinsey.com/business-functions/digital-mckinsey/our-insights/the-internet-of-things-the-value-of-digitizing-the-physical-world)
+
+
+-----------------------------------------------------------------------------------------------
+
+# Mögliche Fragen
+
+* Ursprung der Zahlen?
+* Vergleich der Urquellen?
+* Veränderung der Werte über die Jahre?
+* Welcher IoT Sektor bringt den meisten Gewinn?
+* Welcher IoT Sektor wächst am schnellsten?
+* Welche Autorengruppe hat die größte Streuung der Werte?
+
+-------------------------------------------------------------------------------------------------
+
