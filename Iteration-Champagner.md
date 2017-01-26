@@ -41,8 +41,8 @@ Selbe Struktur, aber weniger Inhalt, eher mehr Abbildungen über Teamperformance
 # Teamaufteilung
 
 * Erstellung des Posters : Alessio Dal Cero
-* Erstellung der Präsentation : Gülnur Bayrak
-* Erstellen der Statistiken ink. Grafiken : Bekim Morina, Blerta Duraku
+* Erstellung der Präsentation : Blerta Duraku, Gülnur Bayrak
+* Erstellen der Statistiken ink. Grafiken : Blerta Duraku, Bekim Morina 
 * Präsentieren des Projekts am 26.01.17 : Alessio Dal Cero, Bekim Morina, Blerta Duraku
 
 # Zielerreichung und Ergebnisse der Iteration
