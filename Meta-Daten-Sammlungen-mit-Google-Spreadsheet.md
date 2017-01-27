@@ -24,35 +24,18 @@ Das Aussehen bzw. die Gestaltung der Tabellen sollte einheitlich gestaltet sein.
 
 ### Spalten Informationen
 
-* In der Spalte URL, klickt auf den Button "Link einfügen" 
-
-![Link einfügen](https://s29.postimg.org/xzs7qgc53/i33.png)
-
 ***
+* In der Spalter "Verfasser" wird der Nachname eingetragen. 
 
+* Die "ID" dient zur Identifikation der URL.
 
-Im Textfeld wird die Überschrift der Seite eingetragen. 
+* In der Spalte "URL", wird die Url eingetragen, die man auch in den Iterationen verwendet hat, um die Infographiken darzustellen.
 
-Im Linkfeld wird der entsprechende Link eingetragen.
-
-
-
-
-![Link einfügen2](https://s16.postimg.org/5p3t8ilbp/Link2.png)
-
-Eine andere Alternative wäre mit der Google Spreadsheet Formel.
-
-
-    =HYPERLINK("http://infographicsme.com/IoT.php";"http://infographicsme.com/IoT.php")
-
-
-***
-
-* Erlöse, Umsätze und Geräte Angaben in Milliarden.
+* Umsätze und Geräte Angaben in Milliarden.
 
 * "Investition" -> prozentualer Wertanstieg  von der Spalte "Geräte".
 
-* Jahre ist gleich zu setzen mit Ereignis Jahr.
+* Jahre ist gleich zu setzen mit dem Ereignis Jahr.
 
 * Mit "Autor" ist gemeint: Merkmale vom Autor wie zum Beispiel Schriftsteller, Blogger, Informationsdienstleister/Blog    usw.
 
